@@ -1,0 +1,4 @@
+method,defined_events,events_with_taxon_rows,NA_or_blank_only_events,source_occurrence_rows,positive_event_label_cells,positive_cells_with_event_definition
+point_count,12,12,0,73,72,72
+audio_bird,32,27,5,200,195,195
+audio_bat,21,21,0,249,111,110

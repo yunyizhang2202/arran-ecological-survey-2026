@@ -4,6 +4,17 @@ Data, metadata, annotated analysis code and QGIS mapping for the Lochranza
 field survey, MSc Ecology, Evolution and Biodiversity, University of Edinburgh.
 This is a working repository for the Professional Skills report.
 
+## Current field-survey analyses
+
+The selected current workbooks are now analysed together by
+`python scripts/analyse_current.py`. See [current tables, figures and data
+interpretation](results/current/README.md). This includes all 75 insect sweep
+event definitions, separates the two tables embedded in the bog occurrence
+sheet, applies the confirmed South stream correction in derived fields, and
+uses occurrenceStatus for bird/bat detection summaries. Raw workbooks remain
+unchanged. South woodland insect occurrence rows are absent from the selected
+sources; these event definitions are retained without zero imputation.
+
 ## Current data and maps
 
 `data/raw/` contains the selected group workbooks downloaded on 24 November.
@@ -23,6 +34,7 @@ Mapped positions are not independent quadrats or habitat polygons.
 
 ```bash
 python scripts/export_source_tables.py
+python scripts/analyse_current.py
 python mapping/vegetation/prepare_data.py
 /usr/bin/python3 mapping/vegetation/build_qgis.py
 /usr/bin/python3 mapping/vegetation/verify_qgis.py

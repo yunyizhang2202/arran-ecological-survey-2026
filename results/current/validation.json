@@ -1,0 +1,108 @@
+{
+  "insect": {
+    "event_definitions": 77,
+    "sweep_events_by_site": {
+      "NS": 36,
+      "SS": 39
+    },
+    "moth_events": 2,
+    "occurrence_rows": 239,
+    "exact_link_rows": 232,
+    "provisional_alias_rows": 7,
+    "unmatched_rows": 0,
+    "events_without_observation_rows": 10,
+    "bracken": [
+      {
+        "site": "NS",
+        "events_with_records": 15,
+        "recorded_quantity": 145.0,
+        "tick_quantity": 105.0,
+        "quantity_excluding_ticks": 40.0,
+        "median_recorded_quantity": 9.0
+      },
+      {
+        "site": "SS",
+        "events_with_records": 14,
+        "recorded_quantity": 85.0,
+        "tick_quantity": 65.0,
+        "quantity_excluding_ticks": 20.0,
+        "median_recorded_quantity": 5.5
+      }
+    ]
+  },
+  "bog": {
+    "event_definitions": 18,
+    "events_by_method": {
+      "pond_dip": 9,
+      "kick_sample": 2,
+      "phase1": 7
+    },
+    "aquatic_rows": 15,
+    "phase1_plant_rows": 38,
+    "phase1_sites_with_records": 7,
+    "aquatic_unmatched_rows": 0,
+    "phase1_unmatched_rows": 0,
+    "aquatic_recorded_quantity": 30.0
+  },
+  "birds_bats": {
+    "defined_events": 65,
+    "occurrence_rows": 522,
+    "method_summary": [
+      {
+        "method": "point_count",
+        "defined_events": 12,
+        "events_with_taxon_rows": 12,
+        "NA_or_blank_only_events": 0,
+        "source_occurrence_rows": 73,
+        "positive_event_label_cells": 72,
+        "positive_cells_with_event_definition": 72
+      },
+      {
+        "method": "audio_bird",
+        "defined_events": 32,
+        "events_with_taxon_rows": 27,
+        "NA_or_blank_only_events": 5,
+        "source_occurrence_rows": 200,
+        "positive_event_label_cells": 195,
+        "positive_cells_with_event_definition": 195
+      },
+      {
+        "method": "audio_bat",
+        "defined_events": 21,
+        "events_with_taxon_rows": 21,
+        "NA_or_blank_only_events": 0,
+        "source_occurrence_rows": 249,
+        "positive_event_label_cells": 111,
+        "positive_cells_with_event_definition": 110
+      }
+    ],
+    "orphan_occurrence_rows": 1,
+    "repeated_event_label_cells": 2,
+    "zero_status_positive_quantity_rows": 137,
+    "point_count_stations": 6
+  },
+  "mammal": {
+    "camera_date_events": 9,
+    "camera_ids": 3,
+    "photo_rows": 19,
+    "unique_camera_image_keys": 19,
+    "reported_taxon_photo_rows": {
+      "Cervus elaphus": 15,
+      "Sciurus vulgaris": 3,
+      "Felis catus": 1
+    },
+    "nominal_camera_days_only": 6.5,
+    "events_without_table_records": 2,
+    "original_photos_read": false
+  },
+  "source_workbooks_unchanged": true,
+  "input_sha256": {
+    "birds_bats.xlsx": "8c1644cf855ad6abe7d28c1c286cfda352df36089d083966ce6810d46e086b21",
+    "bog.xlsx": "6c0d892c1218971f359be288cbf4ce5c614832ed92cfccf521727286e11d3ae9",
+    "insect_habitats.xlsx": "e51b730290b7e938540b6ec052b5377ccaa4a6873ac67f59fa1aa766c09efc1f",
+    "insects.xlsx": "c7677882704f1c75cd6d95f7360c6ae25640d7c318a032e5bc26a4870fd900fd",
+    "mammals.xlsx": "7184a4d5044e8e8ef8c39d6cae498a3324d539705b2f3a363b06acd450adb3d4",
+    "vegetation.xlsx": "3ff8c0726c530d5c32198ae52731edee5ae57c4735bdcf24562e0ade8c232c8d"
+  },
+  "source_snapshot": "Selected data/raw workbooks downloaded 24 November 2026; no network refresh"
+}

@@ -1,0 +1,14 @@
+group,eventID,kind,detail,source_rows
+insect,SS-INS-SN-159-W1,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,13
+insect,SS-INS-SN-159-W2,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,14
+insect,SS-INS-SN-159-W3,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,15
+insect,SS-INS-SN-159-W4,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,16
+insect,SS-INS-SN-159-W5,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,17
+insect,SS-INS-SN-159-W6,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,18
+insect,SS-INS-SN-159-W7,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,19
+insect,SS-INS-SN-159-W8,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,20
+insect,SS-INS-SN-159-W9,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,21
+insect,SS-INS-SN-159-W10,event_without_occurrence_rows,Do not infer a zero catch from missing rows.,22
+birds_bats,SS-BBS-AUBA-E139-1,occurrence_without_event,Source occurrence retained separately; no effort or placement inferred.,360
+birds_bats,SS-BBS-AUBI-E159-2,confirmed_entry_omission_still_NA,Group confirmed omission; latest downloaded table still NA. Do not infer non-detection.,64
+birds_bats,SS-BBS-AUBI-M169-1,confirmed_entry_omission_still_NA,Group confirmed omission; latest downloaded table still NA. Do not infer non-detection.,65

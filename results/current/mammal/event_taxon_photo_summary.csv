@@ -1,0 +1,10 @@
+eventID,camera_id,taxon_label,table_referenced_photos,maximum_reported_animals_in_one_photo,interpretation
+NS-Mam-CT-139-1,Camera1,Cervus elaphus,2,1.0,Photograph records; not independent animals or a capture-rate estimate
+NS-Mam-CT-139-2,Camera2,Cervus elaphus,2,1.0,Photograph records; not independent animals or a capture-rate estimate
+NS-Mam-CT-149-2,Camera2,Cervus elaphus,2,1.0,Photograph records; not independent animals or a capture-rate estimate
+NS-Mam-CT-159-1,Camera1,Cervus elaphus,4,1.0,Photograph records; not independent animals or a capture-rate estimate
+NS-Mam-CT-159-1,Camera1,Sciurus vulgaris,2,1.0,Photograph records; not independent animals or a capture-rate estimate
+NS-Mam-CT-169-1,Camera1,Cervus elaphus,4,2.0,Photograph records; not independent animals or a capture-rate estimate
+NS-Mam-CT-169-1,Camera1,Sciurus vulgaris,1,1.0,Photograph records; not independent animals or a capture-rate estimate
+SS-Mam-CT-149-3,Camera3,Felis catus,1,1.0,Photograph records; not independent animals or a capture-rate estimate
+SS-Mam-CT-159-3,Camera3,Cervus elaphus,1,1.0,Photograph records; not independent animals or a capture-rate estimate

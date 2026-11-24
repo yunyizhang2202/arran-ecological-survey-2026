@@ -1,0 +1,12 @@
+eventID,site,method,source_occurrence_rows,reported_taxon_labels,recorded_quantity,observation_state
+SS-INV-PD-139-1,SS,pond_dip,1,1,1.0,positive_records
+SS-INV-PD-139-2,SS,pond_dip,2,2,2.0,positive_records
+SS-INV-PD-139-3,SS,pond_dip,1,1,1.0,positive_records
+SS-INV-PD-149-1,SS,pond_dip,1,1,3.0,positive_records
+SS-INV-PD-149-2,SS,pond_dip,2,2,7.0,positive_records
+SS-INV-PD-149-3,SS,pond_dip,1,1,1.0,positive_records
+SS-INV-PD-149-4,SS,pond_dip,2,2,2.0,positive_records
+SS-INV-PD-149-5,SS,pond_dip,2,2,5.0,positive_records
+SS-INV-PD-149-6,SS,pond_dip,1,1,4.0,positive_records
+SS-INV-KS-149-1,SS,kick_sample,1,0,0,source_zero_marker_not_absence_proof
+NS-INV-KS-159-1,NS,kick_sample,1,1,4.0,positive_records

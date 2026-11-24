@@ -1,0 +1,66 @@
+eventID,method,event_date,source_occurrence_rows,positive_taxon_label_cells,zero_taxon_label_cells,unknown_taxon_rows,coverage,source_event_row,site,station,period,site_basis
+BBS-PC-149-1,point_count,2026-09-14,16,16,0,0,taxon_rows_present,2,NS,N1,morning,
+BBS-PC-149-2,point_count,2026-09-14,11,10,0,0,taxon_rows_present,3,NS,N2,morning,
+BBS-PC-159-1,point_count,2026-09-15,3,3,0,0,taxon_rows_present,4,SS,S1,morning,
+BBS-PC-159-2,point_count,2026-09-15,8,8,0,0,taxon_rows_present,5,SS,S2,morning,
+BBS-PC-159-3,point_count,2026-09-15,7,7,0,0,taxon_rows_present,6,SS,S3,morning,
+BBS-PC-159-4,point_count,2026-09-15,4,4,0,0,taxon_rows_present,7,NS,N3,morning,
+BBS-PC-159-5,point_count,2026-09-15,5,5,0,0,taxon_rows_present,8,NS,N1,afternoon,
+BBS-PC-159-6,point_count,2026-09-15,3,3,0,0,taxon_rows_present,9,NS,N2,afternoon,
+BBS-PC-159-7,point_count,2026-09-15,7,7,0,0,taxon_rows_present,10,NS,N3,afternoon,
+BBS-PC-159-8,point_count,2026-09-15,1,1,0,0,taxon_rows_present,11,SS,S1,afternoon,
+BBS-PC-159-9,point_count,2026-09-15,4,4,0,0,taxon_rows_present,12,SS,S2,afternoon,
+BBS-PC-159-10,point_count,2026-09-15,4,4,0,0,taxon_rows_present,13,SS,S3,afternoon,
+NS-BBS-AUBA-E139-1,audio_bat,2026-09-13,17,12,5,0,taxon_rows_present,14,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-M149-1,audio_bat,2026-09-14,17,8,9,0,taxon_rows_present,15,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-M149-2,audio_bat,2026-09-14,17,2,15,0,taxon_rows_present,16,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-E149-1,audio_bat,2026-09-14,17,2,15,0,taxon_rows_present,17,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-E149-2,audio_bat,2026-09-14,17,6,11,0,taxon_rows_present,18,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-M159-1,audio_bat,2026-09-14,17,4,13,0,taxon_rows_present,19,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-M159-2,audio_bat,2026-09-15,17,3,14,0,taxon_rows_present,20,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-E159-1,audio_bat,2026-09-15,17,14,3,0,taxon_rows_present,21,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-E159-3,audio_bat,2026-09-15,17,8,9,0,taxon_rows_present,22,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-M169-1,audio_bat,2026-09-16,17,12,5,0,taxon_rows_present,23,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBA-M169-2,audio_bat,2026-09-16,17,7,10,0,taxon_rows_present,24,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-E139-1,audio_bird,2026-09-13,1,1,0,0,taxon_rows_present,25,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-M149-1,audio_bird,2026-09-14,12,12,0,0,taxon_rows_present,26,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-A149-1,audio_bird,2026-09-14,14,14,0,0,taxon_rows_present,27,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-E149-1,audio_bird,2026-09-14,1,1,0,0,taxon_rows_present,28,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-E149-2,audio_bird,2026-09-14,2,2,0,0,taxon_rows_present,29,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-M159-1,audio_bird,2026-09-15,3,3,0,0,taxon_rows_present,30,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-M159-2,audio_bird,2026-09-15,14,14,0,0,taxon_rows_present,31,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-A159-1,audio_bird,2026-09-15,3,3,0,0,taxon_rows_present,32,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-A159-2,audio_bird,2025-09-15,8,8,0,0,taxon_rows_present,33,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-E159-1,audio_bird,2026-09-15,2,2,0,0,taxon_rows_present,34,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-E159-2,audio_bird,2026-09-15,8,8,0,0,taxon_rows_present,35,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-M169-1,audio_bird,2026-09-16,15,15,0,0,taxon_rows_present,36,NS,,,Source prefix only; acoustic placements not independently reconciled
+NS-BBS-AUBI-M169-2,audio_bird,2026-09-16,15,15,0,0,taxon_rows_present,37,NS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-M149-1,audio_bat,2026-09-14,17,5,12,0,taxon_rows_present,38,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-M149-2,audio_bat,2026-09-14,17,1,16,0,taxon_rows_present,39,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-E139-3,audio_bat,2026-09-13,3,2,0,0,taxon_rows_present,40,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-M149-3,audio_bat,2026-09-14,4,4,0,0,taxon_rows_present,41,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-E149-1,audio_bat,2026-09-14,1,1,0,0,taxon_rows_present,42,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-E149-2,audio_bat,2026-09-14,4,4,0,0,taxon_rows_present,43,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-M159-2,audio_bat,2026-09-15,6,6,0,0,taxon_rows_present,44,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-E159-1,audio_bat,2026-09-15,1,1,0,0,taxon_rows_present,45,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-E159-2,audio_bat,2026-09-15,3,3,0,0,taxon_rows_present,46,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBA-M169-1,audio_bat,2026-09-16,5,5,0,0,taxon_rows_present,47,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-E139-1,audio_bird,2026-09-13,1,1,0,0,taxon_rows_present,48,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-E139-2,audio_bird,2026-09-13,1,0,0,1,NA_or_blank_only,49,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-E139-3,audio_bird,2026-09-13,1,1,0,0,taxon_rows_present,50,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-M149-1,audio_bird,2026-09-14,11,11,0,0,taxon_rows_present,51,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-M149-2,audio_bird,2026-09-14,12,12,0,0,taxon_rows_present,52,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-M149-3,audio_bird,2026-09-14,7,7,0,0,taxon_rows_present,53,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-A149-1,audio_bird,2026-09-14,12,12,0,0,taxon_rows_present,54,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-A149-2,audio_bird,2026-09-14,14,14,0,0,taxon_rows_present,55,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-A149-3,audio_bird,2026-09-14,4,4,0,0,taxon_rows_present,56,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-E149-1,audio_bird,2026-09-14,1,1,0,0,taxon_rows_present,57,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-E149-2,audio_bird,2026-09-14,1,1,0,0,taxon_rows_present,58,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-M159-1,audio_bird,2026-09-15,1,0,0,1,NA_or_blank_only,59,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-M159-2,audio_bird,2026-09-15,14,14,0,0,taxon_rows_present,60,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-A159-1,audio_bird,2026-09-15,1,0,0,1,NA_or_blank_only,61,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-A159-2,audio_bird,2026-09-15,12,12,0,0,taxon_rows_present,62,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-E159-1,audio_bird,2026-09-15,1,1,0,0,taxon_rows_present,63,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-E159-2,audio_bird,2026-09-15,1,0,0,1,NA_or_blank_only,64,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-M169-1,audio_bird,2026-09-16,1,0,0,1,NA_or_blank_only,65,SS,,,Source prefix only; acoustic placements not independently reconciled
+SS-BBS-AUBI-M169-2,audio_bird,2026-09-16,6,6,0,0,taxon_rows_present,66,SS,,,Source prefix only; acoustic placements not independently reconciled

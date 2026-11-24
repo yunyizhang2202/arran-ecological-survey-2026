@@ -1,0 +1,11 @@
+eventID,site,method,habitat_code,eventDate,declared_size,size_unit,latitude,longitude,source_file,source_row,coordinate_status,source_occurrence_rows,exact_eligible_rows,recorded_quantity_exact,observation_state
+SS-INS-SN-159-W1,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69948,5.2848,insect_habitats.xlsx,13,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
+SS-INS-SN-159-W2,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69924,5.28538,insect_habitats.xlsx,14,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
+SS-INS-SN-159-W3,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69913,5.28557,insect_habitats.xlsx,15,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
+SS-INS-SN-159-W4,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69789,5.2881,insect_habitats.xlsx,16,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
+SS-INS-SN-159-W5,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69794,5.28786,insect_habitats.xlsx,17,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
+SS-INS-SN-159-W6,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69786,5.28791,insect_habitats.xlsx,18,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
+SS-INS-SN-159-W7,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69606,5.28681,insect_habitats.xlsx,19,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
+SS-INS-SN-159-W8,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69616,5.28691,insect_habitats.xlsx,20,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
+SS-INS-SN-159-W9,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69748,5.28437,insect_habitats.xlsx,21,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
+SS-INS-SN-159-W10,SS,sweep_net,W,2026-09-15,4.0,sweeps,55.69773,5.28384,insect_habitats.xlsx,22,review_source_coordinate,0,0,,no_occurrence_rows_not_zero
