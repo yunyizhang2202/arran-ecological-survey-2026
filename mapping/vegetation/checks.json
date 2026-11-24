@@ -1,0 +1,27 @@
+{
+  "vegetation_occurrence_rows": 368,
+  "vegetation_numeric_coordinate_rows": 355,
+  "vegetation_missing_coordinate_rows": 13,
+  "vegetation_unique_source_positions": 75,
+  "vegetation_date_year_adjustments": 5,
+  "bird_bat_defined_events": 65,
+  "bird_bat_occurrence_rows": 522,
+  "events_by_method": {
+    "point_count": 12,
+    "audio_bat": 21,
+    "audio_bird": 32
+  },
+  "occurrences_by_method": {
+    "point_count": 73,
+    "audio_bat": 249,
+    "audio_bird": 200
+  },
+  "audio_bird_NA_only_events": [
+    "SS-BBS-AUBI-E139-2",
+    "SS-BBS-AUBI-M159-1",
+    "SS-BBS-AUBI-A159-1",
+    "SS-BBS-AUBI-E159-2",
+    "SS-BBS-AUBI-M169-1"
+  ],
+  "bird_bat_orphan_occurrence_rows": 1
+}

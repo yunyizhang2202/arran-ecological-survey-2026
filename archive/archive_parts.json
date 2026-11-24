@@ -1,0 +1,17 @@
+{
+  "archive_sha256": "d130afcfa623dd1a5ebfb3fbb6a82a3a274d768d592b30761f58a397598e40a7",
+  "original_photographs_included": false,
+  "omitted_photo_files": 19,
+  "parts": [
+    {
+      "name": "workflow_2026-11-16.zip.001",
+      "sha256": "c5c570f10e6eb6dff6ba0422dac8a70b771d8d31592fe7044773c82f2628dd6e",
+      "bytes": 8388608
+    },
+    {
+      "name": "workflow_2026-11-16.zip.002",
+      "sha256": "d743a85f185182c0fb38890edb81d7bb8c0109cff517867b396754e09cd9c84a",
+      "bytes": 1555594
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "displayed_positions": 73,
+  "distant_positions": 2,
+  "unplaced_occurrence_rows": 13,
+  "target_note_positions": 48,
+  "within_declared_plot": 71,
+  "outside_declared_plot": 2,
+  "layer_counts": {
+    "Vegetation positions by habitat group": 73,
+    "Target notes": 48,
+    "Distant source positions - review": 2,
+    "Occurrence rows without usable coordinates": 13,
+    "Prepared vegetation occurrence rows": 368,
+    "Latest bird and bat data checks": 3,
+    "Supplied plot boundaries": 2
+  },
+  "qgis": "3.40.6-Bratislava"
+}

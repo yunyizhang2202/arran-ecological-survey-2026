@@ -1,0 +1,14 @@
+{
+  "all_layers_valid_after_relocation": true,
+  "relative_sources": true,
+  "vector_counts": {
+    "Latest bird and bat data checks": 3,
+    "Occurrence rows without usable coordinates": 13,
+    "Supplied plot boundaries": 2,
+    "Distant source positions - review": 2,
+    "Target notes": 48,
+    "Prepared vegetation occurrence rows": 368,
+    "Vegetation positions by habitat group": 73
+  },
+  "layouts": 1
+}

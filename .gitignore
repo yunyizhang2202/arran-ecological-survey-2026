@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+*.qgz~
+*.qgs~
+*.gpkg-wal
+*.gpkg-shm
+restored_*/
+rebuilt*/
+.DS_Store

@@ -1,0 +1,17 @@
+﻿table,source_workbook,source_sheet,nonempty_rows
+data/tables/birds_bats/Sampling_Events.csv,birds_bats.xlsx,Sampling Events,73
+data/tables/birds_bats/Associated_Occurrences.csv,birds_bats.xlsx,Associated Occurrences,522
+data/tables/bog/Sampling_Events.csv,bog.xlsx,Sampling Events,18
+data/tables/bog/Associated_Occurrences.csv,bog.xlsx,Associated Occurrences,54
+data/tables/insect_habitats/Sampling_Events.csv,insect_habitats.xlsx,Sampling Events,21
+data/tables/insect_habitats/Associated_Occurrences.csv,insect_habitats.xlsx,Associated Occurrences,0
+data/tables/insects/Sampling_Events.csv,insects.xlsx,Sampling Events,56
+data/tables/insects/Associated_Occurrences.csv,insects.xlsx,Associated Occurrences,239
+data/tables/mammals/Sampling_Events.csv,mammals.xlsx,Sampling Events,9
+data/tables/mammals/Associated_Occurences.csv,mammals.xlsx,Associated Occurences,19
+data/tables/vegetation/Associated_Occurrences_-_No_2.csv,vegetation.xlsx,Associated Occurrences - No (2),69
+data/tables/vegetation/Sampling_Events.csv,vegetation.xlsx,Sampling Events,9
+data/tables/vegetation/Associated_Occurrences_-_South.csv,vegetation.xlsx,Associated Occurrences - South,299
+data/tables/vegetation/Associated_Occurances_-_South.csv,vegetation.xlsx,Associated Occurances - South ^,299
+data/tables/vegetation/Associated_Occurrences_-_North.csv,vegetation.xlsx,Associated Occurrences - North ,69
+data/tables/vegetation/Incidentals.csv,vegetation.xlsx,Incidentals,16

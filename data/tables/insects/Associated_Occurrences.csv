@@ -1,0 +1,240 @@
+﻿source_row,eventID,occurrenceID,basisOfRecord,eventDate,commonName,scientificName,occurrenceStatus,organismQuantity,organismQuantityType,taxonRank,kingdom,countryCode,decimalLatitude,decimalLongitude
+2,NS-INS-MT-149,NS-INS-MT-149-1,HumanObservation,2026-09-14T00:00:00,,Athetis hospes,present,2,individual,species,animalia,SCT,,
+3,,NS-INS-MT-149-2,HumanObservation,2026-09-14T00:00:00,,Celypha lacunana,present,2,individual,species,animalia,SCT,,
+4,,NS-INS-MT-149-3,HumanObservation,2026-09-14T00:00:00,,Halyzia sedecimguttata,present,1,individual,species,animalia,SCT,,
+5,,NS-INS-MT-149-4,HumanObservation,2026-09-14T00:00:00,,Phiaris palustrana,present,1,individual,species,animalia,SCT,,
+6,,NS-INS-MT-149-5,HumanObservation,2026-09-14T00:00:00,,Anchoscelis lunosa,present,1,individual,species,animalia,SCT,,
+7,,NS-INS-MT-149-6,HumanObservation,2026-09-14T00:00:00,,Phlogophora meticulosa,present,1,individual,species,animalia,SCT,,
+8,,NS-INS-MT-149-7,HumanObservation,2026-09-14T00:00:00,,Noctua pronuba,present,1,individual,species,animalia,SCT,,
+9,,NS-INS-MT-149-8,HumanObservation,2026-09-14T00:00:00,,Eugnorisma glareosa,present,5,individual,species,animalia,SCT,,
+10,,NS-INS-MT-149-9,HumanObservation,2026-09-14T00:00:00,,Aporophyla nigra,present,2,individual,species,animalia,SCT,,
+11,,NS-INS-MT-149-10,HumanObservation,2026-09-14T00:00:00,,Gortyna flavago,present,7,individual,species,animalia,SCT,,
+12,,NS-INS-MT-149-11,HumanObservation,2026-09-14T00:00:00,,Xestia xanthographa,present,14,individual,species,animalia,SCT,,
+13,,NS-INS-MT-149-12,HumanObservation,2026-09-14T00:00:00,,Forficula auricularia,present,1,individual,species,animalia,SCT,,
+14,,NS-INS-MT-149-13,HumanObservation,2026-09-14T00:00:00,,Pedicia rivosa,present,1,individual,species,animalia,SCT,,
+15,,NS-INS-MT-149-14,HumanObservation,2026-09-14T00:00:00,,Colostygia pectinataria,present,3,individual,species,animalia,SCT,,
+16,,NS-INS-MT-149-15,HumanObservation,2026-09-14T00:00:00,,Athalia rosae,present,1,individual,species,animalia,SCT,,
+17,,NS-INS-MT-149-16,HumanObservation,2026-09-14T00:00:00,,Trichoptera,present,3,individual,order,animalia,SCT,,
+18,,NS-INS-MT-149-17,HumanObservation,2026-09-14T00:00:00,,Arachnida,present,2,individual,class,animalia,SCT,,
+19,,NS-INS-MT-149-18,HumanObservation,2026-09-14T00:00:00,,Valenzuela burmeisteri ,present,1,individual,species,animalia,SCT,,
+20,,NS-INS-MT-149-19,HumanObservation,2026-09-14T00:00:00,,Rivula sericealis,present,1,individual,species,animalia,SCT,,
+21,,NS-INS-MT-149-20,HumanObservation,2026-09-14T00:00:00,,Netelia,present,2,individual,genus,animalia,SCT,,
+22,,NS-INS-MT-149-21,HumanObservation,2026-09-14T00:00:00,,Chloroclysta siterata,present,2,individual,species,animalia,SCT,,
+23,,NS-INS-MT-149-22,HumanObservation,2026-09-14T00:00:00,,Limoniidae,present,1,individual,family,animalia,SCT,,
+24,,NS-INS-MT-149-23,HumanObservation,2026-09-14T00:00:00,,Xestia c-nigrum,present,1,individual,species,animalia,SCT,,
+25,,NS-INS-MT-149-24,HumanObservation,2026-09-14T00:00:00,,Denticucullus pygmina,present,1,individual,species,animalia,SCT,,
+26,,NS-INS-MT-149-25,HumanObservation,2026-09-14T00:00:00,,Nicrophorus investigator,present,6,individual,species,animalia,SCT,,
+27,,NS-INS-MT-149-26,HumanObservation,2026-09-14T00:00:00,,Tipulidae,present,33,individual,family,animalia,SCT,,
+28,,NS-INS-MT-149-27,HumanObservation,2026-09-14T00:00:00,,Diptera,present,8,individual,order,animalia,SCT,,
+29,SS-INS-MT-149,SS-INS-MT-149-1,HumanObservation,2026-09-15T00:00:00,,Ennomos alniaria,present,1,individual,species,animalia,SCT,,
+30,,SS-INS-MT-149-2,HumanObservation,2026-09-16T00:00:00,,Denticucullus pygmina,present,5,individual,species,animalia,SCT,,
+31,,SS-INS-MT-149-3,HumanObservation,2026-09-17T00:00:00,,Photedes minima,present,1,individual,species,animalia,SCT,,
+32,,SS-INS-MT-149-4,HumanObservation,2026-09-18T00:00:00,,Xestia xanthographa,present,7,individual,species,animalia,SCT,,
+33,,SS-INS-MT-149-5,HumanObservation,2026-09-19T00:00:00,,Noctua comes,present,1,individual,species,animalia,SCT,,
+34,,SS-INS-MT-149-6,HumanObservation,2026-09-20T00:00:00,,Aporophyla nigra,present,2,individual,species,animalia,SCT,,
+35,,SS-INS-MT-149-7,HumanObservation,2026-09-21T00:00:00,,Colostygia pectinataria,present,2,individual,species,animalia,SCT,,
+36,,SS-INS-MT-149-8,HumanObservation,2026-09-22T00:00:00,,Dysstroma truncata truncata,present,1,individual,species,animalia,SCT,,
+37,,SS-INS-MT-149-9,HumanObservation,2026-09-23T00:00:00,,Agonopterix yeatiana,present,1,individual,species,animalia,SCT,,
+38,,SS-INS-MT-149-10,HumanObservation,2026-09-24T00:00:00,,Acleris aspersana,present,1,individual,species,animalia,SCT,,
+39,,SS-INS-MT-149-11,HumanObservation,2026-09-25T00:00:00,,Tipulidae,present,1,individual,family,animalia,SCT,,
+40,NS-INS-SN-149-H1,NS-INS-SN-149-H1-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,3,individuals,order,Animalia,SCT,,
+41,,NS-INS-SN-149-H1-2,HumanObservation,2026-09-14T00:00:00,,Diptera,present,1,individuals,order,Animalia,SCT,,
+42,,NS-INS-SN-149-H1-3,HumanObservation,2026-09-14T00:00:00,,Coleoptera,present,1,individuals,order,Animalia,SCT,,
+43,,NS-INS-SN-149-H1-4,HumanObservation,2026-09-14T00:00:00,,Lochmaea suturalis,present,1,individuals,species,Animalia,SCT,,
+44,NS-INS-SN-149-H2,NS-INS-SN-149-H2-1,HumanObservation,2026-09-14T00:00:00,,Tetranychidae,present,1,individuals,family,Animalia,SCT,,
+45,,NS-INS-SN-149-H2-2,HumanObservation,2026-09-14T00:00:00,,Stygnocoris sabulosus,present,1,individuals,species,Animalia,SCT,,
+46,,NS-INS-SN-149-H2-3,HumanObservation,2026-09-14T00:00:00,,Diptera,present,1,individuals,order,Animalia,SCT,,
+47,,NS-INS-SN-149-H2-4,HumanObservation,2026-09-14T00:00:00,,Arachnida,present,1,individuals,order,Animalia,SCT,,
+48,NS-INS-SN-149-H3,NS-INS-SN-149-H3-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,3,individuals,order,Animalia,SCT,,
+49,NS-INS-SN-149-H4,NS-INS-SN-149-H4-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,1,individuals,order,Animalia,SCT,,
+50,,NS-INS-SN-149-H4-2,HumanObservation,2026-09-14T00:00:00,,Diptera,present,1,individuals,order,Animalia,SCT,,
+51,,NS-INS-SN-149-H4-3,HumanObservation,2026-09-14T00:00:00,,Lochmaea suturalis,present,1,individuals,species,Animalia,SCT,,
+52,,NS-INS-SN-149-H4-4,HumanObservation,2026-09-14T00:00:00,,Nabis ericetorum,present,1,individuals,species,Animalia,SCT,,
+53,,NS-INS-SN-149-H4-5,HumanObservation,2026-09-14T00:00:00,,Gymnoscelis rufifasciata,present,1,individuals,species,Animalia,SCT,,
+54,NS-INS-SN-149-H5,NS-INS-SN-149-H5-1,HumanObservation,2026-09-14T00:00:00,,Diptera,present,1,individuals,order,Animalia,SCT,,
+55,,NS-INS-SN-149-H5-2,HumanObservation,2026-09-14T00:00:00,,Lochmaea suturalis,present,1,individuals,species,Animalia,SCT,,
+56,,NS-INS-SN-149-H5-3,HumanObservation,2026-09-14T00:00:00,,Orthotylus ericetorum,present,3,individuals,species,Animalia,SCT,,
+57,NS-INS-SN-149-H6,NS-INS-SN-149-H6-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,2,individuals,order,Animalia,SCT,,
+58,,NS-INS-SN-149-H6-2,HumanObservation,2026-09-14T00:00:00,,Arachnida,present,1,individuals,order,Animalia,SCT,,
+59,,NS-INS-SN-149-H6-3,HumanObservation,2026-09-14T00:00:00,,Lochmaea suturalis,present,1,individuals,species,Animalia,SCT,,
+60,,NS-INS-SN-149-H6-4,HumanObservation,2026-09-14T00:00:00,,Chrysomelidae alticini,present,1,individuals,tribe,Animalia,SCT,,
+61,,NS-INS-SN-149-H6-5,HumanObservation,2026-09-14T00:00:00,,Xestia agathina,present,1,individuals,species,Animalia,SCT,,
+62,,NS-INS-SN-149-H6-6,HumanObservation,2026-09-14T00:00:00,,Luctridae,present,1,individuals,order,Animalia,SCT,,
+63,,NS-INS-SN-149-H6-7,HumanObservation,2026-09-14T00:00:00,,Orthotylus ericetorum,present,1,individuals,species,Animalia,SCT,,
+64,,NS-INS-SN-149-H6-8,HumanObservation,2026-09-14T00:00:00,,Lepidoptera,present,1,individuals,order,Animalia,SCT,,
+65,NS-INS-SN-149-H7,NS-INS-SN-149-H7-1,HumanObservation,2026-09-14T00:00:00,,Diptera,present,2,individuals,order,Animalia,SCT,,
+66,,NS-INS-SN-149-H7-2,HumanObservation,2026-09-14T00:00:00,,Arachnida,present,2,individuals,order,Animalia,SCT,,
+67,,NS-INS-SN-149-H7-3,HumanObservation,2026-09-14T00:00:00,,Lochmaea suturalis,present,2,individuals,species,Animalia,SCT,,
+68,,NS-INS-SN-149-H7-4,HumanObservation,2026-09-14T00:00:00,,Eupithecia centaureata,present,1,individuals,species,Animalia,SCT,,
+69,,NS-INS-SN-149-H7-5,HumanObservation,2026-09-14T00:00:00,,Cicadellidae,present,1,individuals,family,Animalia,SCT,,
+70,,NS-INS-SN-149-H7-6,HumanObservation,2026-09-14T00:00:00,,Orthotylus ericetorum,present,1,individuals,species,Animalia,SCT,,
+71,NS-INS-SN-149-BG1,NS-INS-SN-149-Bog1-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,2,individuals,order,Animalia,SCT,,
+72,,NS-INS-SN-149-Bog1-2,HumanObservation,2026-09-14T00:00:00,,Diptera,present,1,individuals,order,Animalia,SCT,,
+73,,NS-INS-SN-149-Bog1-3,HumanObservation,2026-09-14T00:00:00,,Tipulidae,present,1,individuals,family,Animalia,SCT,,
+74,,NS-INS-SN-149-Bog1-4,HumanObservation,2026-09-14T00:00:00,,Macrothylacia rubi,present,3,individuals,species,Animalia,SCT,,
+75,,NS-INS-SN-149-Bog1-5,HumanObservation,2026-09-14T00:00:00,,Lochmaea suturalis,present,1,individuals,species,Animalia,SCT,,
+76,,NS-INS-SN-149-Bog1-6,HumanObservation,2026-09-14T00:00:00,,Tetranychidae,present,1,individuals,family,Animalia,SCT,,
+77,,NS-INS-SN-149-Bog1-7,HumanObservation,2026-09-14T00:00:00,,Cicadellidae,present,2,individuals,family,Animalia,SCT,,
+78,NS-INS-SN-149-W1,NS-INS-SN-149-W1-1,HumanObservation,2026-09-14T00:00:00,,Diptera,present,8,individuals,order,Animalia,SCT,,
+79,,NS-INS-SN-149-W1-2,HumanObservation,2026-09-14T00:00:00,,Arachnida,present,1,individuals,order,Animalia,SCT,,
+80,NS-INS-SN-149-W2,NS-INS-SN-149-W2-1,HumanObservation,2026-09-14T00:00:00,,Diptera,present,12,individuals,order,Animalia,SCT,,
+81,,NS-INS-SN-149-W2-2,HumanObservation,2026-09-14T00:00:00,,Arachnida,present,1,individuals,order,Animalia,SCT,,
+82,,NS-INS-SN-149-W2-3,HumanObservation,2026-09-14T00:00:00,,Hemiptera,present,3,individuals,order,Animalia,SCT,,
+83,NS-INS-SN-149-W3,NS-INS-SN-149-W3-1,HumanObservation,2026-09-14T00:00:00,,Diptera,present,7,individuals,order,Animalia,SCT,,
+84,NS-INS-SN-149-B1,NS-INS-SN-149-B1-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,5,individuals,order,Animalia,SCT,,
+85,,NS-INS-SN-149-B1-2,HumanObservation,2026-09-14T00:00:00,,Scatopse notata,present,1,individuals,species,Animalia,SCT,,
+86,,NS-INS-SN-149-B1-3,HumanObservation,2026-09-14T00:00:00,,Araneae,present,3,individuals,order,Animalia,SCT,,
+87,NS-INS-SN-149-B2,NS-INS-SN-149-B2-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,9,individuals,order,Animalia,SCT,,
+88,,NS-INS-SN-149-B2-2,HumanObservation,2026-09-14T00:00:00,,Hymenoptera,present,1,individuals,order,Animalia,SCT,,
+89,,NS-INS-SN-149-B2-3,HumanObservation,2026-09-14T00:00:00,,Scatopse notata,present,1,individuals,species,Animalia,SCT,,
+90,NS-INS-SN-149-B3,NS-INS-SN-149-B3-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,3,individuals,order,Animalia,SCT,,
+91,,NS-INS-SN-149-B3-2,HumanObservation,2026-09-14T00:00:00,,Scatopse notata,present,1,individuals,species,Animalia,SCT,,
+92,,NS-INS-SN-149-B3-3,HumanObservation,2026-09-14T00:00:00,,Collembola,present,2,individuals,class,Animalia,SCT,,
+93,NS-INS-SN-149-B4,NS-INS-SN-149-B4-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,11,individuals,order,Animalia,SCT,,
+94,,NS-INS-SN-149-B4-2,HumanObservation,2026-09-14T00:00:00,,Araneae,present,1,individuals,order,Animalia,SCT,,
+95,,NS-INS-SN-149-B4-3,HumanObservation,2026-09-14T00:00:00,,Scatopse notata,present,1,individuals,species,Animalia,SCT,,
+96,,NS-INS-SN-149-B4-4,HumanObservation,2026-09-14T00:00:00,,Psychodidae,present,1,individuals,family,Animalia,SCT,,
+97,NS-INS-SN-149-B5,NS-INS-SN-149-B5-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,9,individuals,order,Animalia,SCT,,
+98,,NS-INS-SN-149-B5-2,HumanObservation,2026-09-14T00:00:00,,Scatopse notata,present,1,individuals,species,Animalia,SCT,,
+99,,NS-INS-SN-149-B5-3,HumanObservation,2026-09-14T00:00:00,,Araneae,present,1,individuals,order,Animalia,SCT,,
+100,,NS-INS-SN-149-B5-4,HumanObservation,2026-09-14T00:00:00,,Formicidae,present,1,individuals,family,Animalia,SCT,,
+101,NS-INS-SN-149-B6,NS-INS-SN-149-B6-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,5,individuals,order,Animalia,SCT,,
+102,,NS-INS-SN-149-B6-2,HumanObservation,2026-09-14T00:00:00,,Aphididae,present,1,individuals,family,Animalia,SCT,,
+103,,NS-INS-SN-149-B6-3,HumanObservation,2026-09-14T00:00:00,,Collembola,present,2,individuals,class,Animalia,SCT,,
+104,NS-INS-SN-149-B7,NS-INS-SN-149-B7-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,4,individuals,order,Animalia,SCT,,
+105,,NS-INS-SN-149-B7-2,HumanObservation,2026-09-14T00:00:00,,Culicidae,present,1,individuals,family,Animalia,SCT,,
+106,,NS-INS-SN-149-B7-3,HumanObservation,2026-09-14T00:00:00,,Tipulidae,present,1,individuals,family,Animalia,SCT,,
+107,NS-INS-SN-149-B8,NS-INS-SN-149-B8-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,7,individuals,order,Animalia,SCT,,
+108,,NS-INS-SN-149-B8-2,HumanObservation,2026-09-14T00:00:00,,Gelis,present,1,individuals,genus,Animalia,SCT,,
+109,NS-INS-SN-149-B9,NS-INS-SN-149-B9-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,8,individuals,order,Animalia,SCT,,
+110,,NS-INS-SN-149-B9-2,HumanObservation,2026-09-14T00:00:00,,Mesembrina meridiana,present,1,individuals,species,Animalia,SCT,,
+111,,NS-INS-SN-149-B9-3,HumanObservation,2026-09-14T00:00:00,,Araneae,present,1,individuals,order,Animalia,SCT,,
+112,,NS-INS-SN-149-B9-4,HumanObservation,2026-09-14T00:00:00,,Hymenoptera,present,2,individuals,order,Animalia,SCT,,
+113,NS-INS-SN-149-B10,NS-INS-SN-149-B10-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,2,individuals,order,Animalia,SCT,,
+114,,NS-INS-SN-149-B10-2,HumanObservation,2026-09-14T00:00:00,,Gelis,present,1,individuals,genus,Animalia,SCT,,
+115,,NS-INS-SN-149-B10-3,HumanObservation,2026-09-14T00:00:00,,Sepsis,present,1,individuals,genus,Animalia,SCT,,
+116,NS-INS-SN-149-B11,NS-INS-SN-149-B11-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,6,individuals,order,Animalia,SCT,,
+117,,NS-INS-SN-149-B11-2,HumanObservation,2026-09-14T00:00:00,,Araneae,present,2,individuals,order,Animalia,SCT,,
+118,,NS-INS-SN-149-B11-3,HumanObservation,2026-09-14T00:00:00,,Hymenoptera,present,1,individuals,order,Animalia,SCT,,
+119,NS-INS-SN-149-B12,NS-INS-SN-149-B12-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,9,individuals,order,Animalia,SCT,,
+120,,NS-INS-SN-149-B12-2,HumanObservation,2026-09-14T00:00:00,,Collembola,present,1,individuals,class,Animalia,SCT,,
+121,NS-INS-SN-149-B13,NS-INS-SN-149-B13-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,10,individuals,order,Animalia,SCT,,
+122,,NS-INS-SN-149-B13-2,HumanObservation,2026-09-14T00:00:00,,Aphididae,present,2,individuals,family,Animalia,SCT,,
+123,,NS-INS-SN-149-B13-3,HumanObservation,2026-09-14T00:00:00,,Araneae,present,1,individuals,order,Animalia,SCT,,
+124,,NS-INS-SN-149-B13-4,HumanObservation,2026-09-14T00:00:00,,Collembola,present,3,individuals,class,Animalia,SCT,,
+125,NS-INS-SN-149-B14,NS-INS-SN-149-B14-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,8,individuals,order,Animalia,SCT,,
+126,,NS-INS-SN-149-B14-2,HumanObservation,2026-09-14T00:00:00,,Aphididae,present,1,individuals,family,Animalia,SCT,,
+127,NS-INS-SN-149-B15,NS-INS-SN-149-B15-1,HumanObservation,2026-09-14T00:00:00,,Ixodida,present,9,individuals,order,Animalia,SCT,,
+128,,NS-INS-SN-149-B15-2,HumanObservation,2026-09-14T00:00:00,,Neophilaenus,present,1,individuals,genus,Animalia,SCT,,
+129,,NS-INS-SN-149-B15-3,HumanObservation,2026-09-14T00:00:00,,Araneae,present,1,individuals,order,Animalia,SCT,,
+130,SS-INS-SN-159-B1,SS-INS-SN-159-B1-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,12,individuals,order,Animalia,SCT,,
+131,,SS-INS-SN-159-B1-2,HumanObservation,2026-09-15T00:00:00,,Culicidae,present,1,individuals,family,Animalia,SCT,,
+132,SS-INS-SN-159-B2,SS-INS-SN-159-B2-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,5,individuals,order,Animalia,SCT,,
+133,,SS-INS-SN-159-B2-2,HumanObservation,2026-09-15T00:00:00,,Miridae,present,1,individuals,family,Animalia,SCT,,
+134,SS-INS-SN-159-B3,SS-INS-SN-159-B3-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,3,individuals,order,Animalia,SCT,,
+135,,SS-INS-SN-159-B3-2,HumanObservation,2026-09-15T00:00:00,,Syrphidae,present,1,individuals,family,Animalia,SCT,,
+136,SS-INS-SN-159-B4,SS-INS-SN-159-B4-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,5,individuals,order,Animalia,SCT,,
+137,SS-INS-SN-159-B5,SS-INS-SN-159-B5-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,7,individuals,order,Animalia,SCT,,
+138,,SS-INS-SN-159-B5-2,HumanObservation,2026-09-15T00:00:00,,Culicidae,present,1,individuals,family,Animalia,SCT,,
+139,SS-INS-SN-159-B6,SS-INS-SN-159-B6-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,4,individuals,order,Animalia,SCT,,
+140,,SS-INS-SN-159-B6-2,HumanObservation,2026-09-15T00:00:00,,Mesembrina meridiana,present,1,individuals,species,Animalia,SCT,,
+141,,SS-INS-SN-159-B6-3,HumanObservation,2026-09-15T00:00:00,,Araneae,present,1,individuals,order,Animalia,SCT,,
+142,SS-INS-SN-159-B7,SS-INS-SN-159-B7-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,9,individuals,order,Animalia,SCT,,
+143,,SS-INS-SN-159-B7-2,HumanObservation,2026-09-15T00:00:00,,Braconidae,present,1,individuals,family,Animalia,SCT,,
+144,,SS-INS-SN-159-B7-3,HumanObservation,2026-09-15T00:00:00,,Araneae,present,2,individuals,order,Animalia,SCT,,
+145,SS-INS-SN-159-B8,SS-INS-SN-159-B8-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,5,individuals,order,Animalia,SCT,,
+146,,SS-INS-SN-159-B8-2,HumanObservation,2026-09-15T00:00:00,,Psocodea,present,1,individuals,order,Animalia,SCT,,
+147,SS-INS-SN-159-B9,SS-INS-SN-159-B9-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,8,individuals,order,Animalia,SCT,,
+148,,SS-INS-SN-159-B9-2,HumanObservation,2026-09-15T00:00:00,,Hymenoptera,present,1,individuals,order,Animalia,SCT,,
+149,,SS-INS-SN-159-B9-3,HumanObservation,2026-09-15T00:00:00,,Collembola,present,1,individuals,class,Animalia,SCT,,
+150,,SS-INS-SN-159-B9-4,HumanObservation,2026-09-15T00:00:00,,Formicidae,present,1,individuals,family,Animalia,SCT,,
+151,SS-INS-SN-159-B10,SS-INS-SN-159-B10-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,2,individuals,order,Animalia,SCT,,
+152,,SS-INS-SN-159-B10-2,HumanObservation,2026-09-15T00:00:00,,Formicidae,present,1,individuals,family,Animalia,SCT,,
+153,,SS-INS-SN-159-B10-3,HumanObservation,2026-09-15T00:00:00,,Collembola,present,1,individuals,class,Animalia,SCT,,
+154,SS-INS-SN-159-B11,SS-INS-SN-159-B11-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,1,individuals,order,Animalia,SCT,,
+155,SS-INS-SN-159-B12,SS-INS-SN-159-B12-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,1,individuals,order,Animalia,SCT,,
+156,,SS-INS-SN-159-B12-2,HumanObservation,2026-09-15T00:00:00,,Formicidae,present,1,individuals,family,Animalia,SCT,,
+157,SS-INS-SN-159-B13,SS-INS-SN-159-B13-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,2,individuals,order,Animalia,SCT,,
+158,,SS-INS-SN-159-B13-2,HumanObservation,2026-09-15T00:00:00,,Araneae,present,1,individuals,order,Animalia,SCT,,
+159,,SS-INS-SN-159-B13-3,HumanObservation,2026-09-15T00:00:00,,Coleoptera,present,1,individuals,order,Animalia,SCT,,
+160,SS-INS-SN-159-B14,SS-INS-SN-159-B14-1,HumanObservation,2026-09-15T00:00:00,,Ixodida,present,1,individuals,order,Animalia,SCT,,
+161,,SS-INS-SN-159-B14-2,HumanObservation,2026-09-15T00:00:00,,Lepidoptera,present,1,individuals,order,Animalia,SCT,,
+162,,SS-INS-SN-159-B14-3,HumanObservation,2026-09-15T00:00:00,,Coleoptera,present,1,individuals,order,Animalia,SCT,,
+163,NS-INS-SN-149-AG1,NS-INS-SN-149-AG1-1,HumanObservation,2026-09-14T00:00:00,harvestman,Opiliones,present,1,individuals,order,Animalia,SCT,55.706033,-5.278633
+164,,NS-INS-SN-149-AG1-2,HumanObservation,2026-09-14T00:00:00,tick,Ixodida,present,3,individuals,order,Animalia,SCT,55.706033,-5.278633
+165,,NS-INS-SN-149-AG1-3,HumanObservation,2026-09-14T00:00:00,spider,Aranae,present,1,individuals,order,Animalia,SCT,55.706033,-5.278633
+166,,NS-INS-SN-149-AG1-4,HumanObservation,2026-09-14T00:00:00,leafhopper,Cicadellidae,present,1,individuals,family,Animalia,SCT,55.706033,-5.278633
+167,,NS-INS-SN-149-AG1-5,HumanObservation,2026-09-14T00:00:00,fly,Diptera,present,2,individuals,order,Animalia,SCT,55.706033,-5.278633
+168,,NS-INS-SN-149-AG1-6,HumanObservation,2026-09-14T00:00:00,moth (larvae),Lepidoptera,present,1,individuals,order,Animalia,SCT,55.706033,-5.278633
+169,NS-INS-SN-149-AG2,NS-INS-SN-149-AG2-1,HumanObservation,2026-09-14T00:00:00,spider,Aranae,present,2,individuals,order,Animalia,SCT,55.706,-5.27835
+170,,NS-INS-SN-149-AG2-2,HumanObservation,2026-09-14T00:00:00,fly,Diptera,present,1,individuals,order,Animalia,SCT,55.706,-5.27835
+171,,NS-INS-SN-149-AG2-3,HumanObservation,2026-09-14T00:00:00,tick,Ixodida,present,4,individuals,order,Animalia,SCT,55.706,-5.27835
+172,NS-INS-SN-149-AG3,NS-INS-SN-149-AG3-1,HumanObservation,2026-09-14T00:00:00,moth (larvae),Lepidoptera,present,3,individuals,order,Animalia,SCT,55.7059,-5.278017
+173,,NS-INS-SN-149-AG3-2,HumanObservation,2026-09-14T00:00:00,fly,Diptera,present,5,individuals,order,Animalia,SCT,55.7059,-5.278017
+174,,NS-INS-SN-149-AG3-3,HumanObservation,2026-09-14T00:00:00,spider,Aranae,present,2,individuals,order,Animalia,SCT,55.7059,-5.278017
+175,,NS-INS-SN-149-AG3-4,HumanObservation,2026-09-14T00:00:00,tick,Ixodida,present,3,individuals,order,Animalia,SCT,55.7059,-5.278017
+176,NS-INS-SN-149-AG4,NS-INS-SN-149-AG4-1,HumanObservation,2026-09-14T00:00:00,beetle,Coleoptera ,present,1,individuals,order,Animalia,SCT,55.705833,-5.277717
+177,,NS-INS-SN-149-AG4-2,HumanObservation,2026-09-14T00:00:00,tick,Ixodida,present,1,individuals,order,Animalia,SCT,55.705833,-5.277717
+178,NS-INS-SN-149-AG5,NS-INS-SN-149-AG5-1,HumanObservation,2026-09-14T00:00:00,leafhopper,Hemiptera,present,2,individuals,order,Animalia,SCT,55.7057,-5.277533
+179,,NS-INS-SN-149-AG5-2,HumanObservation,2026-09-14T00:00:00,fly,Diptera,present,4,individuals,order,Animalia,SCT,55.7057,-5.277533
+180,NS-INS-SN-149-AG6,NS-INS-SN-149-AG6-1,HumanObservation,2026-09-14T00:00:00,true bug,Hemiptera,present,1,individuals,order,Animalia,SCT,55.705567,-5.2772
+181,,NS-INS-SN-149-AG6-2,HumanObservation,2026-09-14T00:00:00,spider,Aranae,present,1,individuals,order,Animalia,SCT,55.705567,-5.2772
+182,NS-INS-SN-149-AG7,NS-INS-SN-149-AG7-1,HumanObservation,2026-09-14T00:00:00,leafhopper,Cicadellidae,present,4,individuals,family,Animalia,SCT,55.705433,-5.27715
+183,,NS-INS-SN-149-AG7-2,HumanObservation,2026-09-14T00:00:00,moth (larvae),Lepidoptera,present,3,individuals,order,Animalia,SCT,55.705433,-5.27715
+184,,NS-INS-SN-149-AG7-3,HumanObservation,2026-09-14T00:00:00,fly,Diptera,present,3,individuals,order,Animalia,SCT,55.705433,-5.27715
+185,,NS-INS-SN-149-AG7-4,HumanObservation,2026-09-14T00:00:00,tick,Ixodida,present,2,individuals,order,Animalia,SCT,55.705433,-5.27715
+186,,NS-INS-SN-149-AG7-5,HumanObservation,2026-09-14T00:00:00,moth (larvae),Hemiptera,present,2,individuals,order,Animalia,SCT,55.705433,-5.27715
+187,NS-INS-SN-149-AG8,NS-INS-SN-149-AG8-1,HumanObservation,2026-09-14T00:00:00,leafhopper,Cicadellidae,present,3,individuals,family,Animalia,SCT,55.705383,-5.277283
+188,,NS-INS-SN-149-AG8-2,HumanObservation,2026-09-14T00:00:00,fly,Diptera,present,2,individuals,order,Animalia,SCT,55.705383,-5.277283
+189,,NS-INS-SN-149-AG8-3,HumanObservation,2026-09-14T00:00:00,tick,Ixodida,present,5,individuals,order,Animalia,SCT,55.705383,-5.277283
+190,NS-INS-SN-149-AG9,NS-INS-SN-149-AG9-1,HumanObservation,2026-09-14T00:00:00,leafhopper,Hemiptera,present,1,individuals,family,Animalia,SCT,55.705217,-5.27705
+191,,NS-INS-SN-149-AG9-2,HumanObservation,2026-09-14T00:00:00,tick,Ixodida,present,4,individuals,order,Animalia,SCT,55.705217,-5.27705
+192,NS-INS-SN-149-AG10,NS-INS-SN-149-AG10-1,HumanObservation,2026-09-14T00:00:00,leafhopper,Hemiptera,present,4,individuals,family,Animalia,SCT,55.705083,-5.276767
+193,,NS-INS-SN-149-AG10-2,HumanObservation,2026-09-14T00:00:00,fly,Diptera,present,3,individuals,order,Animalia,SCT,55.705083,-5.276767
+194,SS-INS-SN-159-AG1,SS-INS-SN-159-AG1-1,HumanObservation,2026-09-15T00:00:00,plant bug,Miridae,present,3,individuals,family,Animalia,SCT,55.697517,-5.284417
+195,SS-INS-SN-159-AG2,SS-INS-SN-159-AG2-1,HumanObservation,2026-09-15T00:00:00,fly,Diptera,present,1,individuals,order,Animalia,SCT,55.69725,-5.284567
+196,,SS-INS-SN-159-AG2-2,HumanObservation,2026-09-15T00:00:00,plant bug,Miridae,present,6,individuals,family,Animalia,SCT,55.69725,-5.284567
+197,,SS-INS-SN-159-AG2-3,HumanObservation,2026-09-15T00:00:00,tick,Ixodida,present,2,individuals,order,Animalia,SCT,55.69725,-5.284567
+198,,SS-INS-SN-159-AG2-4,HumanObservation,2026-09-15T00:00:00,leafhopper,Cicadellidae,present,1,individuals,family,Animalia,SCT,55.69725,-5.284567
+199,SS-INS-SN-159-AG3,SS-INS-SN-159-AG3-1,HumanObservation,2026-09-15T00:00:00,spider,Aranae,present,1,individuals,order,Animalia,SCT,55.697483,-5.2861
+200,,SS-INS-SN-159-AG3-2,HumanObservation,2026-09-15T00:00:00,fly,Diptera,present,2,individuals,order,Animalia,SCT,55.697483,-5.2861
+201,SS-INS-SN-159-AG4,SS-INS-SN-159-AG4-1,HumanObservation,2026-09-15T00:00:00,moth (larvae),Lepidoptera,present,1,individuals,order,Animalia,SCT,55.698,-5.286483
+202,,SS-INS-SN-159-AG4-2,HumanObservation,2026-09-15T00:00:00,fly,Diptera,present,1,individuals,order,Animalia,SCT,55.698,-5.286483
+203,,SS-INS-SN-159-AG4-3,HumanObservation,2026-09-15T00:00:00,delphacid,Delphacidae,present,1,individuals,family,Animalia,SCT,55.698,-5.286483
+204,,SS-INS-SN-159-AG4-4,HumanObservation,2026-09-15T00:00:00,fly,Diptera,present,2,individuals,order,Animalia,SCT,55.698,-5.286483
+205,SS-INS-SN-159-AG5,SS-INS-SN-159-AG5-1,HumanObservation,2026-09-15T00:00:00,fly,Diptera,present,6,individuals,order,Animalia,SCT,55.698183,-5.286567
+206,,SS-INS-SN-159-AG5-2,HumanObservation,2026-09-15T00:00:00,leafhopper,Cicadellidae,present,1,individuals,family,Animalia,SCT,55.698183,-5.286567
+207,,SS-INS-SN-159-AG5-3,HumanObservation,2026-09-15T00:00:00,moth (larvae),Lepidoptera,present,1,individuals,order,Animalia,SCT,55.698183,-5.286567
+208,,SS-INS-SN-159-AG5-4,HumanObservation,2026-09-15T00:00:00,midge (larvae),Chironomidae,present,1,individuals,family,Animalia,SCT,55.698183,-5.286567
+209,SS-INS-SN-159-AG6,SS-INS-SN-159-AG6-1,HumanObservation,2026-09-15T00:00:00,delphacid,Delphacidae,present,2,individuals,family,Animalia,SCT,55.698233,-5.286817
+210,,SS-INS-SN-159-AG6-2,HumanObservation,2026-09-15T00:00:00,leafhopper,Cicadellidae,present,2,individuals,family,Animalia,SCT,55.698233,-5.286817
+211,,SS-INS-SN-159-AG6-3,HumanObservation,2026-09-15T00:00:00,tick,Ixodida,present,1,individuals,order,Animalia,SCT,55.698233,-5.286817
+212,,SS-INS-SN-159-AG6-4,HumanObservation,2026-09-15T00:00:00,spider,Aranae,present,2,individuals,order,Animalia,SCT,55.698233,-5.286817
+213,,SS-INS-SN-159-AG6-5,HumanObservation,2026-09-15T00:00:00,fly,Diptera,present,1,individuals,order,Animalia,SCT,55.698233,-5.286817
+214,,SS-INS-SN-159-AG6-6,HumanObservation,2026-09-15T00:00:00,moth (larvae),Lepidoptera,present,1,individuals,order,Animalia,SCT,55.698233,-5.286817
+215,SS-INS-SN-159-AG7,SS-INS-SN-159-AG7-1,HumanObservation,2026-09-15T00:00:00,fly,Diptera,present,1,individuals,order,Animalia,SCT,55.69835,-5.28705
+216,,SS-INS-SN-159-AG7-2,HumanObservation,2026-09-15T00:00:00,tick,Ixodida,present,5,individuals,order,Animalia,SCT,55.69835,-5.28705
+217,SS-INS-SN-159-AG8,SS-INS-SN-159-AG8-1,HumanObservation,2026-09-15T00:00:00,leafhopper,Cicadellidae,present,1,individuals,family,Animalia,SCT,55.69845,-5.2871
+218,,SS-INS-SN-159-AG8-2,HumanObservation,2026-09-15T00:00:00,fly,Diptera,present,3,individuals,order,Animalia,SCT,55.69845,-5.2871
+219,,SS-INS-SN-159-AG8-3,HumanObservation,2026-09-15T00:00:00,moth (larvae),Lepidoptera,present,1,individuals,order,Animalia,SCT,55.69845,-5.2871
+220,SS-INS-SN-159-AG9,SS-INS-SN-159-AG9-1,HumanObservation,2026-09-15T00:00:00,spider,Aranae,present,2,individuals,order,Animalia,SCT,55.698583,-5.287383
+221,,SS-INS-SN-159-AG9-2,HumanObservation,2026-09-15T00:00:00,tick,Ixodida,present,5,individuals,order,Animalia,SCT,55.698583,-5.287383
+222,,SS-INS-SN-159-AG9-3,HumanObservation,2026-09-15T00:00:00,leafhopper,Cicadellidae,present,2,individuals,family,Animalia,SCT,55.698583,-5.287383
+223,SS-INS-SN-159-S1,SS-INS-SN-159-S1-1,HumanObservation,2026-09-15T00:00:00,tick,Ixodida,present,8,individuals,order,Animalia,SCT,55.699,-5.285
+224,,SS-INS-SN-159-S1-2,HumanObservation,2026-09-15T00:00:00,beetle (larvae),Coleoptera,present,1,individuals,order,Animalia,SCT,55.699,-5.285
+225,SS-INS-SN-159-S2,SS-INS-SN-159-S2-2,HumanObservation,2026-09-15T00:00:00,tick,Ixodida,present,5,individuals,order,Animalia,SCT,55.698617,-5.285033
+226,,SS-INS-SN-159-S2-2,HumanObservation,2026-09-15T00:00:00,fly (ensign fly),Sepsidae,present,1,individuals,family,Animalia,SCT,55.698617,-5.285033
+227,SS-INS-SN-159-S3,SS-INS-SN-159-S3-1,HumanObservation,2026-09-15T00:00:00,fly (ensign fly),Tipulidae,present,1,individuals,family,Animalia,SCT,55.698183,-5.2849
+228,,SS-INS-SN-159-S3-2,HumanObservation,2026-09-15T00:00:00,fly (ensign fly),Sepsidae,present,1,individuals,family,Animalia,SCT,55.698183,-5.2849
+229,SS-INS-SN-159-S4,SS-INS-SN-159-S4-1,HumanObservation,2026-09-15T00:00:00,leafhopper,Cicadellidae,present,1,individuals,family,Animalia,SCT,55.69725,-5.284517
+230,,SS-INS-SN-159-S4-2,HumanObservation,2026-09-15T00:00:00,rove beetle ,Staphylinidae,present,1,individuals,family,Animalia,SCT,55.69725,-5.284517
+231,,SS-INS-SN-159-S4-3,HumanObservation,2026-09-15T00:00:00,lacewing,Neuroptera,present,1,individuals,order,Animalia,SCT,55.69725,-5.284517
+232,,SS-INS-SN-159-S4-4,HumanObservation,2026-09-15T00:00:00,tick,Ixodida,present,4,individuals,order,Animalia,SCT,55.69725,-5.284517
+233,SS-INS-SN-159-S5,SS-INS-SN-159-S5-1,HumanObservation,2026-09-15T00:00:00,spider,Aranae,present,1,individuals,order,Animalia,SCT,55.697217,-5.28495
+234,,SS-INS-SN-159-S5-2,HumanObservation,2026-09-15T00:00:00,plant bug,Miridae,present,1,individuals,family,Animalia,SCT,55.697217,-5.28495
+235,,SS-INS-SN-159-S5-3,HumanObservation,2026-09-15T00:00:00,delphacid,Delphacidae,present,2,individuals,family,Animalia,SCT,55.697217,-5.28495
+236,,SS-INS-SN-159-S5-4,HumanObservation,2026-09-15T00:00:00,fly (ensign fly),Sepsidae,present,1,individuals,family,Animalia,SCT,55.697217,-5.28495
+237,,SS-INS-SN-159-S5-5,HumanObservation,2026-09-15T00:00:00,beetle,Coleoptera,present,1,individuals,order,Animalia,SCT,55.697217,-5.28495
+238,,SS-INS-SN-159-S5-6,HumanObservation,2026-09-15T00:00:00,tick,Ixodida,present,2,individuals,order,Animalia,SCT,55.697217,-5.28495
+239,SS-INS-SN-159-S6,SS-INS-SN-159-S6-1,HumanObservation,2026-09-15T00:00:00,tick,Ixodida,present,3,individuals,order,Animalia,SCT,55.69735,-5.2858
+240,,SS-INS-SN-159-S6-2,HumanObservation,2026-09-15T00:00:00,spider,Aranae,present,4,individuals,order,Animalia,SCT,55.69735,-5.2858

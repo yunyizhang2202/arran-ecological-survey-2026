@@ -1,0 +1,4 @@
+﻿issue,eventID,finding,action
+previously_confirmed_omission,SS-BBS-AUBI-E159-2,NA_or_blank_only,Group previously said entry was omitted; latest source still contains NA. Do not interpret as no detection.
+previously_confirmed_omission,SS-BBS-AUBI-M169-1,NA_or_blank_only,Group previously said entry was omitted; latest source still contains NA. Do not interpret as no detection.
+occurrence_without_sampling_event,SS-BBS-AUBA-E139-1,Associated Occurrences row 360,Check the intended event identifier before linking.

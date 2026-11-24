@@ -1,0 +1,17 @@
+﻿source_row,eventID,occurrenceID,basisOfRecord,eventDate,Common Name,Species,What3Words,decimalLatitude,decimalLongitude,geodeticDatum,Misc. Notes,GroupID,ResearcherID
+2,SS-Veg-TS-139-1,SS-Veg-TS-139-1-I1,HumanObservation,13/09/26,Golden Eagle,Aquila chrysaetos,Soaring over North hill,,,,Sighting,Vegetation,RossN
+3,SS-Veg-TS-139-1,SS-Veg-TS-139-1-I2,HumanObservation,13/09/26,Sheep,Ovis spp.,clouds.ambition.shirts,,,,"Old,dried up Scta",Vegetation,RossN
+4,SS-Veg-TS-139-1,SS-Veg-TS-139-1-I3,HumanObservation,13/09/26,Sheep,Ovis spp.,uptown.approve.tent,,,,somewhat fresh scat,Vegetation,RossN
+5,SS-Veg-TS-149-1,SS-Veg-TS-149-1-I1,HumanObservation,14/09/26,Golden Eagle,Aquila chrysaetos,Soaring over South hill,,,,"10:28 AM, was being pestered by carrion crow",Vegetation,RossN
+6,SS-Veg-TS-149-1,SS-Veg-TS-149-1-I2,HumanObservation,14/09/26,Sheep,Ovis spp.,fruitcase.manliness.fixed,,,,Scat,Vegetation,RossN
+7,SS-Veg-TS-149-1,SS-Veg-TS-149-1-I3,HumanObservation,14/09/26,Slug,Arion Rufus/Vulgaris,thundered.visitors.invest,,,,Possible invasive species,Vegetation,RossN
+8,SS-Veg-TS-149-1,SS-Veg-TS-149-1-I4,HumanObservation,14/09/26,Red Deer,Cervus elaphus,expressed.compress.mountains,,,,Animal tracks,Vegetation,RossN
+9,SS-Veg-TS-149-1,SS-Veg-TS-149-1-I5,HumanObservation,14/09/26,Red Deer,Cervus elaphus,runs.earth.width,,,,Animal tracks,Vegetation,RossN
+10,SS-Veg-TS-149-1,SS-Veg-TS-149-1-I6,HumanObservation,14/09/26,Red Deer,Cervus elaphus,traversing South Hill West to East below ///housework.vocal.splits,,,,Animal sighting,Vegetation,RossN
+11,SS-Veg-TS-149-1,SS-Veg-TS-149-1-I7,HumanObservation,14/09/26,Red Deer,Cervus elaphus,cucumber.driftwood.ranch,,,,Scat,Vegetation,RossN
+12,SS-Veg-TS-149-2,SS-Veg-TS-149-2-I1,HumanObservation,14/09/26,Red Deer,Cervus elaphus,series.flat.braked,,,,Animal tracks,Vegetation,RossN
+13,SS-Veg-TS-149-2,SS-Veg-TS-149-2-I2,HumanObservation,14/09/26,Red Deer,Cervus elaphus,evolution.stickler.anchovies,,,,Animal tracks,Vegetation,RossN
+14,SS-Veg-TS-159-1,SS-Veg-TS-159-1-I1,HumanObservation,15/09/26,Grey Heron,Ardea cinerea,Northwest Corner of the bog (Loch a' Mhuilinn),,,,Animal sighting,Vegetation,RossN
+15,SS-Veg-TS-159-1,SS-Veg-TS-159-1-I2,HumanObservation,15/09/26,Red Deer,Cervus elaphus,attention.aviation.mouse ,,,,Animal tracks,Vegetation,RossN
+16,SS-Veg-TS-159-1,SS-Veg-TS-159-1-I3,HumanObservation,15/09/26,Red Deer,Cervus elaphus,dreading.strutted.engulfing,,,,Animal tracks,Vegetation,RossN
+17,SS-Veg-TS-159-2,SS-Veg-TS-159-2-I1,HumanObservation,15/09/26,Sheep,Ovis spp.,basically.masts.rewriting,,,,Scat,Vegetation,RossN

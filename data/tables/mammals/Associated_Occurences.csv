@@ -1,0 +1,20 @@
+﻿source_row,eventID,occurrenceID,basisOfRecord,eventDate,OccurenceTimeStamp,AirTemperature,DayOrNight,Common Name,ScientificName,QuantityIndividuals,HabitatType,ImageID,GroupID,decimalatitude,decimallongitdue,Direction
+2,NS-Mam-CT-139-1,NS-Mam-CT-139-1-1,CameraTrap,13/09/26,21:19:27,55°F,Night,Red Deer,Cervus elaphus ,1,Woodland,IMAG0023,Mammal,55.701111,-5.283056,109 E
+3,NS-Mam-CT-139-1,NS-Mam-CT-139-1-1,CameraTrap,13/09/26,21:19:52,55°F,Night,Red Deer,Cervus elaphus ,1,Woodland,IMAG0027,Mammal,55.701111,-5.283056,110 E
+4,NS-Mam-CT-159-1,NS-Mam-CT-159-1-1,CameraTrap,15/09/26,06:44:46,53°F,Morning,Red Deer,Cervus elaphus ,1,Woodland,IMAG0108,Mammal,55.701111,-5.283056,111 E
+5,NS-Mam-CT-159-1,NS-Mam-CT-159-1-2,CameraTrap,15/09/26,06:47:05,53°F,Morning,Red Deer,Cervus elaphus ,1,Woodland,IMAG0110,Mammal,55.701111,-5.283056,112 E
+6,NS-Mam-CT-159-1,NS-Mam-CT-159-1-3,CameraTrap,15/09/26,08:49:59,53°F,Morning,Red Squirrel,Sciurus vulgaris,1,Woodland,IMAG0120,Mammal,55.701111,-5.283056,113 E
+7,NS-Mam-CT-159-1,NS-Mam-CT-159-1-3,CameraTrap,15/09/26,09:01:51,53°F,Morning,Red Squirrel,Sciurus vulgaris,1,Woodland,IMAG0125,Mammal,55.701111,-5.283056,114 E
+8,NS-Mam-CT-159-1,NS-Mam-CT-159-1-4,CameraTrap,15/09/26,22:05:43,51°F,Night,Red Deer,Cervus elaphus ,1,Woodland,IMAG0145,Mammal,55.701111,-5.283056,115 E
+9,NS-Mam-CT-159-1,NS-Mam-CT-159-1-5,CameraTrap,15/09/26,22:06:17,51°F,Night,Red Deer,Cervus elaphus ,1,Woodland,IMAG0146,Mammal,55.701111,-5.283056,116 E
+10,NS-Mam-CT-169-1,NS-Mam-CT-169-1-1,CameraTrap,16/09/26,06:20:55,51°F,Night,Red Deer,Cervus elaphus ,1,Woodland,IMAG0149,Mammal,55.701111,-5.283056,117 E
+11,NS-Mam-CT-169-1,NS-Mam-CT-169-1-2,CameraTrap,16/09/26,06:21:18,51°F,Night,Red Deer,Cervus elaphus ,2,Woodland,IMAG0152,Mammal,55.701111,-5.283056,118 E
+12,NS-Mam-CT-169-1,NS-Mam-CT-169-1-3,CameraTrap,16/09/26,06:31:35,51°F,Night,Red Deer,Cervus elaphus ,1,Woodland,IMAG0155,Mammal,55.701111,-5.283056,119 E
+13,NS-Mam-CT-169-1,NS-Mam-CT-169-1-4,CameraTrap,16/09/26,06:57:22,50°F,Night,Red Deer,Cervus elaphus ,1,Woodland,IMAG0158,Mammal,55.701111,-5.283056,120 E
+14,NS-Mam-CT-169-1,NS-Mam-CT-169-1-6,CameraTrap,16/09/26,07:41:51,51°F,Morning,Red Squirrel,Sciurus vulgaris,1,Woodland,IMAG0168,Mammal,55.701111,-5.283056,122 E
+15,NS-Mam-CT-139-2,NS-Mam-CT-139-2-1,CameraTrap,13/09/26,20:27:27,50°F,Night,Red Deer,Cervus elaphus ,1,Improved Bracken,IMAG0007,Mammal,55.70352,-5.27959,40 E
+16,NS-Mam-CT-139-2,NS-Mam-CT-139-2-1,CameraTrap,13/09/26,20:33:01,51°F,Night,Red Deer,Cervus elaphus ,1,Improved Bracken,IMAG0021,Mammal,55.70352,-5.27959,41 E
+17,NS-Mam-CT-149-2,NS-Mam-CT-149-2-1,CameraTrap,14/09/26,06:56:04,50°F,Morning,Red Deer,Cervus elaphus ,1,Improved Bracken,IMAG0037,Mammal,55.70352,-5.27959,42 E
+18,NS-Mam-CT-149-2,NS-Mam-CT-149-2-2,CameraTrap,14/09/26,07:33:46,51°F,Morning,Red Deer,Cervus elaphus ,1,Improved Bracken,IMAG0046,Mammal,55.70352,-5.27959,43 E
+19,SS-Mam-CT-149-3,SS-Mam-CT-149-3-1,CameraTrap,14/09/26,06:53:55,53°F,Morning,Domesticated Cat,Felis catus,1,bog/grassland,IMAG0021,Mammal,55.706667,5.2765,51 NE
+20,SS-Mam-CT-159-3,SS-Mam-CT-159-3-1,CameraTrap,15/09/26,07:31:32,48°F,Morning,Red Deer,Cervus elaphus ,1,bog/grassland,IMAG0056,Mammal,55.706667,5.2765,51 NE

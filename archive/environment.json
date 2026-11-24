@@ -1,0 +1,10 @@
+{
+  "data_python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "pandas": "2.2.3",
+  "openpyxl": "3.1.5",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "gis_interpreter": "/usr/bin/python3",
+  "gis_dependency_versions": "See GIS environment in verification.json"
+}

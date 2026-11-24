@@ -1,0 +1,10 @@
+﻿source_row,eventID,eventDate,Timing,CameraID,samplingProtocol,Sampling Effort,SampleSizeValue,SampleSizeUnit,locationID (which hill),decimalLongitude,decimalLatitude,geodeticDatum,Altitude,LocationNotes,countryCode
+2,NS-Mam-CT-139-1,13/09/26,Night,Camera1,CameraTrap,1/2 camera days,,,North Hill,55.701111,-5.283056,WGS84,,Near intersecting woodland paths,SCT
+3,NS-Mam-CT-149-1,14/09/26,Entire Day,Camera1,CameraTrap,1 camera days,,,North Hill,55.701111,-5.283056,WGS84,,Near intersecting woodland paths,SCT
+4,NS-Mam-CT-159-1,15/09/26,Entire Day,Camera1,CameraTrap,1 camera day,,,North Hill,55.701111,-5.283056,WGS84,,Near intersecting woodland paths,SCT
+5,NS-Mam-CT-169-1,16/09/26,Morning,Camera1,CameraTrap,1/3 camera day,,,North Hill,55.701111,-5.283056,WGS84,,Near intersecting woodland paths,SCT
+6,NS-Mam-CT-139-2,13/09/26,Night,Camera2,CameraTrap,1/3 camera day,,,North Hill,55.70352,-5.27959,WGS84,,Pointing across the road at wildlife corridor under bracken,SCT
+7,NS-Mam-CT-149-2,14/09/26,Entire Day,Camera2,CameraTrap,1 camera day,,,North Hill,55.70352,-5.27959,WGS84,,Pointing across the road at wildlife corridor under bracken,SCT
+8,SS-Mam-CT-149-3,14/09/26,Entire Day,Camera3,CameraTrap,1 camera day,,,South Hill,55.706667,5.2765,WGS84,,Pointing at game trail across Grassland,SCT
+9,SS-Mam-CT-159-3,15/09/26,Entire Day,Camera3,CameraTrap,1 camera day,,,South Hill,55.706667,5.2765,WGS84,,Pointing at potential badger sett near bog,SCT
+10,SS-Mam-CT-169-3,16/09/26,Morning,Camera3,CameraTrap,1/3 camera days,,,South Hill,55.706667,5.2765,WGS84,,Pointing at potential badger sett near bog,SCT

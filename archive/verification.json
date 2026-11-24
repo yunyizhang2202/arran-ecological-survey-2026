@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-16",
+  "independent_clean_runs": 2,
+  "steps_per_run": 11,
+  "identical_structured_files": 86,
+  "structured_mismatches": [],
+  "source_files_unchanged_each_run": 91,
+  "source_observation_rows": 893,
+  "group_rows": {
+    "insect": 239,
+    "bird": 620,
+    "bog": 15,
+    "mammal": 19
+  },
+  "gis_dependencies": {
+    "gdal": "3.10.3",
+    "numpy": "2.2.4",
+    "matplotlib": "3.10.1"
+  },
+  "scope": "Frozen official/GBIF snapshot, not new network survey or renewed photo identification",
+  "figure_check": "Changed bog PNG viewed; remaining figures regenerated from previously reviewed code/data; no new visual review claimed"
+}
