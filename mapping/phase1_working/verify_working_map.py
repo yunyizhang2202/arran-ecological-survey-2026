@@ -24,7 +24,25 @@ with tempfile.TemporaryDirectory(prefix='arran_phase1_verify_') as temporary:
     assert project.mapLayersByName('Bog Phase 1 field sites (7)')[0].featureCount() == 7
     assert project.mapLayersByName('Bog habitat context only - no Phase 1 plant survey (2)')[0].featureCount() == 2
     layouts = [layout.name() for layout in project.layoutManager().layouts()]
-    assert len(layouts) == 2
+    candidate_count = project.mapLayersByName('Habitat polygons - editable')[0].featureCount()
+    assert len(layouts) == (4 if candidate_count else 2)
+    persisted_geometry_checks = None
+    if candidate_count:
+        candidates = list(project.mapLayersByName('Habitat polygons - editable')[0].getFeatures())
+        assert all(f.geometry().isGeosValid() for f in candidates)
+        assert all(f['verification_status'] == 'provisional imagery interpretation' for f in candidates)
+        rest = {f['site']: f.geometry() for f in project.mapLayersByName('Boundaries not yet delineated')[0].getFeatures()}
+        outlines = {f['site']: f.geometry() for f in project.mapLayersByName('Supplied plot boundaries')[0].getFeatures()}
+        for site, plot in outlines.items():
+            features = [f for f in candidates if f['site'] == site]
+            assert abs(sum(f.geometry().area() for f in features) + rest[site].area() - plot.area()) < .01
+            for i, feature in enumerate(features):
+                assert feature.geometry().difference(plot).area() < .001
+                for other in features[i + 1:]:
+                    assert feature.geometry().intersection(other.geometry()).area() < .001
+        persisted_geometry_checks = {'valid_geometries': True, 'nonoverlapping': True,
+                                      'clipped_to_plots': True, 'remainder_reconciles': True,
+                                      'field_verified_boundaries': 0}
     imagery = project.mapLayersByName('Sentinel-2 2026-09-11 - RGB 10 m')
     imagery_covers_maps = None
     if imagery:
@@ -33,8 +51,9 @@ with tempfile.TemporaryDirectory(prefix='arran_phase1_verify_') as temporary:
                                   for item in layout.items() if isinstance(item, QgsLayoutItemMap))
         assert imagery_covers_maps, 'Map layout extends beyond the downloaded image context'
     checks = {'all_layers_valid_after_relocation': True, 'no_original_absolute_source_paths': True,
-              'habitat_polygon_features': project.mapLayersByName('Habitat polygons - editable')[0].featureCount(),
+              'habitat_polygon_features': candidate_count,
               'note_positions': notes.featureCount(), 'layouts': layouts,
-              'primary_imagery_covers_complete_map_frames': imagery_covers_maps}
+              'primary_imagery_covers_complete_map_frames': imagery_covers_maps,
+              'persisted_boundary_checks': persisted_geometry_checks}
     (ROOT / 'portability_checks.json').write_text(json.dumps(checks, indent=2) + '\n')
     print(json.dumps(checks, indent=2))

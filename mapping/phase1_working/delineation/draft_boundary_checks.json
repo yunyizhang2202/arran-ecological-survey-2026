@@ -1,0 +1,30 @@
+{
+  "candidate_units": 6,
+  "units_with_provisional_source_code": 3,
+  "mixed_units_without_assigned_dominant_code": 3,
+  "all_boundaries_provisional": true,
+  "all_geometries_valid": true,
+  "overlap_area_within_tolerance": true,
+  "clipped_to_supplied_plots": true,
+  "unallocated_area_retained": true,
+  "field_verified_boundaries": 0,
+  "coverage": [
+    {
+      "site": "South",
+      "plot_area_ha": 69.68049013719596,
+      "candidate_geometry_ha": 18.005778147114533,
+      "not_delineated_ha": 51.67471199009567,
+      "candidate_geometry_percent": 25.84048721767374,
+      "interpretation": "Geometric draft coverage only; not a habitat-area estimate"
+    },
+    {
+      "site": "North",
+      "plot_area_ha": 74.96602649001852,
+      "candidate_geometry_ha": 72.5526433840666,
+      "not_delineated_ha": 2.4133831059515476,
+      "candidate_geometry_percent": 96.78069757869153,
+      "interpretation": "Geometric draft coverage only; not a habitat-area estimate"
+    }
+  ],
+  "method": "Manual visual tracing; no Voronoi, buffering or nearest-point habitat interpolation"
+}

@@ -1,11 +1,20 @@
 {
   "all_layers_valid_after_relocation": true,
   "no_original_absolute_source_paths": true,
-  "habitat_polygon_features": 0,
+  "habitat_polygon_features": 6,
   "note_positions": 48,
   "layouts": [
     "North Phase 1 working evidence",
-    "South Phase 1 working evidence"
+    "South Phase 1 working evidence",
+    "North provisional habitat boundaries",
+    "South provisional habitat boundaries"
   ],
-  "primary_imagery_covers_complete_map_frames": true
+  "primary_imagery_covers_complete_map_frames": true,
+  "persisted_boundary_checks": {
+    "valid_geometries": true,
+    "nonoverlapping": true,
+    "clipped_to_plots": true,
+    "remainder_reconciles": true,
+    "field_verified_boundaries": 0
+  }
 }

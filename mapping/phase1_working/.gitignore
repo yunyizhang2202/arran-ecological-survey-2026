@@ -15,6 +15,10 @@ imagery/*catalog.json
 imagery/selected_scenes.json
 tables/september2026_cloud_screen.csv
 imagery/S2B_30UUG_20260923_0_L2A_visual.tif
+# Boundary-map components are included in the combined review PDF.
+exports/North_Phase1_Boundary_Draft.*
+exports/South_Phase1_Boundary_Draft.*
+exports/Phase1_Boundary_Review_Sheet.pdf
 imagery/*_scl.tif
 !imagery/S2C_30UUG_20260911_1_L2A_scl.tif
 !imagery/S2C_30UUG_20261001_0_L2A_scl.tif

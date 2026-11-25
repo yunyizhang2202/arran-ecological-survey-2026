@@ -37,8 +37,11 @@ Mapped positions are not independent quadrats or habitat polygons.
 field-evidence layouts, the seven bog Phase 1 survey locations, two contextual
 bog locations without vegetation surveys, and an editable habitat polygon
 layer. Its export pack includes the map-linked target-note index. Habitat
-boundaries have not yet been digitised; the pack is a working basis for Phase 1
-habitat delineation. See the folder README for source and build details.
+boundaries now include six provisional interpretation units: three candidate
+patches retain field codes and three mixed units have no assigned dominant
+code. Undelineated ground remains explicit. The separate boundary-draft PDF
+and source-link tables support review; no boundary is field verified. See the
+folder README for source and build details.
 The August-October imagery search screened 54 scenes from 2026 and 56 from
 2025. A dated 11 September 2026 Sentinel-2 background and a clear 17 August
 2025 seasonal reference are now supplied with local cloud/shadow checks and

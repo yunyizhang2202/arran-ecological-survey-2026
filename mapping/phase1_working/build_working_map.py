@@ -68,10 +68,11 @@ def layer(name, geometry_type, fields, records):
     return saved
 
 
-def label_layer(target, expression, size=8):
+def label_layer(target, expression, size=8, force=False):
     settings = QgsPalLayerSettings()
     settings.fieldName = expression
     settings.isExpression = True
+    settings.displayAll = force
     fmt = QgsTextFormat()
     fmt.setFont(QFont('DejaVu Sans', size))
     fmt.setSize(size)
@@ -172,13 +173,20 @@ if habitats is None or not habitats.isValid():
 else:
     p.addMapLayer(habitats, False)
 habitats.setName('Habitat polygons - editable')
-habitats.renderer().setSymbol(QgsFillSymbol.createSimple({'color': '124,161,109,65',
-                                                         'outline_color': '#365833', 'outline_width': '.4', 'outline_style': 'dash'}))
+categories = []
+for code, title, color, style in [('A1', 'A1 - woodland candidate', '73,145,82,105', 'solid'),
+                                  ('A1.1', 'A1.1 - broadleaved woodland candidate', '73,145,82,105', 'solid'),
+                                  ('C1', 'C1 - bracken candidate', '218,153,65,110', 'solid'),
+                                  ('', 'Mixed unit - dominant code not assigned', '130,96,158,90', 'b_diagonal')]:
+    symbol = QgsFillSymbol.createSimple({'color': color, 'style': style,
+                                         'outline_color': '#4d3f56', 'outline_width': '.5', 'outline_style': 'dash'})
+    categories.append(QgsRendererCategory(code, symbol, title))
+habitats.setRenderer(QgsCategorizedSymbolRenderer('phase1_code', categories))
 for field, values in [('verification_status', ['provisional imagery interpretation', 'supported by field observations', 'field-verified boundary']),
                       ('confidence', ['low', 'moderate', 'high'])]:
     habitats.setEditorWidgetSetup(habitats.fields().indexOf(field), QgsEditorWidgetSetup('ValueMap', {'map': [{v: v} for v in values]}))
 metadata = habitats.metadata()
-metadata.setAbstract('Editable habitat boundaries. Initially empty: do not infer polygons from nearest points. Record imagery/date, field evidence and confidence for each digitised feature. Source plot outlines are survey limits, not habitat boundaries.')
+metadata.setAbstract('Provisional desk-traced interpretation units. A unit with a source code is a habitat-boundary hypothesis; an empty code means dominance across the mixed unit is unresolved. No boundary is field verified. Source plot outlines are survey limits, not habitat boundaries.')
 habitats.setMetadata(metadata)
 label_layer(habitats, 'coalesce("habitat_id",\'\') || \'  \' || coalesce("phase1_code",\'\')')
 tree = p.layerTreeRoot()
@@ -186,6 +194,12 @@ working = tree.insertGroup(0, '00 Phase 1 habitat delineation')
 working.addLayer(habitats)
 working.addLayer(bog)
 working.addLayer(context)
+undelineated = QgsVectorLayer(f'{gpkg}|layername=undelineated_areas', 'Boundaries not yet delineated', 'ogr')
+if undelineated.isValid():
+    p.addMapLayer(undelineated, False)
+    working.addLayer(undelineated)
+    undelineated.renderer().setSymbol(QgsFillSymbol.createSimple({'color': '130,130,130,55',
+                                                                 'style': 'f_diagonal', 'outline_style': 'no'}))
 
 
 def add_label(layout, value, x, y, width, height, size=10, bold=False):
@@ -225,9 +239,9 @@ for site in ['North', 'South']:
     nt.setName(f'{site} note positions')
     p.addMapLayer(nt, False)
     working.addLayer(nt).setItemVisibilityChecked(False)
-    layers = [habitats, nt, pos, outlines, background]
+    layers = [nt, pos, outlines, background]
     if site == 'South':
-        layers = [habitats, bog, context, nt, pos, outlines, background]
+        layers = [bog, context, nt, pos, outlines, background]
     item = QgsLayoutItemMap(layout)
     layout.addLayoutItem(item)
     item.attemptMove(QgsLayoutPoint(12, 41))
@@ -288,6 +302,97 @@ for site in ['North', 'South']:
 
 positions.setSubsetString('')
 notes.setSubsetString('')
+
+# Keep the observation layouts separate from the provisional delineation.
+if habitats.featureCount():
+    draft_background = next((r for r in imagery_layers if '2025-08-17' in r.name()), background)
+    for site in ['North', 'South']:
+        draft = habitats.clone()
+        draft.setName(f'{site} provisional units')
+        draft.setSubsetString(f'"site" = \'{site}\'')
+        label_layer(draft, '"habitat_id" || if("phase1_code" != \'\', \'  \' || "phase1_code", \'\')', 9, force=True)
+        p.addMapLayer(draft, False)
+        working.addLayer(draft).setItemVisibilityChecked(False)
+        plot = outlines.clone()
+        plot.setName(f'{site} survey outline')
+        plot.setSubsetString(f'"site" = \'{site}\'')
+        p.addMapLayer(plot, False)
+        working.addLayer(plot).setItemVisibilityChecked(False)
+        point = positions.clone()
+        point.setName('Source vegetation positions')
+        point.setSubsetString(f'"site" = \'{site}\'')
+        point.setRenderer(QgsSingleSymbolRenderer(QgsMarkerSymbol.createSimple({'name': 'circle', 'color': '#ffffff', 'outline_color': '#333333', 'size': '1.6'})))
+        point.setLabelsEnabled(False)
+        p.addMapLayer(point, False)
+        working.addLayer(point).setItemVisibilityChecked(False)
+        extent = QgsRectangle(plot.extent())
+        extent.scale(1.1)
+        layout = QgsPrintLayout(p)
+        layout.initializeDefaults()
+        layout.setName(f'{site} provisional habitat boundaries')
+        layout.pageCollection().pages()[0].setPageSize('A3', QgsLayoutItemPage.Landscape)
+        add_label(layout, f'{site} hillside: provisional boundary draft', 12, 8, 395, 14, 22, True)
+        add_label(layout, 'DESK DRAFT | Classification evidence: 2026 field records | Reference background: 17 August 2025, RGB 10 m', 12, 25, 395, 8, 10)
+        item = QgsLayoutItemMap(layout)
+        layout.addLayoutItem(item)
+        item.attemptMove(QgsLayoutPoint(12, 41))
+        item.attemptResize(QgsLayoutSize(295, 218))
+        item.setCrs(crs)
+        draft_layers = [point, draft]
+        if undelineated.isValid():
+            draft_layers.append(undelineated)
+        draft_layers.extend([plot, draft_background])
+        item.setLayers(draft_layers)
+        item.setKeepLayerSet(True)
+        item.zoomToExtent(extent)
+        item.setFrameEnabled(True)
+        legend = QgsLayoutItemLegend(layout)
+        legend.setTitle('Provisional interpretation')
+        legend.setLinkedMap(item)
+        legend.setLegendFilterByMapEnabled(True)
+        legend.setAutoUpdateModel(False)
+        lr = legend.model().rootGroup()
+        lr.clear()
+        for lyr in [draft, undelineated, point, plot]:
+            if lyr.isValid():
+                lr.addLayer(lyr)
+        for style in [QgsLegendStyle.Title, QgsLegendStyle.Subgroup, QgsLegendStyle.SymbolLabel]:
+            legend.setStyleFont(style, QFont('DejaVu Sans', 8))
+        legend.setWrapString(' - ')
+        legend.setSymbolWidth(4)
+        layout.addLayoutItem(legend)
+        legend.attemptMove(QgsLayoutPoint(316, 41))
+        legend.attemptResize(QgsLayoutSize(89, 105))
+        add_label(layout, 'Reading the draft', 316, 166, 89, 7, 11, True)
+        add_label(layout, 'Dashed lines are boundary hypotheses.\nAll require student review.\n\nA1, A1.1 and C1 retain source codes.\nMixed units have no dominant code.\nUnit IDs are not new Phase 1 codes.\n\nHatched remainder is not delineated;\nit may contain known habitat points.\n\nWooded margins additionally use\nApril 2025 canopy context.\nNo boundary is field verified.', 316, 177, 89, 75, 9)
+        scale = QgsLayoutItemScaleBar(layout)
+        scale.setStyle('Single Box')
+        scale.setLinkedMap(item)
+        scale.applyDefaultSize()
+        scale.setUnits(QgsUnitTypes.DistanceMeters)
+        scale.setUnitsPerSegment(100)
+        scale.setNumberOfSegments(2)
+        scale.setNumberOfSegmentsLeft(0)
+        scale.setUnitLabel('m')
+        scale.setFont(QFont('DejaVu Sans', 8))
+        scale.setBackgroundEnabled(True)
+        scale.setBackgroundColor(QColor(255, 255, 255, 225))
+        layout.addLayoutItem(scale)
+        scale.attemptMove(QgsLayoutPoint(20, 247))
+        north = add_label(layout, 'Grid north ^', 274, 45, 31, 8, 8, True)
+        north.setBackgroundEnabled(True)
+        north.setBackgroundColor(QColor(255, 255, 255, 225))
+        add_label(layout, 'Boundary accuracy is unquantified. Geometric draft coverage must not be reported as verified habitat area or habitat proportions.', 12, 265, 396, 8, 9, True)
+        add_label(layout, 'Contains modified Copernicus Sentinel data (2025). Field data: class vegetation workbook. EPSG:27700. See source-link and decision tables.', 12, 278, 396, 6, 8)
+        p.layoutManager().addLayout(layout)
+        exporter = QgsLayoutExporter(layout)
+        pdf = QgsLayoutExporter.PdfExportSettings()
+        pdf.dpi = 200
+        assert exporter.exportToPdf(str(HERE / 'exports' / f'{site}_Phase1_Boundary_Draft.pdf'), pdf) == QgsLayoutExporter.Success
+        png = QgsLayoutExporter.ImageExportSettings()
+        png.dpi = 110
+        assert exporter.exportToImage(str(HERE / 'exports' / f'{site}_Phase1_Boundary_Draft.png'), png) == QgsLayoutExporter.Success
+
 p.setFileName(str(HERE / 'Arran_Phase1_Working.qgz'))
 assert p.write()
 checks = {'vegetation_positions': positions.featureCount(), 'field_note_positions': notes.featureCount(),
@@ -297,6 +402,9 @@ checks = {'vegetation_positions': positions.featureCount(), 'field_note_position
           'imagery_status': ('; '.join(layer.name() for layer in imagery_layers)
                              if imagery_layers else 'No imagery files available locally'),
           'complete_phase1_habitat_map': False}
+if habitats.featureCount():
+    checks['field_verified_boundaries'] = 0
+    checks['units_with_provisional_source_code'] = sum(bool(f['phase1_code']) for f in habitats.getFeatures())
 assert checks['vegetation_positions'] == 73 and checks['bog_phase1_sites'] == 7
 (HERE / 'checks.json').write_text(json.dumps(checks, indent=2) + '\n')
 print(json.dumps(checks, indent=2))

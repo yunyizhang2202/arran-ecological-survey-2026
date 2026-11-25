@@ -1,0 +1,127 @@
+{
+  "displayFieldName": "NICE_NAME",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "SRC_DATE": "DATE (YYYYMMDD)",
+    "SRC_RES": "RESOLUTION (M)",
+    "SRC_ACC": "ACCURACY (M)",
+    "SRC_DESC": "DESCRIPTION",
+    "MinMapLevel": "FROM_CACHE_LEVEL",
+    "MaxMapLevel": "TO_CACHE_LEVEL",
+    "NICE_NAME": "SOURCE_INFO",
+    "DrawOrder": "DRAW_ORDER",
+    "SRC_DATE2": "DATE",
+    "NICE_DESC": "SOURCE",
+    "BlockName": "BlockName",
+    "ReleaseName": "ReleaseName"
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "SRC_DATE",
+      "type": "esriFieldTypeInteger",
+      "alias": "DATE (YYYYMMDD)"
+    },
+    {
+      "name": "SRC_RES",
+      "type": "esriFieldTypeDouble",
+      "alias": "RESOLUTION (M)"
+    },
+    {
+      "name": "SRC_ACC",
+      "type": "esriFieldTypeDouble",
+      "alias": "ACCURACY (M)"
+    },
+    {
+      "name": "SRC_DESC",
+      "type": "esriFieldTypeString",
+      "alias": "DESCRIPTION",
+      "length": 25
+    },
+    {
+      "name": "MinMapLevel",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "FROM_CACHE_LEVEL"
+    },
+    {
+      "name": "MaxMapLevel",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "TO_CACHE_LEVEL"
+    },
+    {
+      "name": "NICE_NAME",
+      "type": "esriFieldTypeString",
+      "alias": "SOURCE_INFO",
+      "length": 50
+    },
+    {
+      "name": "DrawOrder",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "DRAW_ORDER"
+    },
+    {
+      "name": "SRC_DATE2",
+      "type": "esriFieldTypeDate",
+      "alias": "DATE",
+      "length": 8
+    },
+    {
+      "name": "NICE_DESC",
+      "type": "esriFieldTypeString",
+      "alias": "SOURCE",
+      "length": 25
+    },
+    {
+      "name": "BlockName",
+      "type": "esriFieldTypeString",
+      "alias": "BlockName",
+      "length": 100
+    },
+    {
+      "name": "ReleaseName",
+      "type": "esriFieldTypeString",
+      "alias": "ReleaseName",
+      "length": 30
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 2091535,
+        "SRC_DATE": 20250407,
+        "SRC_RES": 0.5,
+        "SRC_ACC": 8.47,
+        "SRC_DESC": "WV02",
+        "MinMapLevel": 12,
+        "MaxMapLevel": 19,
+        "NICE_NAME": "Vivid",
+        "DrawOrder": 80,
+        "SRC_DATE2": 1743984000000,
+        "NICE_DESC": "Vantor",
+        "BlockName": "DYNAMIC_ESRI_50_GB01_25Q4",
+        "ReleaseName": "Raster Basemaps 2026.R03"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 6135789,
+        "SRC_DATE": null,
+        "SRC_RES": 15,
+        "SRC_ACC": 12,
+        "SRC_DESC": "TerraColor NextGen",
+        "MinMapLevel": 0,
+        "MaxMapLevel": 11,
+        "NICE_NAME": "TerraColor NextGen",
+        "DrawOrder": 70,
+        "SRC_DATE2": null,
+        "NICE_DESC": "Earthstar Geographics",
+        "BlockName": null,
+        "ReleaseName": null
+      }
+    }
+  ]
+}

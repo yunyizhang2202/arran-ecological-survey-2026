@@ -17,10 +17,18 @@ index. The point IDs and source codes can be traced through `tables/`.
   seasonal imagery described below.
 - An editable `phase1_habitat_polygons` GeoPackage layer with fields for habitat
   code, imagery source/date, boundary evidence, supporting point IDs,
-  verification status, confidence and decisions. It initially has zero features.
-  Rebuilding supporting layers preserves any polygons subsequently digitised.
+  verification status, confidence and decisions. It now contains six provisional
+  interpretation units. Rebuilding supporting layers preserves these polygons.
 
-This is a working evidence map, not a completed Phase 1 habitat polygon map.
+The separate `exports/Arran_Phase1_Boundary_Draft.pdf` contains North/South
+boundary drafts and a review sheet. Three candidates retain source codes
+A1, A1.1 and C1. Three mixed units have no assigned dominant code. Remaining
+ground is explicitly retained in the `undelineated_areas` layer. See
+`delineation/README.md` and the source-link tables for the exact evidence,
+tracing frames and limitations. No boundary is field verified.
+
+This is a working evidence map and provisional delineation, not a completed
+Phase 1 habitat polygon map.
 The plot outlines delimit study areas, not habitats. Point classifications do
 not establish the geometry of a boundary, and the number of points is not a
 habitat area. The original vegetation map retains distant and unplaced records
@@ -84,9 +92,12 @@ From the repository root:
 
 ```bash
 python scripts/analyse_current.py
+# Only when seeding an empty polygon layer:
+# /usr/bin/python3 mapping/phase1_working/build_boundary_drafts.py
 /usr/bin/python3 mapping/phase1_working/build_working_map.py
 /usr/bin/python3 mapping/phase1_working/export_imagery_comparison.py
 python mapping/phase1_working/export_evidence_pack.py
+python mapping/phase1_working/export_boundary_review.py
 /usr/bin/python3 mapping/phase1_working/verify_working_map.py
 ```
 
