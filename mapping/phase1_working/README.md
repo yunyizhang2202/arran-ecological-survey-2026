@@ -1,8 +1,8 @@
 # Phase 1 working maps and field evidence
 
 Open `Arran_Phase1_Working.qgz` with the repository's `mapping/vegetation/`
-folder in its current neighbouring location. The two print layouts separate
-North and South; the PDF pack combines these with a 48-position field-note
+folder in its current neighbouring location. Six saved print layouts separate
+North and South observation, provisional-habitat and summer-reference views; the PDF pack combines these with a 48-position field-note
 index. The point IDs and source codes can be traced through `tables/`.
 
 ## Current content
@@ -17,12 +17,13 @@ index. The point IDs and source codes can be traced through `tables/`.
   seasonal imagery described below.
 - An editable `phase1_habitat_polygons` GeoPackage layer with fields for habitat
   code, imagery source/date, boundary evidence, supporting point IDs,
-  verification status, confidence and decisions. It now contains six provisional
-  interpretation units. Rebuilding supporting layers preserves these polygons.
+  verification status, confidence and decisions. It now contains seven provisional
+  units. Rebuilding supporting layers preserves these polygons.
 
 The separate `exports/Arran_Phase1_Boundary_Draft.pdf` contains North/South
 boundary drafts and a review sheet. Three candidates retain source codes
-A1, A1.1 and C1. Three mixed units have no assigned dominant code. Remaining
+A1.1, C1 and E1.7. Three mixed units and the N-W01 woodland-location
+envelope have no assigned whole-unit code. Remaining
 ground is explicitly retained in the `undelineated_areas` layer. See
 `delineation/README.md` and the source-link tables for the exact evidence,
 tracing frames and limitations. No boundary is field verified.
@@ -43,9 +44,11 @@ unobserved ground using nearest-point interpolation. Habitat area can be
 reported only after a delineation has been reviewed, with its provisional
 status stated. Current source codes remain as reported apart from case.
 
-Xiuh described using Digimap imagery and a labelled field-observation map.
-Those files have not been received in this snapshot. The working project does
-not depend on reusing another student's individual map or boundary geometry.
+Decision of 25 November: complete the mapping independently using shared raw
+field records, supplied survey outlines and independently acquired imagery.
+Do not request or await Xiuh's map, boundaries, imagery or personal cartographic
+products. The existing provisional geometries remain editable and are reviewed
+against all available field evidence.
 
 ## Imagery selection, August-October
 
@@ -94,6 +97,7 @@ From the repository root:
 python scripts/analyse_current.py
 # Only when seeding an empty polygon layer:
 # /usr/bin/python3 mapping/phase1_working/build_boundary_drafts.py
+/usr/bin/python3 mapping/phase1_working/audit_map_evidence.py
 /usr/bin/python3 mapping/phase1_working/build_working_map.py
 /usr/bin/python3 mapping/phase1_working/export_imagery_comparison.py
 python mapping/phase1_working/export_evidence_pack.py
@@ -109,3 +113,48 @@ the note index and combined PDF. `check_seasonal_imagery.py --year 2026` (or
 screen and downloads small study-area crops from the source COGs. Full
 catalogues can be restored from `.json.gz` before replaying the screening.
 The methods summary v4 is unchanged.
+
+
+## Independent high-resolution and structural sources, 25 November
+
+`screen_high_resolution_sources.py` screened source metadata for 70 archive
+releases from the 199-release Esri Wayback catalogue, over the full public
+survey context. Actual capture dates are retained separately from archive
+publication dates. The selected summer image is GE01, **16 June 2023**, native
+source resolution 0.46 m, reported source accuracy 5 m. The local crop uses
+0.7 m pixels and no sharpening. It is a historical structural reference, not
+a 2026 observation. `North_High_Resolution_Interpretation.pdf` and its South
+counterpart show this background with a dated September 2026 inset.
+
+`acquire_lidar_context.py` queries the JNCC catalogue with a WKT footprint,
+then clips the 2025 Scottish National LiDAR Programme paired DSM/DTM tiles.
+Native resolution is 0.5 m; the local structural layers average to 1 m. The
+collection's capture window is 19 May-31 December 2025; the exact local day
+has not been established. Both supplied plots have 100% valid paired coverage.
+DSM minus DTM remains a structural surface-height proxy: buildings, processing
+effects and vegetation type are not separated. Negative differences remain.
+`tables/lidar_structural_review.csv` is not a habitat-cover table.
+
+These independent sources support two actual interpretation changes: N-W01
+keeps its original geometry as a review envelope, but has no whole-unit A1
+code; the source N13 woodland record is unchanged. S-BG01 is a low-confidence
+E1.7 wet-vegetation/pool-complex candidate. Six of the seven bog Phase 1 sites
+lie inside it and BP2 lies about 17 m from the clipped edge. The visible pool
+edge is not treated as the hydrological or peatland boundary. The original
+six-unit specification is preserved in `delineation/history/`.
+
+The refreshed evidence index contains 78 spatial field links and 54 unit/plot
+SCL checks. `primary_imagery_quality_flags` marks actual 20 m quality-cell
+footprints, not habitat uncertainty buffers. Residual haze is not quantified.
+
+After cloning run `python scripts/restore_map_assets.py` before opening the
+project. This reconstructs four exact rasters from bounded binary parts, with
+per-part and whole-file SHA-256 checks; existing differing files are preserved.
+The direct delivery package already has complete rasters. All acquisition
+scripts are separate optional refresh steps; offline map building uses local
+inputs. Source manifests and archived metadata are adjacent to the imagery.
+
+Source references: https://github.com/Esri/wayback-core and
+https://github.com/jncc/scottish-lidar . Imagery retains Esri/Maxar/provider
+terms. Scottish LiDAR: Open Government Licence v3; Crown copyright Scottish
+Government, Crown copyright and database right (2025).

@@ -25,7 +25,16 @@ with tempfile.TemporaryDirectory(prefix='arran_phase1_verify_') as temporary:
     assert project.mapLayersByName('Bog habitat context only - no Phase 1 plant survey (2)')[0].featureCount() == 2
     layouts = [layout.name() for layout in project.layoutManager().layouts()]
     candidate_count = project.mapLayersByName('Habitat polygons - editable')[0].featureCount()
-    assert len(layouts) == (4 if candidate_count else 2)
+    expected = {f'{site} Phase 1 working evidence' for site in ['North', 'South']}
+    if candidate_count:
+        expected.update(f'{site} provisional habitat boundaries' for site in ['North', 'South'])
+    summer = project.mapLayersByName('Summer structural reference 2023-06-16 - GE01 source 0.46 m')
+    if summer:
+        expected.update(f'{site} high resolution interpretation' for site in ['North', 'South'])
+        for site in ['North', 'South']:
+            layout = project.layoutManager().layoutByName(f'{site} high resolution interpretation')
+            assert summer[0].extent().contains(layout.itemById(f'{site}_habitat_main').extent())
+    assert expected <= set(layouts), (expected, layouts)
     persisted_geometry_checks = None
     if candidate_count:
         candidates = list(project.mapLayersByName('Habitat polygons - editable')[0].getFeatures())
@@ -55,5 +64,8 @@ with tempfile.TemporaryDirectory(prefix='arran_phase1_verify_') as temporary:
               'note_positions': notes.featureCount(), 'layouts': layouts,
               'primary_imagery_covers_complete_map_frames': imagery_covers_maps,
               'persisted_boundary_checks': persisted_geometry_checks}
+    checks['summer_high_resolution_layers_valid'] = bool(summer) and summer[0].isValid()
+    height = project.mapLayersByName('NLP 2025 surface minus terrain - structural proxy')
+    checks['lidar_structural_layer_valid'] = bool(height) and height[0].isValid()
     (ROOT / 'portability_checks.json').write_text(json.dumps(checks, indent=2) + '\n')
     print(json.dumps(checks, indent=2))

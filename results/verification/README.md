@@ -51,12 +51,13 @@ SharePoint freshness.
 | Birds and bats | `results/current/birds_bats/` | 65 event definitions and 522 rows; use occurrenceStatus; unknown events and orphan occurrence remain separate |
 | Camera tables | `results/current/mammal/` | 19 photograph references, not 19 independent animals; original photographs not accessed |
 | Vegetation recording | `results/current/vegetation/` | 368 rows; DAFOR categories and source taxon labels, not standardised richness or area |
-| Habitat boundary review | `mapping/phase1_working/exports/Arran_Phase1_Boundary_Draft.pdf` | Six provisional imagery interpretations; mixed dominant codes remain blank; not a field-verified habitat map |
+| Habitat boundary review | `mapping/phase1_working/exports/Arran_Phase1_Boundary_Draft.pdf` | Seven provisional units following independent-source review; whole-unit N-W01 code withheld, S-BG01 added; no field-verified habitat area |
 
 ## Specific questions requiring team evidence
 
-This list is for the user to take to the relevant classmates. No message has
-been sent. It does not reopen already answered protocol questions.
+External follow-up belongs to the coordinating conversation. The execution
+review and practical impact are recorded in execution_handoff_2026-11-25.md.
+No messages have been sent and no already answered protocol questions are reopened.
 
 | Evidence needed | Exact affected records | Current treatment |
 |---|---|---|
@@ -64,8 +65,18 @@ been sent. It does not reopen already answered protocol questions.
 | Completed bird entries or confirmation of their outstanding status | `SS-BBS-AUBI-E159-2`, `SS-BBS-AUBI-M169-1` | Confirmed entry omissions still NA in selected workbook; no non-detection inferred |
 | Correct Sampling Events definition or documented correction | `SS-BBS-AUBA-E139-1`, occurrence source row 360 | Occurrence-only detection; no invented effort or placement |
 | Whether the five South R-suffix identifiers represent the corresponding defined events, and definitions/corrections for two other keys | `SS-Veg-TS-139-1R`, `149-1R`, `149-2R`, `159-1R`, `159-2R`; `SS-Veg-TS-139-2`, `SS-Veg-TS-159-4` | 76 candidate-linked rows and 40 unmatched rows kept distinct from exact effort links; see `results/current/vegetation/event_link_inventory.csv` |
-| Xiuh's existing labelled map/boundary files and imagery provenance for comparison | Six working interpretation units and undelineated ground | Do not infer complete boundaries, dominant codes or verified area from point labels |
+| Independent habitat interpretation | Existing units and undelineated ground | No Xiuh files are requested or awaited; use independent imagery and shared raw evidence |
 
 The 2026-09-11 Sentinel-2 background and 2025-08-17 reference remain dated
 separately. Boundary geometry and QGIS exports were not modified or rerendered
 in this verification. The methods v4 document was not edited.
+
+## Execution review, 25 November
+
+The empty-stratum quantity fix is documented in `execution_handoff_2026-11-25.md`.
+The current reproduction JSON verifies the revised analysis; `execution_checks.json`
+checks missingness, status handling and the locally retained target records.
+The bird workbook remains the 24-November 19:00 complete local snapshot.
+The separately reported 25-November online checks do not verify other cells.
+Map rendering, relocation and evidence checks have their own JSON files under
+`mapping/phase1_working/`; analysis reproduction alone does not verify GIS.

@@ -29,7 +29,11 @@ workbook was downloaded again on 25 November and its SHA-256 hash exactly
 matches the selected combined workbook. The available older master tables and
 separate raw CSVs also did not supply these records. This establishes an
 unresolved table gap, not loss of the original field notes. These events remain
-defined but their catches are not assigned zero.
+defined but their catches are not assigned zero. The 25-November execution
+review also fixes empty strict-screen stratum sums: South woodland, North bog
+provisional aliases and South moth raw-date exclusions now have blank quantities
+with explicit coverage states in habitat_sampling_inventory.csv. Blank values
+are not zero catches; moth_event_summary.csv retains the date-resolved catches.
 
 232 occurrence rows link exactly after recovering blank event IDs from
 occurrence-ID suffixes. Seven North bog rows use BG1/Bog1 while the event table
@@ -153,9 +157,10 @@ The five confirmed year corrections are applied in derived date fields only.
 Habitat tables describe the number of recorded positions for each source code,
 not polygon area. Boundary positions can contribute to more than one code.
 For the current QGIS position map and its spatial screening, see
-`mapping/vegetation/README.md` in the repository root. Xiuh has described
-using Digimap aerial imagery for provisional habitat delineation and a labelled
-field-observation map. Her files have not yet been received in this snapshot.
+`mapping/vegetation/README.md` in the repository root. Independent habitat
+mapping uses the shared field evidence and separately sourced imagery; no
+Xiuh cartographic files are required. The updated map evidence audit is in
+`mapping/phase1_working/delineation/evidence_review_checks.json`.
 
 ![Vegetation DAFOR records](vegetation_dafor_records.svg)
 

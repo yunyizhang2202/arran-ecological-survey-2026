@@ -1,0 +1,12 @@
+survey,site_or_method,measure,value,unit,basis,interpretation_limit,source_output
+bracken_sweep,NS,recorded_quantity,145.0,recorded quantity,15 four-sweep events,Date and slope confounded; accessible edge sampling,results/current/insect/bracken_summary.csv
+bracken_sweep,NS,tick_quantity,105.0,recorded quantity,15 four-sweep events,Date and slope confounded; accessible edge sampling,results/current/insect/bracken_summary.csv
+bracken_sweep,NS,quantity_excluding_ticks,40.0,recorded quantity,15 four-sweep events,Date and slope confounded; accessible edge sampling,results/current/insect/bracken_summary.csv
+bracken_sweep,SS,recorded_quantity,85.0,recorded quantity,14 four-sweep events,Date and slope confounded; accessible edge sampling,results/current/insect/bracken_summary.csv
+bracken_sweep,SS,tick_quantity,65.0,recorded quantity,14 four-sweep events,Date and slope confounded; accessible edge sampling,results/current/insect/bracken_summary.csv
+bracken_sweep,SS,quantity_excluding_ticks,20.0,recorded quantity,14 four-sweep events,Date and slope confounded; accessible edge sampling,results/current/insect/bracken_summary.csv
+moth_trap,NS,recorded_quantity,104.0,recorded moth quantity,"One trap-night, 13-14 September",No replication or effective capture-rate estimate; South dates resolved in derived fields,results/current/insect/moth_event_summary.csv
+moth_trap,SS,recorded_quantity,23.0,recorded moth quantity,"One trap-night, 13-14 September",No replication or effective capture-rate estimate; South dates resolved in derived fields,results/current/insect/moth_event_summary.csv
+birds_bats,point_count,positive_cells_with_event_definition,72,event + exact taxon label + class detection cell,12 defined events,"Reported labels; no independent individuals, species richness or comparable slope-level rate",results/current/birds_bats/method_summary.csv
+birds_bats,audio_bird,positive_cells_with_event_definition,195,event + exact taxon label + class detection cell,32 defined events,"Reported labels; no independent individuals, species richness or comparable slope-level rate",results/current/birds_bats/method_summary.csv
+birds_bats,audio_bat,positive_cells_with_event_definition,110,event + exact taxon label + class detection cell,21 defined events,"Reported labels; no independent individuals, species richness or comparable slope-level rate",results/current/birds_bats/method_summary.csv

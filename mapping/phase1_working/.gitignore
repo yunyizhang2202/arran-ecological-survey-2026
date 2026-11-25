@@ -3,6 +3,12 @@ exports/North_Phase1_Working_Map.*
 exports/South_Phase1_Working_Map.*
 exports/Phase1_Field_Note_Index.pdf
 *.qgz~
+# Exact raster bytes are committed as bounded binary parts. Restore once with
+# python scripts/restore_map_assets.py; delivery packages contain full rasters.
+imagery/Wayback_GE01_20230616_context.tif
+imagery/lidar_2025/*.tif
+delineation/Summer_2023_context_preview.png*
+exports/*High_Resolution_Interpretation.png
 # Rendering previews; GeoTIFFs are authoritative.
 imagery/*.png
 imagery/*.png.aux.xml
@@ -26,3 +32,6 @@ imagery/*_scl.tif
 !imagery/S2C_30UUG_20250817_0_L2A_scl.tif
 !imagery/S2B_30UUG_20250822_0_L2A_scl.tif
 !imagery/S2C_30UUG_20250926_0_L2A_scl.tif
+
+# Labelled tracing preview is reproducible from retained raster and exact frame.
+delineation/Summer_2023_tracing_frame.png*

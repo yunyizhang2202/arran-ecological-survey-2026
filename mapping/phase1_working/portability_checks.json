@@ -1,13 +1,15 @@
 {
   "all_layers_valid_after_relocation": true,
   "no_original_absolute_source_paths": true,
-  "habitat_polygon_features": 6,
+  "habitat_polygon_features": 7,
   "note_positions": 48,
   "layouts": [
     "North Phase 1 working evidence",
     "South Phase 1 working evidence",
     "North provisional habitat boundaries",
-    "South provisional habitat boundaries"
+    "North high resolution interpretation",
+    "South provisional habitat boundaries",
+    "South high resolution interpretation"
   ],
   "primary_imagery_covers_complete_map_frames": true,
   "persisted_boundary_checks": {
@@ -16,5 +18,7 @@
     "clipped_to_plots": true,
     "remainder_reconciles": true,
     "field_verified_boundaries": 0
-  }
+  },
+  "summer_high_resolution_layers_valid": true,
+  "lidar_structural_layer_valid": true
 }

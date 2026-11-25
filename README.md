@@ -40,17 +40,25 @@ Mapped positions are not independent quadrats or habitat polygons.
 field-evidence layouts, the seven bog Phase 1 survey locations, two contextual
 bog locations without vegetation surveys, and an editable habitat polygon
 layer. Its export pack includes the map-linked target-note index. Habitat
-boundaries now include six provisional interpretation units: three candidate
-patches retain field codes and three mixed units have no assigned dominant
-code. Undelineated ground remains explicit. The separate boundary-draft PDF
+boundaries now include seven provisional units: three coded candidates,
+three mixed units and one woodland-location envelope with no whole-unit code. Undelineated ground remains explicit. The separate boundary-draft PDF
 and source-link tables support review; no boundary is field verified. See the
 folder README for source and build details.
 The August-October imagery search screened 54 scenes from 2026 and 56 from
 2025. A dated 11 September 2026 Sentinel-2 background and a clear 17 August
 2025 seasonal reference are now supplied with local cloud/shadow checks and
-an imagery comparison page. The 10 m image pixels limit fine delineation.
+an imagery comparison page. Independent-source work also supplies 16 June 2023 GE01 imagery (0.46 m
+source; 0.7 m crop) and 2025 Scottish NLP LiDAR. Six saved layouts now separate
+2026 observations from historical structural interpretation. The new S-BG01
+wet-bog candidate uses the sampled pool-complex evidence. N-W01 retains its
+geometry but loses the unsupported whole-envelope A1 assignment. Field point
+N13 remains A1. See [execution handoff](results/verification/execution_handoff_2026-11-25.md).
 
 ## Run the current preparation
+
+After cloning, first run `python scripts/restore_map_assets.py` to reconstruct
+the exact offline rasters from their checked binary parts. The ready-to-open
+delivery ZIP already includes the complete rasters. No network is needed.
 
 ```bash
 python scripts/export_source_tables.py
@@ -99,13 +107,17 @@ validation totals refer to its own dated inputs, not the 24-November data.
   coordinate represent a confirmed habitat boundary.
 - Five incorrect vegetation years are corrected to 2026 only in a derived
   table, retaining the source date.
-- Xiuh has described using Digimap aerial imagery to estimate provisional
-  habitat boundaries and making a labelled field-observation map. Her files
-  are awaited for integration. Point classifications alone do not establish
-  habitat polygon boundaries or area.
+- Habitat mapping proceeds independently from shared raw field records, supplied
+  survey outlines and independently acquired public-service imagery. No Xiuh
+  map, boundary, imagery or personal cartographic product is requested or awaited.
+  Field point codes support type; polygon extent and mixed-unit dominance remain
+  explicit interpretation questions.
 - Bird/bat data use the class SharePoint update of 24 November at 19:00.
   `SS-BBS-AUBI-E159-2` and `SS-BBS-AUBI-M169-1`, previously confirmed as entry
-  omissions, still contain NA. They are not non-detections.
+  omissions, still contain NA. They are not non-detections. The coordinating
+  conversation's 25-November online checks at rows 516/517 and orphan row 360
+  are recorded separately in metadata/bird_bat_target_checks_2026-11-25.json.
+  They do not constitute a complete new workbook download.
 - `SS-BBS-AUBA-E139-1` has one occurrence without a matching Sampling Events
   identifier. See `mapping/vegetation/tables/bird_bat_current_issues.csv`.
 - Bog data use `Excel Bog (1).xlsx`: nine aquatic bog sample sites and seven

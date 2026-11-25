@@ -1,0 +1,32 @@
+{
+  "review_date": "2026-11-25",
+  "passed": true,
+  "source_workbook_hashes_match": true,
+  "missing_south_woodland_stratum_remains_blank": true,
+  "no_empty_stratum_quantity_imputed_to_zero": true,
+  "bird_targets": [
+    {
+      "source_row": 516,
+      "eventID": "SS-BBS-AUBI-E159-2",
+      "local_target_consistent_with_reported_online_check": true
+    },
+    {
+      "source_row": 517,
+      "eventID": "SS-BBS-AUBI-M169-1",
+      "local_target_consistent_with_reported_online_check": true
+    },
+    {
+      "source_row": 360,
+      "eventID": "SS-BBS-AUBA-E139-1",
+      "local_target_consistent_with_reported_online_check": true
+    }
+  ],
+  "online_checks_origin": "User-supplied handoff from coordinating conversation; online target checks, not a new complete download",
+  "local_bird_snapshot": "2026-11-24 19:00",
+  "complete_25Nov_bird_workbook_downloaded": false,
+  "zero_status_positive_quantity_rows_retained_as_zero_status": 137,
+  "orphan_detection_excluded_from_event_based_total": true,
+  "bog_aquatic_and_phase1_sites_separate": true,
+  "vegetation_only_two_confirmed_tabs": true,
+  "scope": "Interpretation safeguards and local consistency; no independent recheck of the online workbook or ecological identities"
+}

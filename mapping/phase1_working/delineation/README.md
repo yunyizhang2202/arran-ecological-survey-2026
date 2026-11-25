@@ -1,13 +1,13 @@
 # Provisional habitat boundary interpretation
 
-Six explicit manual tracing definitions are in `manual_boundary_drafts.json`.
+Seven explicit manual tracing definitions are in `manual_boundary_drafts.json`.
 They are converted to the GeoPackage's editable `phase1_habitat_polygons`
 layer by `build_boundary_drafts.py`. No line was supplied as a field-mapped
 habitat boundary. Every feature is marked provisional with low boundary
 confidence and requires student review.
 
-Three candidate patches carry the original 2026 point code: N-W01 (A1,
-woodland), S-W01 (A1.1, broadleaved woodland) and N-B01 (C1, bracken).
+Three candidate patches retain 2026 field codes: S-W01 (A1.1, broadleaved
+woodland), N-B01 (C1, bracken) and S-BG01 (E1.7, wet modified bog / pool complex).
 The source code is a provisional patch hypothesis, not proof of its extent.
 N08 records Pteridium aquilinum as Dominant. N13 and S33 have tree/woodland
 records; they lie approximately 4-5 m from the manually traced woody margins.
@@ -73,3 +73,29 @@ used; even then reviewed or non-generated features block replacement.
 The normal `build_working_map.py` rebuild never replaces the polygon layer.
 AI assistance produced the desk tracing and code; the student must review
 the interpretation and describe actual assistance in the assessment.
+
+
+## Independent-source revision of 25 November
+
+The original six-unit specification is retained under `history/`. Its six
+geometries are unchanged. N-W01 now has no whole-envelope A1 code: the June
+2023 summer image and 2025 LiDAR do not establish a continuous woodland strip.
+The N13 field classification remains A1 and is still shown in the evidence
+layouts and source tables. This is a boundary/extent decision, not a change
+to the group's observation.
+
+S-BG01 follows the visible central wet-vegetation/pool texture in the saved
+2023 tracing frame. Seven 2026 Bog Phase 1 E1.7 sites supply its candidate
+classification evidence; six are inside the clipped polygon and BP2 is
+approximately 17 m away. Existing western mixed geometry takes priority on
+overlap. Small pool features are not given an invented open-water code or
+percentage. The complete low-confidence outer extent remains provisional.
+The new frame records its own BNG extent and pixel dimensions; it does not
+reuse the old seasonal frame coordinates.
+
+`all_boundary_field_evidence.csv` adds all same-slope vegetation and bog points
+inside/within 30 m of a unit, separately from deliberately selected tracing
+support. `boundary_imagery_quality.csv` contains native 20 m SCL screening by
+unit and plot for all six retained scenes. `lidar_structural_review.csv` keeps
+validity, heights and threshold pixel frequencies separate from habitat cover.
+These are interpretation checks, not field verification.

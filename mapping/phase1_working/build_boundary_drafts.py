@@ -42,6 +42,11 @@ def read(name):
 
 
 points = {r['point_id']: r for r in read('vegetation_position_index.csv')}
+bog_occurrences = list(csv.DictReader((ROOT.parents[1] / 'results/current/bog/phase1_vegetation_occurrences.csv').open()))
+for row in read('bog_phase1_position_index.csv'):
+    points[row['map_id']] = dict(row, point_id=row['map_id'],
+                                 source_rows=' | '.join('bog.xlsx:Associated Occurrences:' + r['source_row']
+                                                        for r in bog_occurrences if r['eventID_analysis'] == row['eventID']))
 notes = {r['point_id']: r['note_id'] for r in read('target_note_index.csv')}
 point_transform = QgsCoordinateTransform(QgsCoordinateReferenceSystem('EPSG:4326'), crs, project)
 point_geometries = {}
@@ -166,7 +171,9 @@ options.layerOptions = ['RFC7946=YES']
 options.ct = QgsCoordinateTransform(crs, QgsCoordinateReferenceSystem('EPSG:4326'), project)
 assert QgsVectorFileWriter.writeAsVectorFormatV3(habitats, str(ROOT / 'delineation/candidate_boundary_units.geojson'), project.transformContext(), options)[0] == QgsVectorFileWriter.NoError
 checks = {'candidate_units': len(units), 'units_with_provisional_source_code': sum(bool(r['phase1_code']) for r, _ in units),
-          'mixed_units_without_assigned_dominant_code': sum(not r['phase1_code'] for r, _ in units),
+          'units_without_assigned_dominant_code': sum(not r['phase1_code'] for r, _ in units),
+          'mixed_units_without_assigned_dominant_code': sum(r['unit_role'] == 'unclassified_interpretation_unit' for r, _ in units),
+          'unresolved_woodland_envelopes': sum(r['unit_role'] == 'unresolved_woodland_margin' for r, _ in units),
           'all_boundaries_provisional': True, 'all_geometries_valid': True, 'overlap_area_within_tolerance': True,
           'clipped_to_supplied_plots': True, 'unallocated_area_retained': True, 'field_verified_boundaries': 0,
           'coverage': coverage, 'method': spec['method']}

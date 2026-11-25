@@ -116,8 +116,14 @@ def insects():
     strata=[]
     for side,hab in sorted({(e['site'],e['habitat_code']) for e in events}):
         ee=[e for e in events if (e['site'],e['habitat_code'])==(side,hab)]
+        eligible=[e for e in ee if e['exact_eligible_rows']>0]
         strata.append({'site':side,'habitat_code':hab,'defined_events':len(ee),'events_with_occurrence_rows':sum(e['source_occurrence_rows']>0 for e in ee),
-            'source_occurrence_rows':sum(e['source_occurrence_rows'] for e in ee),'quantity_exact_link_rows':sum(e['recorded_quantity_exact'] for e in ee if e['recorded_quantity_exact']!='')})
+            'source_occurrence_rows':sum(e['source_occurrence_rows'] for e in ee),
+            'events_with_exact_eligible_rows':len(eligible),
+            'exact_eligible_rows':sum(e['exact_eligible_rows'] for e in ee),
+            'quantity_exact_link_rows':sum(e['recorded_quantity_exact'] for e in eligible) if eligible else '',
+            'quantity_coverage':'exact_eligible_records' if eligible else 'source_rows_excluded_by_strict_screen' if any(e['source_occurrence_rows'] for e in ee) else 'missing_occurrence_rows_not_zero',
+            'quantity_scope':'Strict raw-date/exact-link screen; moth totals use moth_event_summary.csv'})
     save('insect','habitat_sampling_inventory',strata)
     br=[]
     for e in events:
@@ -149,6 +155,8 @@ def insects():
     assert len(review)==239 and len(events)==77 and totals=={'NS':36,'SS':39}
     assert {s['site']:s['recorded_quantity'] for s in summ}=={'NS':145,'SS':85}
     assert len({r['source_row'] for r in review})==len(review)
+    assert all(r['quantity_exact_link_rows']=='' for r in strata if r['exact_eligible_rows']==0)
+    assert next(r for r in strata if r['site']=='SS' and r['habitat_code']=='W')['quantity_coverage']=='missing_occurrence_rows_not_zero'
 
 def moths(events, observations):
     """Separate trap-night description using the confirmed collection date.

@@ -22,8 +22,31 @@ for folder in ['data', 'tables', 'exports']:
 app = QgsApplication([], False)
 app.initQgis()
 p = QgsProject.instance()
-assert p.read(str(VEG / 'Arran_Vegetation_Positions.qgz'))
-p.layoutManager().clear()
+existing_project = HERE / 'Arran_Phase1_Working.qgz'
+assert p.read(str(existing_project if existing_project.exists() else VEG / 'Arran_Vegetation_Positions.qgz'))
+# Continue the saved Phase 1 project. Replace only this builder's layouts and
+# supporting layers, retaining custom layers, layouts and habitat geometries.
+managed_layouts = {f'{site} {title}' for site in ['North', 'South']
+                   for title in ['Phase 1 working evidence', 'provisional habitat boundaries', 'high resolution interpretation']}
+for layout in list(p.layoutManager().layouts()):
+    if layout.name() in managed_layouts:
+        p.layoutManager().removeLayout(layout)
+managed_names = {'Habitat polygons - editable', 'Bog Phase 1 field sites (7)',
+                 'Bog habitat context only - no Phase 1 plant survey (2)',
+                 'Boundaries not yet delineated', 'Source vegetation positions',
+                 'Primary imagery cloud / shadow flags (20 m SCL)'}
+managed_names.update(f'{site} {suffix}' for site in ['North', 'South']
+                     for suffix in ['vegetation positions', 'note positions', 'provisional units', 'survey outline'])
+managed_names.update(f'Sentinel-2 {date} - RGB 10 m' for date in ['2026-09-11', '2026-09-28', '2026-10-01', '2025-08-17'])
+managed_names.update(['Summer structural reference 2023-06-16 - GE01 source 0.46 m',
+                      'NLP 2025 terrain - 1 m average', 'NLP 2025 surface - 1 m average',
+                      'NLP 2025 surface minus terrain - structural proxy'])
+for layer_id, old_layer in list(p.mapLayers().items()):
+    if old_layer.name() in managed_names:
+        p.removeMapLayer(layer_id)
+for group in list(p.layerTreeRoot().children()):
+    if group.name() in {'00 Phase 1 habitat delineation', '04 Imagery by acquisition date'} and not group.children():
+        p.layerTreeRoot().removeChildNode(group)
 p.setFilePathStorage(Qgis.FilePathType.Relative)
 p.setTitle('Arran Phase 1 working map - field evidence and habitat delineation')
 crs = QgsCoordinateReferenceSystem('EPSG:27700')
@@ -109,6 +132,36 @@ for file_name, title in image_dates:
         image_group.addLayer(raster).setItemVisibilityChecked(not imagery_layers)
         imagery_layers.append(raster)
 background = imagery_layers[0] if imagery_layers else topo
+summer = None
+summer_path = HERE / 'imagery/Wayback_GE01_20230616_context.tif'
+if (HERE / 'imagery/high_resolution_search/selected_summer_high_resolution.json').exists():
+    summer = QgsRasterLayer(str(summer_path), 'Summer structural reference 2023-06-16 - GE01 source 0.46 m', 'gdal')
+    assert summer.isValid()
+    p.addMapLayer(summer, False)
+    image_group.addLayer(summer).setItemVisibilityChecked(False)
+lidar_ready = (HERE / 'imagery/lidar_2025/lidar_source_manifest.json').exists()
+if lidar_ready:
+    for file_name, name in [('NLP_2025_dtm_1m_context.tif', 'NLP 2025 terrain - 1 m average'),
+                             ('NLP_2025_dsm_1m_context.tif', 'NLP 2025 surface - 1 m average'),
+                             ('NLP_2025_surface_minus_terrain_1m.tif', 'NLP 2025 surface minus terrain - structural proxy')]:
+        raster = QgsRasterLayer(str(HERE / 'imagery/lidar_2025' / file_name), name, 'gdal')
+        assert raster.isValid()
+        if 'minus' in file_name:
+            shader = QgsColorRampShader()
+            shader.setColorRampType(QgsColorRampShader.Interpolated)
+            shader.setColorRampItemList([QgsColorRampShader.ColorRampItem(v, QColor(c), str(v) + ' m')
+                                         for v, c in [(-1, '#e7e4db'), (0, '#f6f2dd'), (2, '#c7d9a2'),
+                                                      (5, '#73aa74'), (10, '#287a64'), (20, '#15475b')]])
+            function = QgsRasterShader()
+            function.setRasterShaderFunction(shader)
+            renderer = QgsSingleBandPseudoColorRenderer(raster.dataProvider(), 1, function)
+            renderer.setClassificationMin(-1)
+            renderer.setClassificationMax(20)
+            raster.setRenderer(renderer)
+        else:
+            raster.setRenderer(QgsHillshadeRenderer(raster.dataProvider(), 1, 315, 45))
+        p.addMapLayer(raster, False)
+        image_group.addLayer(raster).setItemVisibilityChecked(False)
 if imagery_layers:
     # The existing opaque topographic raster would otherwise obscure imagery.
     p.layerTreeRoot().findLayer(topo.id()).setItemVisibilityChecked(False)
@@ -177,9 +230,10 @@ categories = []
 for code, title, color, style in [('A1', 'A1 - woodland candidate', '73,145,82,105', 'solid'),
                                   ('A1.1', 'A1.1 - broadleaved woodland candidate', '73,145,82,105', 'solid'),
                                   ('C1', 'C1 - bracken candidate', '218,153,65,110', 'solid'),
-                                  ('', 'Mixed unit - dominant code not assigned', '130,96,158,90', 'b_diagonal')]:
+                                  ('E1.7', 'E1.7 - wet modified bog candidate', '45,165,170,100', 'solid'),
+                                  ('', 'Mixed / unresolved - dominant code not assigned', '220,156,245,160', 'b_diagonal')]:
     symbol = QgsFillSymbol.createSimple({'color': color, 'style': style,
-                                         'outline_color': '#4d3f56', 'outline_width': '.5', 'outline_style': 'dash'})
+                                         'outline_color': '#edcfff' if not code else '#4d3f56', 'outline_width': '.5', 'outline_style': 'dash'})
     categories.append(QgsRendererCategory(code, symbol, title))
 habitats.setRenderer(QgsCategorizedSymbolRenderer('phase1_code', categories))
 for field, values in [('verification_status', ['provisional imagery interpretation', 'supported by field observations', 'field-verified boundary']),
@@ -198,8 +252,14 @@ undelineated = QgsVectorLayer(f'{gpkg}|layername=undelineated_areas', 'Boundarie
 if undelineated.isValid():
     p.addMapLayer(undelineated, False)
     working.addLayer(undelineated)
-    undelineated.renderer().setSymbol(QgsFillSymbol.createSimple({'color': '130,130,130,55',
-                                                                 'style': 'f_diagonal', 'outline_style': 'no'}))
+    undelineated.renderer().setSymbol(QgsFillSymbol.createSimple({'color': '190,190,190,65',
+                                                                 'style': 'solid', 'outline_style': 'no'}))
+quality = QgsVectorLayer(f'{gpkg}|layername=primary_imagery_quality_flags', 'Primary imagery cloud / shadow flags (20 m SCL)', 'ogr')
+if quality.isValid():
+    p.addMapLayer(quality, False)
+    working.addLayer(quality)
+    quality.renderer().setSymbol(QgsFillSymbol.createSimple({'color': '255,255,255,150',
+                                                            'style': 'cross', 'outline_style': 'no'}))
 
 
 def add_label(layout, value, x, y, width, height, size=10, bold=False):
@@ -287,7 +347,7 @@ for site in ['North', 'South']:
     scale.setBackgroundColor(QColor(255, 255, 255, 225))
     layout.addLayoutItem(scale)
     scale.attemptMove(QgsLayoutPoint(20, 247))
-    add_label(layout, 'Working evidence map: habitat boundaries have not been delineated. Use the editable polygon layer with imagery and field notes.', 12, 265, 396, 8, 9, True)
+    add_label(layout, 'Field evidence sheet. Provisional habitat units and imagery quality flags are shown in the separate habitat layouts.', 12, 265, 396, 8, 9, True)
     credit = ('Contains modified Copernicus Sentinel data (2026). RGB 10 m; SCL quality 20 m. Supplied KML outlines. EPSG:27700.'
               if imagery_layers else 'Basemap: Esri and contributors (full credits in mapping/vegetation/README.md). Supplied KML outlines. EPSG:27700.')
     add_label(layout, credit, 12, 278, 396, 6, 8)
@@ -305,7 +365,8 @@ notes.setSubsetString('')
 
 # Keep the observation layouts separate from the provisional delineation.
 if habitats.featureCount():
-    draft_background = next((r for r in imagery_layers if '2025-08-17' in r.name()), background)
+    reference_background = next((r for r in imagery_layers if '2025-08-17' in r.name()), background)
+    draft_background = background
     for site in ['North', 'South']:
         draft = habitats.clone()
         draft.setName(f'{site} provisional units')
@@ -331,14 +392,17 @@ if habitats.featureCount():
         layout.initializeDefaults()
         layout.setName(f'{site} provisional habitat boundaries')
         layout.pageCollection().pages()[0].setPageSize('A3', QgsLayoutItemPage.Landscape)
-        add_label(layout, f'{site} hillside: provisional boundary draft', 12, 8, 395, 14, 22, True)
-        add_label(layout, 'DESK DRAFT | Classification evidence: 2026 field records | Reference background: 17 August 2025, RGB 10 m', 12, 25, 395, 8, 10)
+        add_label(layout, f'{site} hillside: habitat evidence and provisional units', 12, 8, 395, 14, 20, True)
+        add_label(layout, '11 September 2026 Sentinel-2 | RGB 10 m | Field records: 13-15 September 2026 | Independent desk interpretation', 12, 25, 395, 8, 10)
         item = QgsLayoutItemMap(layout)
+        item.setId(f'{site}_habitat_main')
         layout.addLayoutItem(item)
         item.attemptMove(QgsLayoutPoint(12, 41))
         item.attemptResize(QgsLayoutSize(295, 218))
         item.setCrs(crs)
-        draft_layers = [point, draft]
+        draft_layers = ([bog, context] if site == 'South' else []) + [point, draft]
+        if quality.isValid():
+            draft_layers.append(quality)
         if undelineated.isValid():
             draft_layers.append(undelineated)
         draft_layers.extend([plot, draft_background])
@@ -353,7 +417,7 @@ if habitats.featureCount():
         legend.setAutoUpdateModel(False)
         lr = legend.model().rootGroup()
         lr.clear()
-        for lyr in [draft, undelineated, point, plot]:
+        for lyr in [draft, undelineated, quality] + ([bog, context] if site == 'South' else []) + [point, plot]:
             if lyr.isValid():
                 lr.addLayer(lyr)
         for style in [QgsLegendStyle.Title, QgsLegendStyle.Subgroup, QgsLegendStyle.SymbolLabel]:
@@ -363,8 +427,19 @@ if habitats.featureCount():
         layout.addLayoutItem(legend)
         legend.attemptMove(QgsLayoutPoint(316, 41))
         legend.attemptResize(QgsLayoutSize(89, 105))
-        add_label(layout, 'Reading the draft', 316, 166, 89, 7, 11, True)
-        add_label(layout, 'Dashed lines are boundary hypotheses.\nAll require student review.\n\nA1, A1.1 and C1 retain source codes.\nMixed units have no dominant code.\nUnit IDs are not new Phase 1 codes.\n\nHatched remainder is not delineated;\nit may contain known habitat points.\n\nWooded margins additionally use\nApril 2025 canopy context.\nNo boundary is field verified.', 316, 177, 89, 75, 9)
+        add_label(layout, '17 August 2025 reference | RGB 10 m', 316, 143, 89, 7, 8, True)
+        reference = QgsLayoutItemMap(layout)
+        reference.setId(f'{site}_habitat_reference')
+        layout.addLayoutItem(reference)
+        reference.attemptMove(QgsLayoutPoint(316, 152))
+        reference.attemptResize(QgsLayoutSize(89, 60))
+        reference.setCrs(crs)
+        reference.setLayers([plot, reference_background])
+        reference.setKeepLayerSet(True)
+        reference.zoomToExtent(extent)
+        reference.setFrameEnabled(True)
+        add_label(layout, 'Reading the units', 316, 216, 89, 6, 9, True)
+        add_label(layout, 'Dashed: provisional boundaries; low confidence.\nPurple: mixed / unresolved; no dominant code.\nGrey: undelineated. White cross: SCL flags.\nN-W01: woodland location, extent unresolved.\nE1.7: sampled wet-bog / pool-complex candidate.\nNo boundary is field verified.', 316, 224, 89, 31, 8)
         scale = QgsLayoutItemScaleBar(layout)
         scale.setStyle('Single Box')
         scale.setLinkedMap(item)
@@ -382,16 +457,54 @@ if habitats.featureCount():
         north = add_label(layout, 'Grid north ^', 274, 45, 31, 8, 8, True)
         north.setBackgroundEnabled(True)
         north.setBackgroundColor(QColor(255, 255, 255, 225))
-        add_label(layout, 'Boundary accuracy is unquantified. Geometric draft coverage must not be reported as verified habitat area or habitat proportions.', 12, 265, 396, 8, 9, True)
-        add_label(layout, 'Contains modified Copernicus Sentinel data (2025). Field data: class vegetation workbook. EPSG:27700. See source-link and decision tables.', 12, 278, 396, 6, 8)
+        add_label(layout, 'Boundary accuracy is unquantified. Unit geometry is not verified habitat area. SCL flags are a 20 m screen; residual haze remains.', 12, 265, 396, 8, 9, True)
+        add_label(layout, 'Contains modified Copernicus Sentinel data (2025, 2026). Earth Search / Copernicus. Field data: vegetation and bog workbooks. EPSG:27700.', 12, 278, 396, 6, 8)
         p.layoutManager().addLayout(layout)
         exporter = QgsLayoutExporter(layout)
         pdf = QgsLayoutExporter.PdfExportSettings()
         pdf.dpi = 200
         assert exporter.exportToPdf(str(HERE / 'exports' / f'{site}_Phase1_Boundary_Draft.pdf'), pdf) == QgsLayoutExporter.Success
+        import shutil
+        shutil.copy2(HERE / 'exports' / f'{site}_Phase1_Boundary_Draft.pdf', HERE / 'exports' / f'{site}_Phase1_Habitat_Map.pdf')
         png = QgsLayoutExporter.ImageExportSettings()
         png.dpi = 110
         assert exporter.exportToImage(str(HERE / 'exports' / f'{site}_Phase1_Boundary_Draft.png'), png) == QgsLayoutExporter.Success
+        if summer is not None:
+            detailed = p.layoutManager().duplicateLayout(layout, f'{site} high resolution interpretation')
+            main = detailed.itemById(f'{site}_habitat_main')
+            main.setLayers(([bog, context] if site == 'South' else []) + [point, draft, undelineated, plot, summer])
+            frame, available = main.extent(), summer.extent()
+            assert frame.width() <= available.width() and frame.height() <= available.height()
+            dx = available.xMinimum() - frame.xMinimum() if frame.xMinimum() < available.xMinimum() else available.xMaximum() - frame.xMaximum() if frame.xMaximum() > available.xMaximum() else 0
+            dy = available.yMinimum() - frame.yMinimum() if frame.yMinimum() < available.yMinimum() else available.yMaximum() - frame.yMaximum() if frame.yMaximum() > available.yMaximum() else 0
+            shifted = QgsRectangle(frame.xMinimum() + dx, frame.yMinimum() + dy,
+                                   frame.xMaximum() + dx, frame.yMaximum() + dy)
+            assert shifted.contains(plot.extent()), 'Context shift would crop the survey outline'
+            main.setExtent(shifted)
+            detailed.itemById(f'{site}_habitat_reference').setLayers([plot, background])
+            for entry in detailed.items():
+                if isinstance(entry, QgsLayoutItemLegend):
+                    root = entry.model().rootGroup()
+                    for node in list(root.children()):
+                        if node.name() == quality.name():
+                            root.removeChildNode(node)
+                if not isinstance(entry, QgsLayoutItemLabel):
+                    continue
+                value = entry.text()
+                value = value.replace(f'{site} hillside: habitat evidence and provisional units', f'{site} hillside: summer structural reference')
+                value = value.replace('11 September 2026 Sentinel-2 | RGB 10 m | Field records: 13-15 September 2026 | Independent desk interpretation',
+                                      '16 June 2023 GE01 | Source 0.46 m; displayed at 0.7 m | Compared with September 2026 field evidence')
+                value = value.replace('17 August 2025 reference | RGB 10 m', '11 September 2026 comparison | RGB 10 m')
+                value = value.replace('Grey: undelineated. White cross: SCL flags.', 'Grey: undelineated; habitat extent unresolved.')
+                value = value.replace('Wooded edges also use 7 April 2025 context.', 'Historical structure does not confirm 2026 cover.')
+                value = value.replace('Boundary accuracy is unquantified. Unit geometry is not verified habitat area. SCL flags are a 20 m screen; residual haze remains.',
+                                      'Historical structural reference. Dashed units retain provisional status. Image date differs from the 2026 field survey.')
+                value = value.replace('Contains modified Copernicus Sentinel data (2025, 2026). Earth Search / Copernicus. Field data: vegetation and bog workbooks. EPSG:27700.',
+                                      'Main: Esri, Maxar, Earthstar Geographics, GIS User Community. Inset: modified Copernicus Sentinel data (2026). EPSG:27700.')
+                entry.setText(value)
+            high_exporter = QgsLayoutExporter(detailed)
+            assert high_exporter.exportToPdf(str(HERE / 'exports' / f'{site}_High_Resolution_Interpretation.pdf'), pdf) == QgsLayoutExporter.Success
+            assert high_exporter.exportToImage(str(HERE / 'exports' / f'{site}_High_Resolution_Interpretation.png'), png) == QgsLayoutExporter.Success
 
 p.setFileName(str(HERE / 'Arran_Phase1_Working.qgz'))
 assert p.write()
@@ -402,6 +515,8 @@ checks = {'vegetation_positions': positions.featureCount(), 'field_note_position
           'imagery_status': ('; '.join(layer.name() for layer in imagery_layers)
                              if imagery_layers else 'No imagery files available locally'),
           'complete_phase1_habitat_map': False}
+checks['summer_high_resolution_layouts'] = summer is not None
+checks['lidar_2025_structural_layers'] = lidar_ready
 if habitats.featureCount():
     checks['field_verified_boundaries'] = 0
     checks['units_with_provisional_source_code'] = sum(bool(f['phase1_code']) for f in habitats.getFeatures())

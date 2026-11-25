@@ -1,0 +1,68 @@
+{
+  "query_date": "2026-11-25",
+  "query_bbox_wgs84": [
+    -5.3,
+    55.69,
+    -5.25,
+    55.715
+  ],
+  "zoom": 18,
+  "catalogue_releases": 199,
+  "queried_releases": 70,
+  "distinct_sources": [
+    [
+      "2011-07-24",
+      "DigitalGlobe",
+      "0.46"
+    ],
+    [
+      "2011-07-24",
+      "Maxar",
+      "0.46"
+    ],
+    [
+      "2012-04-29",
+      "DigitalGlobe",
+      "0.5"
+    ],
+    [
+      "2012-04-29",
+      "Microsoft",
+      "0.30000001192092896"
+    ],
+    [
+      "2014-04-20",
+      "DigitalGlobe",
+      "0.5"
+    ],
+    [
+      "2021-07-22",
+      "Maxar",
+      "0.5"
+    ],
+    [
+      "2021-08-25",
+      "Maxar",
+      "0.31"
+    ],
+    [
+      "2023-06-16",
+      "Maxar",
+      "0.46"
+    ],
+    [
+      "2023-06-16",
+      "Vantor",
+      "0.46"
+    ],
+    [
+      "2025-04-07",
+      "Vantor",
+      "0.5"
+    ]
+  ],
+  "errors": [],
+  "api_reference": "https://github.com/Esri/wayback-core/blob/main/src/metadata/index.ts",
+  "api_reference_blob_sha": "403d15c71dba987c45544109c207b6885d12aaf6",
+  "terms": "Esri imagery provider terms apply; source metadata is not an open-data licence"
+}

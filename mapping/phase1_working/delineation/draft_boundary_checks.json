@@ -1,7 +1,9 @@
 {
-  "candidate_units": 6,
+  "candidate_units": 7,
   "units_with_provisional_source_code": 3,
+  "units_without_assigned_dominant_code": 4,
   "mixed_units_without_assigned_dominant_code": 3,
+  "unresolved_woodland_envelopes": 1,
   "all_boundaries_provisional": true,
   "all_geometries_valid": true,
   "overlap_area_within_tolerance": true,
@@ -12,9 +14,9 @@
     {
       "site": "South",
       "plot_area_ha": 69.68049013719596,
-      "candidate_geometry_ha": 18.005778147114533,
-      "not_delineated_ha": 51.67471199009567,
-      "candidate_geometry_percent": 25.84048721767374,
+      "candidate_geometry_ha": 21.371365408457816,
+      "not_delineated_ha": 48.309124728749694,
+      "candidate_geometry_percent": 30.670515328435705,
       "interpretation": "Geometric draft coverage only; not a habitat-area estimate"
     },
     {

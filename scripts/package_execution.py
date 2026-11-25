@@ -1,0 +1,49 @@
+"""Build a ready-to-open current-data/QGIS delivery, omitting historic archives.
+
+Tracked current files plus the four restored rasters are included. Binary
+asset parts are omitted from the delivery ZIP because complete rasters are
+already present. Every delivered file has a SHA-256 entry in the package.
+"""
+from pathlib import Path
+import argparse
+import hashlib
+import json
+import subprocess
+import zipfile
+
+ROOT = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser()
+parser.add_argument('--out', type=Path, default=ROOT.parent / 'Arran_Execution_Pack_2026-11-25.zip')
+args = parser.parse_args()
+paths = [p for p in subprocess.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode().split('\0')
+         if p and not p.startswith(('archive/', 'mapping/phase1_working/asset_parts/'))]
+assets = json.loads((ROOT / 'metadata/map_asset_parts.json').read_text())['assets']
+for asset in assets:
+    path = ROOT / asset['path']
+    assert hashlib.sha256(path.read_bytes()).hexdigest() == asset['sha256'], asset['path']
+    paths.append(asset['path'])
+paths = sorted(set(paths))
+prefix = 'Arran_Execution_2026-11-25/'
+manifest = {'base_commit': '5c7e06048225e7dbfa0ea4972a531862744b7fd7',
+            'contents': 'Current source data, analysis outputs, scripts and complete offline QGIS assets',
+            'files': []}
+with zipfile.ZipFile(args.out, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
+    for name in paths:
+        data = (ROOT / name).read_bytes()
+        manifest['files'].append({'path': name, 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()})
+        archive.writestr(prefix + name, data)
+    archive.writestr(prefix + 'PACKAGE_MANIFEST.json', json.dumps(manifest, indent=2) + '\n')
+    archive.writestr(prefix + 'OPEN_FIRST.txt',
+                     'Arran execution package - 25 November 2026\n\n'
+                     'Extract the whole folder. Open mapping/phase1_working/Arran_Phase1_Working.qgz.\n'
+                     'All rasters are already restored; no network or Python run is required to view maps.\n'
+                     'Keep mapping/vegetation/ next to mapping/phase1_working/.\n'
+                     'Maps and their dated structural references: mapping/phase1_working/exports/.\n'
+                     'Descriptive evidence PDF: results/report_evidence/.\n'
+                     'Chinese execution handoff: results/verification/execution_handoff_2026-11-25.md.\n'
+                     'Bird data remain the 24-November complete snapshot plus separately reported 25-November target checks.\n'
+                     'All habitat boundaries are provisional. Historical imagery and LiDAR do not become 2026 field observations.\n')
+with zipfile.ZipFile(args.out) as archive:
+    assert archive.testzip() is None
+print(json.dumps({'zip': str(args.out), 'bytes': args.out.stat().st_size,
+                  'delivered_files': len(paths), 'ready_to_open_full_rasters': True}, indent=2))

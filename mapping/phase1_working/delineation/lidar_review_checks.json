@@ -1,0 +1,12 @@
+{
+  "source_sha256": "f942380f5c8bbf15c5c863ea4ccb6d3bc22a510bcb79b33d67f87dc015e0ec9c",
+  "source_capture_year": 2025,
+  "exact_local_capture_date_confirmed": false,
+  "plot_valid_percent": {
+    "South": 100.0,
+    "North": 100.0
+  },
+  "units_reviewed": 7,
+  "automatic_habitat_classification": false,
+  "existing_boundaries_modified": false
+}
