@@ -1,0 +1,67 @@
+{
+  "source_hash_mismatches": [],
+  "environment": {
+    "python": "3.12.14",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5"
+  },
+  "scope": "Selected repository snapshot only; no remote freshness, ecological identification or GIS verification",
+  "analysis_exit_code": 0,
+  "tables_and_validation": {
+    "missing_from_rebuild": [],
+    "not_in_baseline": [],
+    "byte_differences": [],
+    "byte_identical_count": 33,
+    "rebuilt_sha256": {
+      "audit/derived_changes.csv": "bc3d9fc8380d1a021456a49cc8762e0a1c6cbaf08de4ed966436f88378ecf8fe",
+      "audit/issues.csv": "0188f0dd0f818736a166571ac1a43af3b930092fd1736adf6cac5a9ce099fe60",
+      "birds_bats/event_inventory.csv": "613082d32f9199c6772ee73349ecb0f9336e4b683fd77be2d17df66597e0a71a",
+      "birds_bats/event_taxon_detection_cells.csv": "53aa32a4802b5ff92f2b3f47817c62aa95c8be9f54262ebf5e2402f572930219",
+      "birds_bats/method_summary.csv": "55b0c83d768bee4edbdd6b4cfe2c3f2bc4468b6e3aec216f29498615502b101b",
+      "birds_bats/occurrences.csv": "474b2f559e2bafcee8158b5941440c47e65976d9ae3372cf313081bee4bf78bf",
+      "birds_bats/point_count_visits.csv": "fd3041334a614d8e9a503d935d86d0e82bc337217fbd8b94c1e430ac9e1d450d",
+      "birds_bats/repeated_label_cells.csv": "c9e98a8f292ec5b1012b2e5d4c58f5bcae9da770ef77cec8c2ff81ba61082e0b",
+      "birds_bats/zero_status_positive_quantities.csv": "aac25764ee38115ad331de9a08277b58da2d5524a6861b03026c1679fb23693e",
+      "bog/aquatic_event_summary.csv": "08971d9338ee18b53f1f436755120667c1b09a564f38180c49c212cfb1adde8f",
+      "bog/aquatic_occurrences.csv": "b4b3a98092fc7542a36c9be61d45a3b8cdc9131de49581b8dbadbca886b9ecb4",
+      "bog/events.csv": "211ba2f62a7f8715622b15083206b57183a5dc8aa4449eccb7b7ca8e802f5bb6",
+      "bog/phase1_site_summary.csv": "e3ef29f65acd7ee2dec2b77a02895d7bd425af9302c1ae2a1a25ab46f15d13cc",
+      "bog/phase1_vegetation_occurrences.csv": "03abd8935b6f98ee3323319fd335c0adb3470c06f51a664715e89c0d02c148fc",
+      "insect/bracken_event_counts.csv": "edda95a85c5c20260d15857076b1f8d65c4f88cd4542e7391c7dea28d6cf694e",
+      "insect/bracken_summary.csv": "aebef4bf37a7c7099a21228e61e6497eec489f236e3231f812b2d1c6a38b75c3",
+      "insect/events.csv": "5365a72f3c6b08d42a8b2e203ebc268889abc533f1f8babbb74bef185b310ea7",
+      "insect/events_without_observation_rows.csv": "b98e108657c3f30fa69cda9591e27ccfbaeff53f9582c481e13eda1ff6422484",
+      "insect/habitat_sampling_inventory.csv": "921fa1dfc3778879c5047296a910b01f5b31d20d75e23d694b75ab8a92e59efe",
+      "insect/occurrences.csv": "642a3079c67de83e36e7d602e9173d05ea440dfa86472c8cc3b5ce7666e3261a",
+      "insect/provisional_bog_alias_rows.csv": "7744698bfd530ce2f2759f27129db3e34bc8205c5c0064e97bafe8dced28f8f7",
+      "mammal/event_taxon_photo_summary.csv": "53e2d8f093040a828948efb4cf7890821342ebb92d4427a512ab896b85df6392",
+      "mammal/events.csv": "4aeee198e64e44df11ab55f1db1ffa61717640d0cc57f063cbb5105d0a4bc203",
+      "mammal/photo_occurrence_records.csv": "1d8ccba29379d98c7ee412ec41c5911eaea674fcb8834ab1b36a2e05bf654a5f",
+      "validation.json": "58c9453653f23562794ea75c0cd393ac1a67f6d92483c57456866cdd8655f065",
+      "vegetation/dafor_category_counts.csv": "043d15de173144e38c19aa52f8f0fc72373cdbe788a537f37164d59b6aeb5109",
+      "vegetation/event_link_inventory.csv": "a3ca9329649f55229d62ef6ff97fba8adf42d436bde34a9cb4534608ac691c3c",
+      "vegetation/habitat_recording_summary.csv": "28d993db542c3e9739f65162b4f71f7a8f261cc774a6e59da3c783dd595a9cc9",
+      "vegetation/occurrences.csv": "f4eeaca6af463b91d08ea2308474b4c7107e2ee17641285c093b58bfb044ed50",
+      "vegetation/reported_taxon_summary.csv": "b4f993d23b402d1024138405198c348ee6fb9fc38380ad113fe768994569d046",
+      "vegetation/rows_without_coordinates.csv": "3dc905ae35fcca272af20db54881fe639fbef24124670b317d6ba78811a029c0",
+      "vegetation/sampling_events.csv": "749813d1759a7074982c74a81e098c2fc22d1dc5f62b0f1890431ae5b55cdbcd",
+      "vegetation/site_recording_summary.csv": "19569d9650dbc6fd836fa3261721de3e6ffee1af916e7d0922c82ed34217a0c2"
+    }
+  },
+  "figures": {
+    "missing_from_rebuild": [],
+    "not_in_baseline": [],
+    "byte_differences": [],
+    "byte_identical_count": 5,
+    "rebuilt_sha256": {
+      "bird_point_count_records.svg": "9fa0bbd4c25e8c3d865b6e5a82c2ce9f275822062dd0887ada7c84d5d6291b07",
+      "bog_aquatic_records.svg": "ce7f143dd7da98ab29c74a461770c63b57a3a151c315fd12db0fd5a257dd4ee5",
+      "insect_bracken.svg": "25018e32416122ebb07ee372df8454f837b7de113e11b41727235898a32ca968",
+      "mammal_photo_records.svg": "4f12e20263c84bd8b5bb4ead54639964e842777cf514e1156362878f92301464",
+      "vegetation_dafor_records.svg": "a13c694d61fa65732c004f9149d6c97110c323b03685c201fd2f52c736b47173"
+    }
+  },
+  "source_hashes_unchanged": true,
+  "passed": true
+}

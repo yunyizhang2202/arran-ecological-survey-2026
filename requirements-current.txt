@@ -1,0 +1,5 @@
+# Versions used for the successful 25-Nov-2026 table and SVG reproduction.
+# Tested with Python 3.12.14; QGIS/PDF dependencies are separate.
+openpyxl==3.1.5
+matplotlib==3.10.8
+numpy==2.3.5

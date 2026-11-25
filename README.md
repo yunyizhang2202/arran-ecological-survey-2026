@@ -52,16 +52,23 @@ an imagery comparison page. The 10 m image pixels limit fine delineation.
 ```bash
 python scripts/export_source_tables.py
 python scripts/analyse_current.py
+python scripts/verify_current.py
 python mapping/vegetation/prepare_data.py
 /usr/bin/python3 mapping/vegetation/build_qgis.py
 /usr/bin/python3 mapping/vegetation/verify_qgis.py
 ```
 
-The data steps need Python with openpyxl. GIS steps need the Python interpreter
+The current analysis needs openpyxl, matplotlib and numpy; tested versions are
+in `requirements-current.txt`. The source-table export needs openpyxl. GIS steps need the Python interpreter
 provided with QGIS (tested with QGIS 3.40.6). Dependencies for older statistical
 analyses are listed in `requirements.txt` and the archived environment file.
 The current workflow uses only the supplied local inputs. It does not refresh
 web sources or change the raw workbooks.
+
+The isolated reproduction check leaves `results/current/` unchanged. The
+25-November verification reproduced all 33 CSV/JSON files and 5 SVG figures
+byte-for-byte. See [verification and specific outstanding questions](results/verification/README.md)
+for scope, environment, output hashes and team-evidence dependencies.
 
 ## Analysis history
 

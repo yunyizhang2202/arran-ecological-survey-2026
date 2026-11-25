@@ -1,0 +1,61 @@
+# Current-snapshot reproduction and handoff
+
+Checked 25 November 2026 against repository commit
+`3e7f25e54c778818b13c8a84c9009662f1608eab` and the six selected workbooks
+listed in `metadata/sources.csv`. This is a technical evidence index, not
+assessment submission text or an ecological validation of the observations.
+
+## Reproduce without overwriting the baseline
+
+```bash
+python -m pip install -r requirements-current.txt
+python scripts/verify_current.py --report results/verification/current_reproduction.json
+```
+
+The verifier checks workbook SHA-256 hashes against the source manifest, copies
+the input workbooks and two analysis modules into a temporary directory, runs
+the complete current analysis there, and compares the generated files with
+`results/current/`. The checked-in baseline and source workbooks are unchanged.
+No network, original photographs or QGIS build is involved.
+
+Result: **33 CSV/JSON outputs and 5 SVG figures byte-identical**. All six input
+hashes match the manifest and remain unchanged. Python and package versions,
+per-output hashes and difference lists are in `current_reproduction.json`.
+The exit status fails on source, analysis or tabular/JSON differences. SVG byte
+differences are reported separately because font and renderer versions can
+change the image bytes; they still require review before replacing figures.
+
+This run verified the selected repository snapshot. The connected SharePoint
+recent-document listing exposed a personal OneDrive, not the class data folder;
+it did not establish whether the class workbook changed after 24 November 19:00.
+No older bird workbook was substituted. Compare any newly received workbook
+against the recorded hash before rebuilding or replacing current outputs.
+
+## Evidence available for report planning
+
+| Evidence | Current output | Interpretation limit |
+|---|---|---|
+| Insect effort and missing rows | `results/current/insect/events.csv`, `habitat_sampling_inventory.csv` | 75 sweep definitions and 2 moth events; W1–W10 retain unknown catches |
+| Bracken records | `results/current/insect/bracken_summary.csv`, `insect_bracken.svg` | 15 North and 14 South events; quantities 145/85, excluding ticks 40/20; date and slope confounded |
+| Bog and stream records | `results/current/bog/` | 9 pond-dip, 2 kick and 7 Phase 1 definitions; aquatic and vegetation tables separate |
+| Birds and bats | `results/current/birds_bats/` | 65 event definitions and 522 rows; use occurrenceStatus; unknown events and orphan occurrence remain separate |
+| Camera tables | `results/current/mammal/` | 19 photograph references, not 19 independent animals; original photographs not accessed |
+| Vegetation recording | `results/current/vegetation/` | 368 rows; DAFOR categories and source taxon labels, not standardised richness or area |
+| Habitat boundary review | `mapping/phase1_working/exports/Arran_Phase1_Boundary_Draft.pdf` | Six provisional imagery interpretations; mixed dominant codes remain blank; not a field-verified habitat map |
+
+## Specific questions requiring team evidence
+
+This list is for the user to take to the relevant classmates. No message has
+been sent. It does not reopen already answered protocol questions.
+
+| Evidence needed | Exact affected records | Current treatment |
+|---|---|---|
+| Hannah's already-requested species/count rows | `SS-INS-SN-159-W1` through `W10` | Event definitions retained; missing occurrence rows are neither zero catches nor lost sample sites |
+| Completed bird entries or confirmation of their outstanding status | `SS-BBS-AUBI-E159-2`, `SS-BBS-AUBI-M169-1` | Confirmed entry omissions still NA in selected workbook; no non-detection inferred |
+| Correct Sampling Events definition or documented correction | `SS-BBS-AUBA-E139-1`, occurrence source row 360 | Occurrence-only detection; no invented effort or placement |
+| Whether the five South R-suffix identifiers represent the corresponding defined events, and definitions/corrections for two other keys | `SS-Veg-TS-139-1R`, `149-1R`, `149-2R`, `159-1R`, `159-2R`; `SS-Veg-TS-139-2`, `SS-Veg-TS-159-4` | 76 candidate-linked rows and 40 unmatched rows kept distinct from exact effort links; see `results/current/vegetation/event_link_inventory.csv` |
+| Xiuh's existing labelled map/boundary files and imagery provenance for comparison | Six working interpretation units and undelineated ground | Do not infer complete boundaries, dominant codes or verified area from point labels |
+
+The 2026-09-11 Sentinel-2 background and 2025-08-17 reference remain dated
+separately. Boundary geometry and QGIS exports were not modified or rerendered
+in this verification. The methods v4 document was not edited.
