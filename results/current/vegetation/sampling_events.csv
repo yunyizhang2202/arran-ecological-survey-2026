@@ -1,0 +1,10 @@
+eventID,eventDate,Timing,Weather,samplingProtocol,samplingEffort,sampleSizeValue,sampleSizeUnit,locationID,footprintWKT,footprintSRS,decimalLatitude,decimalLongitude,geodeticDatum,countryCode,unnamed_15,source_sheet,source_row
+SS-Veg-TS-139-1,13/09/26,15:15 to 16:20,"Overcast, 60ºF ",Transect-Habitat,1 Hour walk along hillslope,200,Meters,South Hillslope,,,Recorded in Occurences,Recorded in Occurences,,SCT,,Sampling Events,2
+SS-Veg-TS-149-1,14/09/26,9:30 to 12:00,"Overcast, 58ºF ",Transect-Habitat,2.5 Hour walk along hillslope,260,Meters,South Hillslope,,,Recorded in Occurences,Recorded in Occurences,,SCT,,Sampling Events,3
+SS-Veg-TS-149-2,14/09/26,13:00 to 14:00,"Overcast, 60ºF",Transect-Habitat,1 Hour walk along hillslope,180,Meters,South Hillslope,,,Recorded in Occurences,Recorded in Occurences,,SCT,,Sampling Events,4
+SS-Veg-TS-159-1,15/09/26,9:00 to 11:30,"Overcast, 57ºF",Transect-Habitat,2.5 Hour walk along hillslope,270,Meters,South Hillslope,,,Recorded in Occurences,Recorded in Occurences,,SCT,,Sampling Events,5
+SS-Veg-TS-159-2,15/09/26,12:00 to 14:00,"Overcast, 60ºF",Transect-Habitat,2 hour walk along hillslope,340,Meters,South Hillslope,,,Recorded in Occurences,Recorded in Occurences,,SCT,,Sampling Events,6
+SS-Veg-TS-159-3,15/09/26,9:00 to 14:00,"Overcast, 60ºF",Transect-Habitat,4.5 Hour walk along hillslope,780,Meters,South Hillslope,,,Recorded in Occurences,Recorded in Occurences,,SCT,,Sampling Events,7
+NS-Veg-TS-149-2,14/09/26,10:20-1:33,"Overcast, 58ºF ",Transect-Habitat,,,,North Hillslope,,,Recorded in Occurences,Recorded in Occurences,,SCT,noticing.rejoins.plates @ 10:20 AM,Sampling Events,8
+NS-Veg-TS-149-3,14/09/26,1:33-2:30,"Overcast, 58ºF ",Transect-Habitat,,,,North Hillslope,,,Recorded in Occurences,Recorded in Occurences,,SCT,,Sampling Events,9
+NS-Veg-TS-159-4,15/09/26,,,Transect-Habitat,,,,North Hillslope,,,Recorded in Occurences,Recorded in Occurences,,SCT,,Sampling Events,10

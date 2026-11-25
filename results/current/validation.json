@@ -95,6 +95,39 @@
     "events_without_table_records": 2,
     "original_photos_read": false
   },
+  "vegetation": {
+    "source_occurrence_rows": 368,
+    "sampling_event_definitions": 9,
+    "source_event_identifiers": 12,
+    "link_rows_by_state": {
+      "exact": 252,
+      "candidate_R_suffix": 76,
+      "unmatched": 40
+    },
+    "site_summary": [
+      {
+        "site": "North",
+        "source_occurrence_rows": 69,
+        "exact_reported_taxon_labels": 21,
+        "distinct_source_positions": 21,
+        "rows_without_coordinates": 0,
+        "source_event_identifiers": 3,
+        "interpretation": "Descriptive recording coverage; not standardised richness or independent quadrat count"
+      },
+      {
+        "site": "South",
+        "source_occurrence_rows": 299,
+        "exact_reported_taxon_labels": 55,
+        "distinct_source_positions": 54,
+        "rows_without_coordinates": 13,
+        "source_event_identifiers": 9,
+        "interpretation": "Descriptive recording coverage; not standardised richness or independent quadrat count"
+      }
+    ],
+    "DAFOR_rows_reconciled": true,
+    "date_year_adjustments": 5,
+    "source_workbook_unchanged": true
+  },
   "source_workbooks_unchanged": true,
   "input_sha256": {
     "birds_bats.xlsx": "8c1644cf855ad6abe7d28c1c286cfda352df36089d083966ce6810d46e086b21",

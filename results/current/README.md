@@ -11,6 +11,7 @@ camera photograph access, or source-workbook edit occurs during the rebuild.
 | Bog / freshwater | 18: 9 pond-dip, 2 kick and 7 Phase 1 | 15 aquatic rows and 38 Phase 1 plant rows |
 | Birds / bats | 65: 12 point counts, 32 bird-audio and 21 bat-audio | 522 rows |
 | Mammal cameras | 9 camera-date events | 19 table-referenced photographs |
+| Vegetation | 9 event definitions; 12 source occurrence event identifiers | 368 rows from the two confirmed occurrence tabs |
 
 These are different units and must not be added into a biological sample size.
 Observation rows include source zero or missing markers where present.
@@ -23,10 +24,12 @@ North 36 and South 39. Their source occurrence rows are all in the combined
 insect workbook, not the habitat-only workbook.
 
 There are no occurrence rows for the 10 South woodland event definitions
-`SS-INS-SN-159-W1` through `W10` in these selected sources. The existing Drive
-insect folder contained the same combined workbook; no separate woodland
-workbook was found in the filename search. These events remain defined but
-their catches are not assigned zero.
+`SS-INS-SN-159-W1` through `W10` in these selected sources. The class SharePoint
+workbook was downloaded again on 25 November and its SHA-256 hash exactly
+matches the selected combined workbook. The available older master tables and
+separate raw CSVs also did not supply these records. This establishes an
+unresolved table gap, not loss of the original field notes. These events remain
+defined but their catches are not assigned zero.
 
 232 occurrence rows link exactly after recovering blank event IDs from
 occurrence-ID suffixes. Seven North bog rows use BG1/Bog1 while the event table
@@ -99,6 +102,39 @@ Two camera-date events have no table entries; they are not confirmed absences.
 Original camera photographs are not included or read by this workflow.
 
 ![Camera-table records](mammal_photo_records.svg)
+
+## Vegetation
+
+`vegetation/` uses only the confirmed final South occurrence tab and the
+original North occurrence tab. It retains 368 source rows: 69 North and 299
+South. Numeric coordinates give 21 North and 54 South source positions.
+Thirteen South occurrence rows have no usable coordinates. These counts
+describe recording coverage; they are not counts of independent quadrats.
+
+DAFOR abbreviations and case are expanded to the five original ordinal
+categories. One mixed Dominant/Abundant value remains mixed and two blanks
+remain missing. No numeric abundance scale or sum of DAFOR scores is assigned.
+The source taxon labels are retained exactly after whitespace cleanup, so
+spelling variants and genus-level labels have not become verified species.
+The reported-taxon table gives source row references and position counts.
+Unequal recording effort prevents interpreting label totals as a standardised
+North/South richness comparison.
+
+`event_link_inventory.csv` keeps source identifiers separate from effort.
+252 occurrence rows have exact event-definition matches. Another 76 rows
+have an R-suffix candidate match, retained as a candidate only. Forty rows use
+identifiers without a matching event definition. All observations remain in
+the descriptive tables; candidate or unmatched keys acquire no inferred effort.
+The five confirmed year corrections are applied in derived date fields only.
+
+Habitat tables describe the number of recorded positions for each source code,
+not polygon area. Boundary positions can contribute to more than one code.
+For the current QGIS position map and its spatial screening, see
+`mapping/vegetation/README.md` in the repository root. Xiuh has described
+using Digimap aerial imagery for provisional habitat delineation and a labelled
+field-observation map. Her files have not yet been received in this snapshot.
+
+![Vegetation DAFOR records](vegetation_dafor_records.svg)
 
 ## Reading the tables
 

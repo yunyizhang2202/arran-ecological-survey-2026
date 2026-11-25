@@ -14,6 +14,9 @@ sheet, applies the confirmed South stream correction in derived fields, and
 uses occurrenceStatus for bird/bat detection summaries. Raw workbooks remain
 unchanged. South woodland insect occurrence rows are absent from the selected
 sources; these event definitions are retained without zero imputation.
+The vegetation outputs now include the confirmed occurrence tabs, reported
+taxon and habitat tables, DAFOR category counts and a recording-coverage figure.
+Source event identifiers remain separate from candidate effort links.
 
 ## Current data and maps
 
@@ -72,8 +75,10 @@ validation totals refer to its own dated inputs, not the 24-November data.
   coordinate represent a confirmed habitat boundary.
 - Five incorrect vegetation years are corrected to 2026 only in a derived
   table, retaining the source date.
-- Verified habitat polygons remain to be supplied. Point classifications and
-  basemap colours do not establish habitat boundaries or habitat area.
+- Xiuh has described using Digimap aerial imagery to estimate provisional
+  habitat boundaries and making a labelled field-observation map. Her files
+  are awaited for integration. Point classifications alone do not establish
+  habitat polygon boundaries or area.
 - Bird/bat data use the class SharePoint update of 24 November at 19:00.
   `SS-BBS-AUBI-E159-2` and `SS-BBS-AUBI-M169-1`, previously confirmed as entry
   omissions, still contain NA. They are not non-detections.

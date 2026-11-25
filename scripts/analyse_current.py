@@ -303,6 +303,8 @@ def mammals():
 
 before={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(RAW.glob('*.xlsx'))}
 insects();bog();birds_bats();mammals()
+from current_vegetation import analyse as analyse_vegetation
+CHECKS['vegetation'] = analyse_vegetation(OUT, issue, change)
 save('audit','issues',ISSUES);save('audit','derived_changes',CHANGES)
 after={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(RAW.glob('*.xlsx'))}
 assert before==after,'Raw source workbook bytes changed'

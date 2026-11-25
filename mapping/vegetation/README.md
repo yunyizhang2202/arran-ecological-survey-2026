@@ -38,6 +38,15 @@ The source has point coordinates and classification records but no supplied
 habitat polygons. Add the verified mapped boundaries when available. Do not
 interpolate habitat polygons or calculate their areas from these points alone.
 
+Xiuh's message supplied on 25 November describes Digimap aerial imagery as her
+background and colour, texture and vegetation structure as the basis for
+provisional habitat boundaries, intended for field verification/refinement.
+She also describes a labelled map of georeferenced field-observation points
+and says she will send the files. No polygon dataset or imagery has yet been
+received in this repository snapshot. When received, compare the actual map
+and its evidence with these positions before adding any habitat polygons;
+retain provisional/field-verified status and image date/source attribution.
+
 ## Bird and bat data, 24 November 2026 at 19:00
 
 The latest workbook was downloaded directly from the class SharePoint Bird and

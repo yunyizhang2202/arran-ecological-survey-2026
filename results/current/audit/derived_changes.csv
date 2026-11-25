@@ -192,3 +192,79 @@ mammal,NS-Mam-CT-149-2,coordinate_column_order,"-5.27959, 55.70352","55.70352, -
 mammal,SS-Mam-CT-149-3,coordinate_column_order,"5.2765, 55.706667","55.706667, 5.2765",Event columns reversed; corroborated by occurrence coordinate columns. No longitude-sign correction.,8
 mammal,SS-Mam-CT-159-3,coordinate_column_order,"5.2765, 55.706667","55.706667, 5.2765",Event columns reversed; corroborated by occurrence coordinate columns. No longitude-sign correction.,9
 mammal,SS-Mam-CT-169-3,coordinate_column_order,"5.2765, 55.706667","55.706667, 5.2765",Event columns reversed; corroborated by occurrence coordinate columns. No longitude-sign correction.,10
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,2
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,3
+vegetation,NS-Veg-TS-149-2,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,4
+vegetation,NS-Veg-TS-149-2,dafor_category,A,Abundant,Expand DAFOR abbreviation or standardise case; ordinal category only,5
+vegetation,NS-Veg-TS-149-2,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,6
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,7
+vegetation,NS-Veg-TS-149-2,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,8
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,9
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,10
+vegetation,NS-Veg-TS-149-2,dafor_category,D,Dominant,Expand DAFOR abbreviation or standardise case; ordinal category only,11
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,12
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,13
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,14
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,15
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,16
+vegetation,NS-Veg-TS-149-2,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,17
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,18
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,19
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,20
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,21
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,22
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,23
+vegetation,NS-Veg-TS-149-2,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,24
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,25
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,26
+vegetation,NS-Veg-TS-149-2,dafor_category,D,Dominant,Expand DAFOR abbreviation or standardise case; ordinal category only,27
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,28
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,29
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,30
+vegetation,NS-Veg-TS-149-2,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,31
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,32
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,33
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,34
+vegetation,NS-Veg-TS-149-2,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,35
+vegetation,NS-Veg-TS-149-2,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,36
+vegetation,NS-Veg-TS-149-2,dafor_category,D,Dominant,Expand DAFOR abbreviation or standardise case; ordinal category only,37
+vegetation,NS-Veg-TS-149-2,dafor_category,D,Dominant,Expand DAFOR abbreviation or standardise case; ordinal category only,39
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,40
+vegetation,NS-Veg-TS-149-2,dafor_category,A,Abundant,Expand DAFOR abbreviation or standardise case; ordinal category only,41
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,42
+vegetation,NS-Veg-TS-149-2,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,43
+vegetation,NS-Veg-TS-149-2,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,44
+vegetation,NS-Veg-TS-149-3,dafor_category,D,Dominant,Expand DAFOR abbreviation or standardise case; ordinal category only,46
+vegetation,NS-Veg-TS-149-3,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,47
+vegetation,NS-Veg-TS-149-3,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,48
+vegetation,NS-Veg-TS-159-4,dafor_category,D,Dominant,Expand DAFOR abbreviation or standardise case; ordinal category only,49
+vegetation,NS-Veg-TS-159-4,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,50
+vegetation,NS-Veg-TS-159-4,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,51
+vegetation,NS-Veg-TS-159-4,dafor_category,A,Abundant,Expand DAFOR abbreviation or standardise case; ordinal category only,52
+vegetation,NS-Veg-TS-159-4,dafor_category,A,Abundant,Expand DAFOR abbreviation or standardise case; ordinal category only,53
+vegetation,NS-Veg-TS-159-4,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,54
+vegetation,NS-Veg-TS-159-4,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,55
+vegetation,NS-Veg-TS-159-4,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,56
+vegetation,NS-Veg-TS-159-4,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,57
+vegetation,NS-Veg-TS-159-4,dafor_category,A,Abundant,Expand DAFOR abbreviation or standardise case; ordinal category only,58
+vegetation,NS-Veg-TS-159-4,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,59
+vegetation,NS-Veg-TS-159-4,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,60
+vegetation,NS-Veg-TS-159-4,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,61
+vegetation,NS-Veg-TS-159-4,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,62
+vegetation,NS-Veg-TS-159-4,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,63
+vegetation,NS-Veg-TS-159-4,dafor_category,R,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,64
+vegetation,NS-Veg-TS-159-4,dafor_category,O,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,65
+vegetation,NS-Veg-TS-159-4,dafor_category,A,Abundant,Expand DAFOR abbreviation or standardise case; ordinal category only,66
+vegetation,NS-Veg-TS-159-4,dafor_category,A,Abundant,Expand DAFOR abbreviation or standardise case; ordinal category only,67
+vegetation,NS-Veg-TS-159-4,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,68
+vegetation,NS-Veg-TS-159-4,dafor_category,F,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,69
+vegetation,NS-Veg-TS-159-4,dafor_category,D,Dominant,Expand DAFOR abbreviation or standardise case; ordinal category only,70
+vegetation,SS-Veg-TS-159-2R,date_2026,15/09/2027,15/09/2026,Team confirmed all survey dates are in 2026,74
+vegetation,SS-Veg-TS-159-2R,date_2026,15/09/2028,15/09/2026,Team confirmed all survey dates are in 2026,75
+vegetation,SS-Veg-TS-159-2R,date_2026,15/09/2029,15/09/2026,Team confirmed all survey dates are in 2026,76
+vegetation,SS-Veg-TS-159-2R,date_2026,15/09/2030,15/09/2026,Team confirmed all survey dates are in 2026,77
+vegetation,SS-Veg-TS-139-2,dafor_category,occasional,Occasional,Expand DAFOR abbreviation or standardise case; ordinal category only,87
+vegetation,SS-Veg-TS-139-2,dafor_category,rare,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,98
+vegetation,SS-Veg-TS-139-2,dafor_category,frequent,Frequent,Expand DAFOR abbreviation or standardise case; ordinal category only,100
+vegetation,SS-Veg-TS-139-2,dafor_category,rare,Rare,Expand DAFOR abbreviation or standardise case; ordinal category only,106
+vegetation,SS-Veg-TS-159-4,date_2026,15/09/2027,15/09/2026,Team confirmed all survey dates are in 2026,279
