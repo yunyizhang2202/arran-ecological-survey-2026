@@ -89,6 +89,30 @@ positions = p.mapLayersByName('Vegetation positions by habitat group')[0]
 notes = p.mapLayersByName('Target notes')[0]
 outlines = p.mapLayersByName('Supplied plot boundaries')[0]
 topo = p.mapLayersByName('Topographic context (Esri and contributors)')[0]
+imagery_layers = []
+image_group = p.layerTreeRoot().addGroup('04 Imagery by acquisition date')
+image_dates = []
+for year in [2026, 2025]:
+    selection = HERE / 'imagery' / f'selected_scenes_{year}_08_10.json'
+    if selection.exists():
+        scenes = json.loads(selection.read_text())
+        for scene in scenes[:3 if year == 2026 else 1]:
+            date = scene['properties']['datetime'][:10]
+            image_dates.append((scene['id'] + '_visual.tif', f'Sentinel-2 {date} - RGB 10 m'))
+for file_name, title in image_dates:
+    file = HERE / 'imagery' / file_name
+    if file.exists():
+        raster = QgsRasterLayer(str(file), title, 'gdal')
+        assert raster.isValid(), str(file)
+        p.addMapLayer(raster, False)
+        image_group.addLayer(raster).setItemVisibilityChecked(not imagery_layers)
+        imagery_layers.append(raster)
+background = imagery_layers[0] if imagery_layers else topo
+if imagery_layers:
+    # The existing opaque topographic raster would otherwise obscure imagery.
+    p.layerTreeRoot().findLayer(topo.id()).setItemVisibilityChecked(False)
+    outlines.renderer().setSymbol(QgsFillSymbol.createSimple({'color': '0,0,0,0',
+                                                            'outline_color': '#f7d950', 'outline_width': '.65'}))
 notes.setLabelsEnabled(False)
 label_layer(positions, '"point_id" || \'  \' || "phase1_codes"', 7)
 position_rows = load_csv(VEG / 'tables/vegetation_positions_spatial_checked.csv')
@@ -188,7 +212,9 @@ for site in ['North', 'South']:
     layout.setName(f'{site} Phase 1 working evidence')
     layout.pageCollection().pages()[0].setPageSize('A3', QgsLayoutItemPage.Landscape)
     add_label(layout, f'{site} hillside: Phase 1 field evidence', 12, 8, 395, 14, 22, True)
-    add_label(layout, 'WORKING MAP | Recorded habitat labels and notes | Habitat polygons awaiting imagery interpretation', 12, 25, 395, 8, 10)
+    subtitle = (f'WORKING MAP | Field observations over {background.name()}'
+                if imagery_layers else 'WORKING MAP | Recorded habitat labels and notes | Habitat polygons awaiting imagery interpretation')
+    add_label(layout, subtitle, 12, 25, 395, 8, 10)
     # Clone the filtered point layers so both saved layouts keep their own sites.
     pos = positions.clone()
     pos.setName(f'{site} vegetation positions')
@@ -199,9 +225,9 @@ for site in ['North', 'South']:
     nt.setName(f'{site} note positions')
     p.addMapLayer(nt, False)
     working.addLayer(nt).setItemVisibilityChecked(False)
-    layers = [habitats, nt, pos, outlines, topo]
+    layers = [habitats, nt, pos, outlines, background]
     if site == 'South':
-        layers = [habitats, bog, context, nt, pos, outlines, topo]
+        layers = [habitats, bog, context, nt, pos, outlines, background]
     item = QgsLayoutItemMap(layout)
     layout.addLayoutItem(item)
     item.attemptMove(QgsLayoutPoint(12, 41))
@@ -228,8 +254,11 @@ for site in ['North', 'South']:
     legend.attemptResize(QgsLayoutSize(89, 95))
     add_label(layout, 'Using this sheet', 316, 183, 89, 7, 11, True)
     add_label(layout, 'Point labels: map ID + recorded code.\nIDs link to the field-note index.\n\nColour indicates a broad habitat group.\nSeveral codes can share a boundary point.\n\nPlot outlines are survey limits.\nPoint labels do not define habitat area.', 316, 194, 89, 50, 9)
-    add_label(layout, 'Grid north', 273, 45, 32, 7, 8, True)
-    add_label(layout, '^', 290, 50, 10, 8, 18, True)
+    north_label = add_label(layout, 'Grid north', 273, 45, 32, 7, 8, True)
+    north_arrow = add_label(layout, '^', 290, 50, 10, 8, 18, True)
+    for north_item in [north_label, north_arrow]:
+        north_item.setBackgroundEnabled(True)
+        north_item.setBackgroundColor(QColor(255, 255, 255, 225))
     scale = QgsLayoutItemScaleBar(layout)
     scale.setStyle('Single Box')
     scale.setLinkedMap(item)
@@ -240,10 +269,14 @@ for site in ['North', 'South']:
     scale.setNumberOfSegmentsLeft(0)
     scale.setUnitLabel('m')
     scale.setFont(QFont('DejaVu Sans', 8))
+    scale.setBackgroundEnabled(True)
+    scale.setBackgroundColor(QColor(255, 255, 255, 225))
     layout.addLayoutItem(scale)
     scale.attemptMove(QgsLayoutPoint(20, 247))
     add_label(layout, 'Working evidence map: habitat boundaries have not been delineated. Use the editable polygon layer with imagery and field notes.', 12, 265, 396, 8, 9, True)
-    add_label(layout, 'Basemap: Esri and contributors (full credits in mapping/vegetation/README.md). Supplied KML outlines. EPSG:27700.', 12, 278, 396, 6, 8)
+    credit = ('Contains modified Copernicus Sentinel data (2026). RGB 10 m; SCL quality 20 m. Supplied KML outlines. EPSG:27700.'
+              if imagery_layers else 'Basemap: Esri and contributors (full credits in mapping/vegetation/README.md). Supplied KML outlines. EPSG:27700.')
+    add_label(layout, credit, 12, 278, 396, 6, 8)
     p.layoutManager().addLayout(layout)
     exporter = QgsLayoutExporter(layout)
     pdf = QgsLayoutExporter.PdfExportSettings()
@@ -260,7 +293,9 @@ assert p.write()
 checks = {'vegetation_positions': positions.featureCount(), 'field_note_positions': notes.featureCount(),
           'bog_phase1_sites': bog.featureCount(), 'bog_context_sites_without_phase1_plant_lists': context.featureCount(),
           'habitat_polygons_digitised': habitats.featureCount(), 'layouts': len(p.layoutManager().layouts()),
-          'network_access': False, 'imagery_status': 'New imagery acquisition awaits explicit location-sharing approval',
+          'network_access': False,
+          'imagery_status': ('; '.join(layer.name() for layer in imagery_layers)
+                             if imagery_layers else 'No imagery files available locally'),
           'complete_phase1_habitat_map': False}
 assert checks['vegetation_positions'] == 73 and checks['bog_phase1_sites'] == 7
 (HERE / 'checks.json').write_text(json.dumps(checks, indent=2) + '\n')

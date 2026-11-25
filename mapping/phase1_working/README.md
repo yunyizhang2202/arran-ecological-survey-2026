@@ -13,7 +13,8 @@ index. The point IDs and source codes can be traced through `tables/`.
 - 2 aquatic bog sample sites separately labelled as habitat context. The team
   described them as wet modified bog but did not carry out Phase 1 plant surveys
   there. They are not two additional vegetation surveys.
-- Supplied study-area outlines and the existing offline topographic context.
+- Supplied study-area outlines, the offline topographic context, and the dated
+  seasonal imagery described below.
 - An editable `phase1_habitat_polygons` GeoPackage layer with fields for habitat
   code, imagery source/date, boundary evidence, supporting point IDs,
   verification status, confidence and decisions. It initially has zero features.
@@ -38,9 +39,44 @@ Xiuh described using Digimap imagery and a labelled field-observation map.
 Those files have not been received in this snapshot. The working project does
 not depend on reusing another student's individual map or boundary geometry.
 
-Acquisition of new Esri/ArcGIS imagery is paused pending explicit permission
-to disclose the precise study-area extent to that external service. The local
-build scripts make no network requests. No new imagery is included in this pack.
+## Imagery selection, August-October
+
+The user authorised imagery acquisition and requested August, September and
+October in both 2026 (primary) and 2025 (reference). Earth Search returned 54
+scenes for 2026 and 56 for 2025 over a broad public Arran bounding box. All 110
+SCL crops were checked locally against the two supplied plot outlines. Full
+catalogue responses are retained compressed, alongside selected scene metadata
+and the complete local quality-screen CSVs.
+
+The current primary working background is Sentinel-2 on 11 September 2026,
+two days before the first field day. The North plot has 0.05% SCL cloud flags
+and 0% cloud-shadow flags; South has 0% and 23.54%, respectively. September 13
+scenes have 100% cloud flags on both plots and cannot provide field-day views.
+The wider date search did not find a scene with >=95% clear/classified ground
+on both plots in 2026. This threshold excludes SCL values other than vegetation,
+bare/non-vegetated ground and water; it is a screening convention, not habitat
+verification. Main comparisons are 1 October and 28 September 2026.
+
+The reference image is 17 August 2025, with no cloud, cloud-shadow or other
+excluded SCL classes in either plot. It is retained as a separate year, not
+labelled as a 2026 observation. The earlier April 2025 Esri download lies
+outside the preferred season and is not used in these seasonal working maps.
+
+RGB pixels are 10 m and SCL quality pixels 20 m. Percentages refer to automated
+flags on rasterised plot interiors, not the whole-tile cloud percentage and not
+proof of clear ground. Residual haze is visible in the 11 September image;
+later scenes have substantial shadow on the South slope. Small woody patches,
+narrow transitions and exact vegetation boundaries cannot be established from
+these images alone. Field points and notes remain the basis for classification.
+No raster sharpening or fabricated high-resolution detail has been applied.
+
+Sources: [Earth Search STAC](https://earth-search.aws.element84.com/v1),
+[Copernicus STAC documentation](https://documentation.dataspace.copernicus.eu/APIs/STAC.html),
+and [Sentinel-2 product documentation](https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel2.html).
+Contains modified Copernicus Sentinel data (2025, 2026). Derived crops are in
+British National Grid. Original scene IDs, datetimes and asset URLs are retained.
+The local map build makes no network requests; the separate imagery-screening
+script performs explicit catalogue and cloud-optimised-raster reads.
 
 ## Rebuild
 
@@ -49,10 +85,16 @@ From the repository root:
 ```bash
 python scripts/analyse_current.py
 /usr/bin/python3 mapping/phase1_working/build_working_map.py
+/usr/bin/python3 mapping/phase1_working/export_imagery_comparison.py
 python mapping/phase1_working/export_evidence_pack.py
+/usr/bin/python3 mapping/phase1_working/verify_working_map.py
 ```
 
 The QGIS step uses the existing vegetation project's source tables and cached
 basemap; see `mapping/vegetation/README.md` for original source selection,
 coordinate screening and full basemap attribution. ReportLab and pypdf create
-the note index and combined PDF. The methods summary v4 is unchanged.
+the note index and combined PDF. `check_seasonal_imagery.py --year 2026` (or
+2025), run with QGIS/GDAL Python, refreshes the imagery search and quality
+screen and downloads small study-area crops from the source COGs. Full
+catalogues can be restored from `.json.gz` before replaying the screening.
+The methods summary v4 is unchanged.

@@ -6,5 +6,6 @@
   "layouts": [
     "North Phase 1 working evidence",
     "South Phase 1 working evidence"
-  ]
+  ],
+  "primary_imagery_covers_complete_map_frames": true
 }

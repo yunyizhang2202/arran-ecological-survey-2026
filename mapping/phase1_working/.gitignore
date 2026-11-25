@@ -3,3 +3,22 @@ exports/North_Phase1_Working_Map.*
 exports/South_Phase1_Working_Map.*
 exports/Phase1_Field_Note_Index.pdf
 *.qgz~
+# Rendering previews; GeoTIFFs are authoritative.
+imagery/*.png
+imagery/*.png.aux.xml
+# April imagery was an earlier exploratory download outside the requested season.
+imagery/Esri_World_Imagery_20250407_context.tif
+imagery/esri_*.json
+# Full catalogues are preserved as compressed JSON; old narrow searches and
+# unselected quality chips are reproducible intermediates.
+imagery/*catalog.json
+imagery/selected_scenes.json
+tables/september2026_cloud_screen.csv
+imagery/S2B_30UUG_20260923_0_L2A_visual.tif
+imagery/*_scl.tif
+!imagery/S2C_30UUG_20260911_1_L2A_scl.tif
+!imagery/S2C_30UUG_20261001_0_L2A_scl.tif
+!imagery/S2C_30UUG_20260928_0_L2A_scl.tif
+!imagery/S2C_30UUG_20250817_0_L2A_scl.tif
+!imagery/S2B_30UUG_20250822_0_L2A_scl.tif
+!imagery/S2C_30UUG_20250926_0_L2A_scl.tif

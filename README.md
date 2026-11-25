@@ -39,6 +39,10 @@ bog locations without vegetation surveys, and an editable habitat polygon
 layer. Its export pack includes the map-linked target-note index. Habitat
 boundaries have not yet been digitised; the pack is a working basis for Phase 1
 habitat delineation. See the folder README for source and build details.
+The August-October imagery search screened 54 scenes from 2026 and 56 from
+2025. A dated 11 September 2026 Sentinel-2 background and a clear 17 August
+2025 seasonal reference are now supplied with local cloud/shadow checks and
+an imagery comparison page. The 10 m image pixels limit fine delineation.
 
 ## Run the current preparation
 

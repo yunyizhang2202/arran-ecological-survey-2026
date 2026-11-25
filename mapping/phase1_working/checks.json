@@ -6,6 +6,6 @@
   "habitat_polygons_digitised": 0,
   "layouts": 2,
   "network_access": false,
-  "imagery_status": "New imagery acquisition awaits explicit location-sharing approval",
+  "imagery_status": "Sentinel-2 2026-09-11 - RGB 10 m; Sentinel-2 2026-10-01 - RGB 10 m; Sentinel-2 2026-09-28 - RGB 10 m; Sentinel-2 2025-08-17 - RGB 10 m",
   "complete_phase1_habitat_map": false
 }

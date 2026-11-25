@@ -5,7 +5,7 @@ import shutil
 import json
 import os
 os.environ.setdefault('QT_QPA_PLATFORM', 'offscreen')
-from qgis.core import QgsApplication, QgsProject
+from qgis.core import QgsApplication, QgsProject, QgsLayoutItemMap
 
 ROOT = Path(__file__).resolve().parent
 app = QgsApplication([], False)
@@ -25,8 +25,16 @@ with tempfile.TemporaryDirectory(prefix='arran_phase1_verify_') as temporary:
     assert project.mapLayersByName('Bog habitat context only - no Phase 1 plant survey (2)')[0].featureCount() == 2
     layouts = [layout.name() for layout in project.layoutManager().layouts()]
     assert len(layouts) == 2
+    imagery = project.mapLayersByName('Sentinel-2 2026-09-11 - RGB 10 m')
+    imagery_covers_maps = None
+    if imagery:
+        imagery_covers_maps = all(imagery[0].extent().contains(item.extent())
+                                  for layout in project.layoutManager().layouts()
+                                  for item in layout.items() if isinstance(item, QgsLayoutItemMap))
+        assert imagery_covers_maps, 'Map layout extends beyond the downloaded image context'
     checks = {'all_layers_valid_after_relocation': True, 'no_original_absolute_source_paths': True,
               'habitat_polygon_features': project.mapLayersByName('Habitat polygons - editable')[0].featureCount(),
-              'note_positions': notes.featureCount(), 'layouts': layouts}
+              'note_positions': notes.featureCount(), 'layouts': layouts,
+              'primary_imagery_covers_complete_map_frames': imagery_covers_maps}
     (ROOT / 'portability_checks.json').write_text(json.dumps(checks, indent=2) + '\n')
     print(json.dumps(checks, indent=2))

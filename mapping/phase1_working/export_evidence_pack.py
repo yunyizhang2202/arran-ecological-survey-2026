@@ -45,7 +45,12 @@ index = ROOT / 'exports/Phase1_Field_Note_Index.pdf'
 SimpleDocTemplate(str(index), pagesize=A4, leftMargin=38, rightMargin=38,
                   topMargin=38, bottomMargin=40).build(story, onFirstPage=footer, onLaterPages=footer)
 writer = PdfWriter()
-for name in ['North_Phase1_Working_Map.pdf', 'South_Phase1_Working_Map.pdf', 'Phase1_Field_Note_Index.pdf']:
+components = ['North_Phase1_Working_Map.pdf', 'South_Phase1_Working_Map.pdf']
+comparison = ROOT / 'exports/Arran_Seasonal_Imagery_Comparison.pdf'
+if comparison.exists():
+    components.append(comparison.name)
+components.append('Phase1_Field_Note_Index.pdf')
+for name in components:
     writer.append(str(ROOT / 'exports' / name))
 writer.add_metadata({'/Title': 'Arran Phase 1 working maps and field-note index',
                      '/Subject': 'Field evidence for habitat delineation; not a completed habitat polygon map'})
@@ -58,7 +63,8 @@ assert len(reader.pages) >= 3
 # QGIS exports labels as vector paths; validate map page dimensions and render
 # visually rather than requiring PDF text extraction for these two pages.
 assert all(float(page.mediabox.width) > float(page.mediabox.height) for page in reader.pages[:2])
-assert 'Field-note index' in reader.pages[2].extract_text()
-index_text = '\n'.join(page.extract_text() for page in reader.pages[2:])
+index_start = 3 if comparison.exists() else 2
+assert 'Field-note index' in reader.pages[index_start].extract_text()
+index_text = '\n'.join(page.extract_text() for page in reader.pages[index_start:])
 assert all(row['note_id'] in index_text for row in rows)
 print({'pages': len(reader.pages), 'indexed_notes': len(rows), 'pdf': str(final)})
