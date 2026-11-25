@@ -44,6 +44,29 @@ The North and South bracken dates differ, and sampling is constrained by access.
 
 ![Bracken event records](insect_bracken.svg)
 
+## Moth trap-night records
+
+`insect/moth_occurrences.csv` retains all 38 trap observation rows and adds
+explicit collection-date and eligibility fields. `moth_event_summary.csv`
+describes one trap-night per hill: North 27 rows / 104 recorded quantities;
+South 11 rows / 23 recorded quantities. `moth_reported_taxon_summary.csv`
+preserves reported taxon labels and source Excel row references.
+
+The South source dates run from 15 to 25 September, while the uniquely linked
+event is dated 14 September. Confirmed Methods v4 section 2.4 specifies one
+night, 13 September evening to 14 September morning. The separate moth-derived
+collection date is therefore 14 September; source dates and date-conflict flags
+are retained. The generic `eligible_exact` field is still false on these 11
+rows because it describes uncorrected date consistency, not the resolved
+moth-specific eligibility. Do not use it to silently omit the South trap from
+the separate moth table. Eleven additions to `audit/derived_changes.csv` and
+`metadata/moth_date_resolution.json` document this decision.
+
+The approximate 12-hour protocol is nominal, with effective trap-hours left
+blank. No hourly catch rate, standardised species richness or replicated
+slope-effect test is calculated. Trap catches remain separate from sweep-net
+records. The methods v4 source document was read but not changed.
+
 ## Bog and freshwater
 
 The occurrence worksheet contains two distinct tables, separated by a second

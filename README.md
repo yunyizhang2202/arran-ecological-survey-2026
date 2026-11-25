@@ -14,6 +14,9 @@ sheet, applies the confirmed South stream correction in derived fields, and
 uses occurrenceStatus for bird/bat detection summaries. Raw workbooks remain
 unchanged. South woodland insect occurrence rows are absent from the selected
 sources; these event definitions are retained without zero imputation.
+The moth trap-night tables now resolve the documented South date error in
+explicit derived fields, preserving all source dates and the strict raw-date
+screen. North/South recorded catches are 104/23 across one trap-night each.
 The vegetation outputs now include the confirmed occurrence tabs, reported
 taxon and habitat tables, DAFOR category counts and a recording-coverage figure.
 Source event identifiers remain separate from candidate effort links.
@@ -66,7 +69,7 @@ The current workflow uses only the supplied local inputs. It does not refresh
 web sources or change the raw workbooks.
 
 The isolated reproduction check leaves `results/current/` unchanged. The
-25-November verification reproduced all 33 CSV/JSON files and 5 SVG figures
+25-November verification reproduced all 36 CSV/JSON files and 5 SVG figures
 byte-for-byte. See [verification and specific outstanding questions](results/verification/README.md)
 for scope, environment, output hashes and team-evidence dependencies.
 

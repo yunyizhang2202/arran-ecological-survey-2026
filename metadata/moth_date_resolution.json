@@ -1,0 +1,19 @@
+{
+  "decision_date": "2026-11-25",
+  "baseline_commit": "1aaf07de92040ad9a75f5f06ec4b63744f5c7f38",
+  "source_workbook": "data/raw/insects.xlsx",
+  "source_sha256": "c7677882704f1c75cd6d95f7360c6ae25640d7c318a032e5bc26a4870fd900fd",
+  "source_sheet": "Associated Occurrences",
+  "affected_excel_rows": "29-39 inclusive",
+  "eventID": "SS-INS-MT-149",
+  "source_date_range": ["2026-09-15", "2026-09-25"],
+  "derived_collection_date": "2026-09-14",
+  "event_definition_basis": "SS-INS-MT-149 eventDate is 14 September 2026",
+  "protocol_basis": "Methods v4 section 2.4 confirms one trap on each hill for the night of 13-14 September, approximately 19:30-07:30",
+  "protocol_url": "https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",
+  "handoff_url": "https://app.notion.com/p/3f7eb78828a581738c64c5da0e5566b1",
+  "treatment": "Only explicit moth-derived fields resolve the date; generic exact-date screen and all original values remain unchanged",
+  "scope": "Collection date from unique event plus confirmed protocol; no assertion of independently checked capture times or effective trap operation",
+  "original_workbook_modified": false,
+  "methods_v4_modified": false
+}

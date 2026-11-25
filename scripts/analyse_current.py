@@ -108,6 +108,7 @@ def insects():
         e.update({'source_occurrence_rows':len(rr),'exact_eligible_rows':len(valid),
             'recorded_quantity_exact':sum(r['quantity_numeric'] for r in valid) if valid else '',
             'observation_state':'records_present' if rr else 'no_occurrence_rows_not_zero'})
+    moths(events, review)
     save('insect','events',events);save('insect','occurrences',review)
     missing=[r for r in events if not r['source_occurrence_rows']];save('insect','events_without_observation_rows',missing)
     for e in missing:issue('insect',e['eventID'],'event_without_occurrence_rows','Do not infer a zero catch from missing rows.',e['source_row'])
@@ -148,6 +149,73 @@ def insects():
     assert len(review)==239 and len(events)==77 and totals=={'NS':36,'SS':39}
     assert {s['site']:s['recorded_quantity'] for s in summ}=={'NS':145,'SS':85}
     assert len({r['source_row'] for r in review})==len(review)
+
+def moths(events, observations):
+    """Separate trap-night description using the confirmed collection date.
+
+    Keep the generic exact-date screen unchanged. Resolve only the documented
+    South trap's date error in additional fields, never in source values.
+    """
+    basis = 'Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view'
+    trap_events = [e for e in events if e['method'] == 'moth_trap']
+    idx = {e['eventID']: e for e in trap_events}
+    rows = []
+    for r in observations:
+        if r['eventID_analysis'] not in idx:
+            continue
+        event = idx[r['eventID_analysis']]
+        confirmed_south = (event['eventID'] == 'SS-INS-MT-149'
+                           and event['eventDate'] == '2026-09-14'
+                           and r['event_join'] == 'exact' and not r['key_conflict'])
+        resolved = not r['date_conflict'] or confirmed_south
+        eligible = (resolved and r['event_join'] == 'exact' and not r['key_conflict']
+                    and not r['duplicate_occurrenceID'] and r['status_analysis'] == 'present'
+                    and r['quantity_numeric'] is not None and r['quantity_numeric'] >= 0)
+        row = dict(r) | {
+            'moth_collection_date': event['eventDate'] if resolved else '',
+            'moth_date_resolution': 'confirmed_collection_date_from_event_and_protocol' if confirmed_south and r['date_conflict'] else 'source_matches_event' if resolved else 'unresolved',
+            'moth_date_basis': basis if confirmed_south and r['date_conflict'] else 'Source occurrence date agrees with its exact event definition' if resolved else '',
+            'eligible_moth_description': eligible,
+            'quantity_for_moth_description': r['quantity_numeric'] if eligible else '',
+        }
+        if confirmed_south and r['date_conflict']:
+            change('insect', event['eventID'], 'moth_collection_date', r['source_date'],
+                   row['moth_collection_date'], basis, r['source_row'])
+        rows.append(row)
+    save('insect', 'moth_occurrences', rows)
+    summary = []
+    taxa = []
+    for event in trap_events:
+        rr = [r for r in rows if r['eventID_analysis'] == event['eventID']]
+        eligible = [r for r in rr if r['eligible_moth_description']]
+        summary.append({
+            'eventID': event['eventID'], 'site': event['site'],
+            'collection_date': event['eventDate'], 'source_rows': len(rr),
+            'eligible_rows': len(eligible),
+            'recorded_quantity': sum(r['quantity_numeric'] for r in eligible) if eligible else '',
+            'source_date_conflict_rows': sum(r['date_conflict'] for r in rr),
+            'resolved_date_rows': sum(r['moth_date_resolution'] == 'confirmed_collection_date_from_event_and_protocol' for r in rr),
+            'source_rows_excel': ' | '.join(str(r['source_row']) for r in rr),
+            'protocol_night_start': '2026-09-13', 'protocol_night_end': '2026-09-14',
+            'nominal_hours_from_protocol': 12,
+            'effective_trap_hours': '',
+            'interpretation': 'One trap-night per hill; descriptive catch only, no hourly rate, population estimate or replicated slope comparison',
+        })
+        for label, rank in sorted({(r['taxon_label'], r['rank']) for r in eligible}):
+            selected = [r for r in eligible if (r['taxon_label'], r['rank']) == (label, rank)]
+            taxa.append({'eventID': event['eventID'], 'site': event['site'],
+                         'taxon_label_source': label, 'taxon_rank_source': rank,
+                         'recorded_quantity': sum(r['quantity_numeric'] for r in selected),
+                         'source_rows_excel': ' | '.join(str(r['source_row']) for r in selected),
+                         'interpretation': 'Reported label retained; not validated species richness'})
+    save('insect', 'moth_event_summary', summary)
+    save('insect', 'moth_reported_taxon_summary', taxa)
+    CHECKS['moths'] = {'source_rows': len(rows), 'resolved_date_rows': sum(s['resolved_date_rows'] for s in summary),
+                       'event_summary': summary, 'source_dates_retained': True,
+                       'generic_exact_date_screen_unchanged': True}
+    assert len(rows) == 38 and sum(s['resolved_date_rows'] for s in summary) == 11
+    assert {s['site']: s['recorded_quantity'] for s in summary} == {'NS': 104, 'SS': 23}
+    assert sum(r['recorded_quantity'] for r in taxa) == 127
 
 def bog():
     w=book('bog');events=[]

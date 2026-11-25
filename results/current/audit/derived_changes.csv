@@ -178,6 +178,17 @@ insect,SS-INS-SN-159-S5,eventID_analysis,,SS-INS-SN-159-S5,Recover from occurren
 insect,SS-INS-SN-159-S5,eventID_analysis,,SS-INS-SN-159-S5,Recover from occurrenceID suffix; unique event definition required,237
 insect,SS-INS-SN-159-S5,eventID_analysis,,SS-INS-SN-159-S5,Recover from occurrenceID suffix; unique event definition required,238
 insect,SS-INS-SN-159-S6,eventID_analysis,,SS-INS-SN-159-S6,Recover from occurrenceID suffix; unique event definition required,240
+insect,SS-INS-MT-149,moth_collection_date,2026-09-15,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",29
+insect,SS-INS-MT-149,moth_collection_date,2026-09-16,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",30
+insect,SS-INS-MT-149,moth_collection_date,2026-09-17,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",31
+insect,SS-INS-MT-149,moth_collection_date,2026-09-18,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",32
+insect,SS-INS-MT-149,moth_collection_date,2026-09-19,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",33
+insect,SS-INS-MT-149,moth_collection_date,2026-09-20,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",34
+insect,SS-INS-MT-149,moth_collection_date,2026-09-21,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",35
+insect,SS-INS-MT-149,moth_collection_date,2026-09-22,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",36
+insect,SS-INS-MT-149,moth_collection_date,2026-09-23,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",37
+insect,SS-INS-MT-149,moth_collection_date,2026-09-24,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",38
+insect,SS-INS-MT-149,moth_collection_date,2026-09-25,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",39
 bog,SS-INV-KS-149-1,eventID_analysis,NS-INV-KS-149-1,SS-INV-KS-149-1,Hope confirmed South at equipment.synthetic.chill; 24 November,11
 bog,SS-INV-PD-139-2,eventID_analysis,,SS-INV-PD-139-2,Recover from occurrenceID suffix; exact event match,4
 bog,SS-INV-PD-149-2,eventID_analysis,,SS-INV-PD-149-2,Recover from occurrenceID suffix; exact event match,8

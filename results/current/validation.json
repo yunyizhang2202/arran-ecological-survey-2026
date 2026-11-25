@@ -1,4 +1,44 @@
 {
+  "moths": {
+    "source_rows": 38,
+    "resolved_date_rows": 11,
+    "event_summary": [
+      {
+        "eventID": "NS-INS-MT-149",
+        "site": "NS",
+        "collection_date": "2026-09-14",
+        "source_rows": 27,
+        "eligible_rows": 27,
+        "recorded_quantity": 104.0,
+        "source_date_conflict_rows": 0,
+        "resolved_date_rows": 0,
+        "source_rows_excel": "2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28",
+        "protocol_night_start": "2026-09-13",
+        "protocol_night_end": "2026-09-14",
+        "nominal_hours_from_protocol": 12,
+        "effective_trap_hours": "",
+        "interpretation": "One trap-night per hill; descriptive catch only, no hourly rate, population estimate or replicated slope comparison"
+      },
+      {
+        "eventID": "SS-INS-MT-149",
+        "site": "SS",
+        "collection_date": "2026-09-14",
+        "source_rows": 11,
+        "eligible_rows": 11,
+        "recorded_quantity": 23.0,
+        "source_date_conflict_rows": 11,
+        "resolved_date_rows": 11,
+        "source_rows_excel": "29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39",
+        "protocol_night_start": "2026-09-13",
+        "protocol_night_end": "2026-09-14",
+        "nominal_hours_from_protocol": 12,
+        "effective_trap_hours": "",
+        "interpretation": "One trap-night per hill; descriptive catch only, no hourly rate, population estimate or replicated slope comparison"
+      }
+    ],
+    "source_dates_retained": true,
+    "generic_exact_date_screen_unchanged": true
+  },
   "insect": {
     "event_definitions": 77,
     "sweep_events_by_site": {

@@ -1,0 +1,39 @@
+eventID,site,taxon_label_source,taxon_rank_source,recorded_quantity,source_rows_excel,interpretation
+NS-INS-MT-149,NS,Anchoscelis lunosa,species,1.0,6,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Aporophyla nigra,species,2.0,10,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Arachnida,class,2.0,18,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Athalia rosae,species,1.0,16,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Athetis hospes,species,2.0,2,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Celypha lacunana,species,2.0,3,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Chloroclysta siterata,species,2.0,22,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Colostygia pectinataria,species,3.0,15,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Denticucullus pygmina,species,1.0,25,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Diptera,order,8.0,28,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Eugnorisma glareosa,species,5.0,9,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Forficula auricularia,species,1.0,13,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Gortyna flavago,species,7.0,11,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Halyzia sedecimguttata,species,1.0,4,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Limoniidae,family,1.0,23,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Netelia,genus,2.0,21,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Nicrophorus investigator,species,6.0,26,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Noctua pronuba,species,1.0,8,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Pedicia rivosa,species,1.0,14,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Phiaris palustrana,species,1.0,5,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Phlogophora meticulosa,species,1.0,7,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Rivula sericealis,species,1.0,20,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Tipulidae,family,33.0,27,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Trichoptera,order,3.0,17,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Valenzuela burmeisteri,species,1.0,19,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Xestia c-nigrum,species,1.0,24,Reported label retained; not validated species richness
+NS-INS-MT-149,NS,Xestia xanthographa,species,14.0,12,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Acleris aspersana,species,1.0,38,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Agonopterix yeatiana,species,1.0,37,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Aporophyla nigra,species,2.0,34,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Colostygia pectinataria,species,2.0,35,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Denticucullus pygmina,species,5.0,30,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Dysstroma truncata truncata,species,1.0,36,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Ennomos alniaria,species,1.0,29,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Noctua comes,species,1.0,33,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Photedes minima,species,1.0,31,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Tipulidae,family,1.0,39,Reported label retained; not validated species richness
+SS-INS-MT-149,SS,Xestia xanthographa,species,7.0,32,Reported label retained; not validated species richness

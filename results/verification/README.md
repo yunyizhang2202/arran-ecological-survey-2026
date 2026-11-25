@@ -1,7 +1,7 @@
 # Current-snapshot reproduction and handoff
 
 Checked 25 November 2026 against repository commit
-`3e7f25e54c778818b13c8a84c9009662f1608eab` and the six selected workbooks
+`1aaf07de92040ad9a75f5f06ec4b63744f5c7f38 (baseline) plus the documented moth-date extension` and the six selected workbooks
 listed in `metadata/sources.csv`. This is a technical evidence index, not
 assessment submission text or an ecological validation of the observations.
 
@@ -18,7 +18,7 @@ the complete current analysis there, and compares the generated files with
 `results/current/`. The checked-in baseline and source workbooks are unchanged.
 No network, original photographs or QGIS build is involved.
 
-Result: **33 CSV/JSON outputs and 5 SVG figures byte-identical**. All six input
+Result: **36 CSV/JSON outputs and 5 SVG figures byte-identical**. All six input
 hashes match the manifest and remain unchanged. Python and package versions,
 per-output hashes and difference lists are in `current_reproduction.json`.
 The exit status fails on source, analysis or tabular/JSON differences. SVG byte
@@ -30,6 +30,16 @@ recent-document listing exposed a personal OneDrive, not the class data folder;
 it did not establish whether the class workbook changed after 24 November 19:00.
 No older bird workbook was substituted. Compare any newly received workbook
 against the recorded hash before rebuilding or replacing current outputs.
+
+The current extension adds three moth tables and 11 explicit date-resolution
+audit entries. Independent source-workbook row sums confirm North 104 and South
+23; all prior source fields on the 38 rows are identical. All 36 unrelated
+previous outputs remained byte-identical. See `metadata/moth_date_resolution.json`.
+
+The 25-November Drive search returned only a bird-workbook copy modified
+24 November at 13:56, earlier than the selected 19:00 class-source snapshot.
+It was not substituted for the current bird data and does not prove class
+SharePoint freshness.
 
 ## Evidence available for report planning
 
