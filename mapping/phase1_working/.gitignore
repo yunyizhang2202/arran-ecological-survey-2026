@@ -1,0 +1,5 @@
+# Intermediate map previews and PDF components; rebuild from the scripts.
+exports/North_Phase1_Working_Map.*
+exports/South_Phase1_Working_Map.*
+exports/Phase1_Field_Note_Index.pdf
+*.qgz~

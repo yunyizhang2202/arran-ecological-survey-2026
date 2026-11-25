@@ -1,0 +1,11 @@
+{
+  "vegetation_positions": 73,
+  "field_note_positions": 48,
+  "bog_phase1_sites": 7,
+  "bog_context_sites_without_phase1_plant_lists": 2,
+  "habitat_polygons_digitised": 0,
+  "layouts": 2,
+  "network_access": false,
+  "imagery_status": "New imagery acquisition awaits explicit location-sharing approval",
+  "complete_phase1_habitat_map": false
+}

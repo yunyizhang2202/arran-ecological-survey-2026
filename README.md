@@ -33,6 +33,13 @@ positions and 48 positions with target notes. Two distant coordinates and
 13 occurrence rows without usable coordinates remain in separate review tables.
 Mapped positions are not independent quadrats or habitat polygons.
 
+`mapping/phase1_working/Arran_Phase1_Working.qgz` provides separate North/South
+field-evidence layouts, the seven bog Phase 1 survey locations, two contextual
+bog locations without vegetation surveys, and an editable habitat polygon
+layer. Its export pack includes the map-linked target-note index. Habitat
+boundaries have not yet been digitised; the pack is a working basis for Phase 1
+habitat delineation. See the folder README for source and build details.
+
 ## Run the current preparation
 
 ```bash
