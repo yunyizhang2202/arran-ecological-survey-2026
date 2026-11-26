@@ -11,8 +11,6 @@
     "South provisional habitat boundaries",
     "South high resolution interpretation",
     "Management / North",
-    "Management / South",
-    "Survey locations / vegetation",
     "Survey locations / insect_sweep",
     "Survey locations / moth_trap",
     "Survey locations / bird_point_count",
@@ -20,7 +18,9 @@
     "Survey locations / camera",
     "Survey locations / pond_dip",
     "Survey locations / kick_sample",
-    "Survey locations / bog_phase1"
+    "Survey locations / bog_phase1",
+    "Survey locations / vegetation",
+    "Management / South"
   ],
   "primary_imagery_covers_complete_map_frames": true,
   "persisted_boundary_checks": {

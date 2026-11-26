@@ -1,3 +1,10 @@
+> Afternoon continuation, 26 November: the existing vegetation and South
+> management layouts now include registered group-reported method/access
+> sketches and source-map insets. The original GeoPDF and nine rasters,
+> point-number audit and precision limits are in
+> [vegetation field evidence](../vegetation_field_evidence/README.md).
+> Layout count remains 17; formal KML and seven provisional units are unchanged.
+
 > 26 November continuation: the same QGIS project now also contains two
 > management/access and nine method-location layouts (17 total). The original
 > six layouts and seven habitat geometries remain. See

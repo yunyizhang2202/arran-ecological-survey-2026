@@ -6,6 +6,23 @@ layouts and seven provisional habitat geometries, and adds two management
 layouts and nine method layouts (17 in total). The new editable layers are
 in `data/management_and_coverage.gpkg`, EPSG:27700.
 
+## Afternoon field-evidence continuation
+
+The original Vegetation Group Method map GeoPDF and nine original rasters are
+now retained under `../vegetation_field_evidence/`. Embedded geographic controls
+support registration of five T1–T3 sketch segments, six topographic stream
+components, A1/A2 and the visible inaccessible sketch, with unknown field
+precision. Both the existing vegetation plate and South management plate now
+show this evidence with a labelled source inset. Formal KML and seven provisional
+habitat geometries remain unchanged; there are still 17 layouts and 23 current
+figure entries. No habitat inference from coloured pins or sampled-area estimate.
+Two pin-number conflicts remain flagged; original records and coordinates stay.
+See [source, registration, point-number audit and rebuild](../vegetation_field_evidence/README.md).
+
+The coordinator's 26-Nov 16:15 targeted bird/bat recheck is recorded separately in
+`metadata/bird_bat_target_followup_2026-11-26_afternoon.json`; the three known
+issues remain unresolved. It is not a new complete workbook download.
+
 ## Readable outputs
 
 - `exports/Arran_Management_and_Access.pdf`: North and South management/access maps.

@@ -1,5 +1,12 @@
 > Current execution update, 26 November: insect W1–W10 results received;
 
+Afternoon continuation of the same dispatch: new Vegetation Group method/access
+evidence is integrated into the existing vegetation and South management plates.
+The original GeoPDF supports registration; field sketch precision remains unknown.
+T1–T3, A1/A2, stream references and the visible inaccessible sketch are editable,
+with source insets and a point-number audit. See `mapping/vegetation_field_evidence/`.
+No formal boundary, habitat unit, raw observation or bird/bat location changed.
+
 Current dispatch: **ARRAN-DISPATCH-FINAL-2026-11-26** supersedes earlier tasks.
 The accepted coordinate package version 1 now links 65 bird/bat events to 18
 address locations (6 count stations / 12 acoustic locations); three remain

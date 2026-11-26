@@ -118,6 +118,14 @@ def run():
                     'current_evidence':'Nyctalus leisleri, occurrenceStatus 1; no event definition or original recording/deployment file in selected inputs',
                     'action':'Retain occurrence only, without map coordinates or effort. Do not assign to a similarly named event.',
                     'result_filled':False})
+    followup_file=ROOT/'metadata/bird_bat_target_followup_2026-11-26_afternoon.json'
+    if followup_file.exists():
+        followup=json.loads(followup_file.read_text())
+        assert {r['eventID'] for r in followup['checks']}=={r['eventID'] for r in targets}
+        for row in targets:
+            row.update({'last_external_verification':followup['coordinating_verification_time'],
+                        'verification_source':'Coordinator direct online inspection; accepted evidence package version 1',
+                        'verification_metadata':str(followup_file.relative_to(ROOT))})
     save('target_record_review',targets)
     state_counts=collections.Counter(r['recording_data_state'] for r in output)
     assert state_counts['recording_data_unavailable']==3 and state_counts['entry_omission_unresolved']==2

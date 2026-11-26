@@ -1,0 +1,32 @@
+{
+  "coordinating_verification_time": "2026-11-26 16:15 Europe/London",
+  "execution_read_date": "2026-11-26",
+  "source_type": "Coordinator direct online cell inspection and within-sheet Find all; this execution read the dated handoff and evidence package, did not repeat full XLSX extraction",
+  "source_package_library_file_id": "libfile_f5df701ed8d4819181550a6f664218e2",
+  "source_package_version": 1,
+  "coordinator_retry_note_sha256": "289dadf2b6fd3ddb3936aafbc768be117b85e63eb104f2f88f5ef8aea1bf469f",
+  "listed_workbook_modified": "2026-11-25 20:04",
+  "complete_XLSX_downloaded": false,
+  "whole_table_diff_performed_this_followup": false,
+  "checks": [
+    {
+      "eventID": "SS-BBS-AUBI-E159-2",
+      "source_row": 516,
+      "result": "NA remains",
+      "action": "Keep prior entry omission unresolved; no zero"
+    },
+    {
+      "eventID": "SS-BBS-AUBI-M169-1",
+      "source_row": 517,
+      "result": "NA remains",
+      "action": "Keep prior entry omission unresolved; no zero"
+    },
+    {
+      "eventID": "SS-BBS-AUBA-E139-1",
+      "source_row": 360,
+      "result": "Nyctalus leisleri / occurrenceStatus 1 remains; exact ID not found in Sampling Events",
+      "action": "Occurrence only; no event or position assigned"
+    }
+  ],
+  "protocol_scope": "Coordinator read school protocol pages 1 and 5 (listed 17-Nov 14:39); Round 3 SA2 events listed, but this does not establish their results or effective duration. Do not transfer SA1 failure to SA2. No new external question."
+}

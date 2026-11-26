@@ -39,7 +39,7 @@ def para(value,style=body):return Paragraph(escape(str(value)),style)
 inventory=read(HERE/'tables/method_effort_and_completeness.csv')
 headers=['Recording unit','Records','Mapped distinct coordinates','Unlocated records','Unavailable / missing result records','Nominal effort / unit distinction']
 nominal={
- 'vegetation':'75 source coordinate locations. 368 occurrence rows; 13 lack coordinates. Not independent quadrats.',
+ 'vegetation':'75 source positions; 368 rows, 13 lack coordinates. New group method sketch shows access constraints; no sampled-area estimate.',
  'insect_sweep':'75 source events, four declared sweeps each. Seven bog alias rows and duplicate IDs remain flagged.',
  'moth_trap':'One nominal trap-night per slope, about 12 h. Effective trap-hours unknown.',
  'bird_point_count':'12 visits at 6 protocol-confirmed stations; nominal 10 min per visit. All six converted address locations mapped; field GPS accuracy unknown.',
@@ -90,11 +90,23 @@ for site in ['North','South']:
            '2026 field notes; 2023-06-16 GE01 background; official routes retrieved 25-Nov',
            'Overlapping management leads with source IDs; AR12 / AR13 intersect North; AR13 is a road.',
            'Candidate actions need stated field checks; no measured visitor pressure or intervention boundaries.','Discussion / strategy evidence map')
+# Afternoon field evidence changes the existing South and vegetation candidates,
+# without adding redundant source-detail figures to the 23-entry inventory.
+for figure in figures:
+    if figure['file'].endswith('South_Management_and_Access.pdf'):
+        figure['source_snapshot']+='; Vegetation Group GeoPDF 26-Nov, original acquired this afternoon'
+        figure['supports']+=' Group-reported A1/A2 field entries and access constraints shown separately from adopted routes.'
+        figure['limits']+=' GeoPDF registration does not validate field sketch precision or access rights.'
 for method in methods:
     row=next(r for r in inventory if r['method']==method)
     record(f'mapping/management_and_coverage/exports/Survey_Locations_{method}.pdf',row['recording_unit'],new if method.startswith('insect') or method=='moth_trap' else bird if method in ['bird_point_count','acoustic'] else current,
            'Source positions, repeated-record distinctions and retained location / result gaps.',row['interpretation'],
            'Methods / appendix; source positions and result gaps do not establish surveyed area')
+for figure in figures:
+    if figure['file'].endswith('Survey_Locations_vegetation.pdf'):
+        figure['source_snapshot']+='; 26-Nov original vegetation method GeoPDF plus group field explanation'
+        figure['supports']+=' T1-T3 team segments, field entrances, clipped inaccessible sketch and topographic stream references.'
+        figure['limits']+=' No strip-wide coverage, channel width or colour-to-habitat assignment. Two source pin-number conflicts remain flagged.'
 record('mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf','Two management evidence map plates','See individual plates','Combined North / South management maps.','Candidate priorities can overlap; no engineering prescription.','Review bundle')
 record('mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf','Nine method map plates','See individual method plates','Method-specific location and recording-gap atlas.','No surveyed-area completeness or comparable detection rate.','Appendix / review bundle')
 record('mapping/management_and_coverage/exports/Arran_Survey_Methods_and_Gaps.pdf','Method-specific source records, locations and nominal effort','26-Nov execution audit; source dates kept distinct','Nine-method completeness table and four decision-relevant monitoring priorities.','Counts use different units and cannot be added into a biological sample size.','Methods table / discussion monitoring priorities')
