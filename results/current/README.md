@@ -10,7 +10,7 @@ downloads. Acquisition scope, row counts and hashes are in the two
 
 | Survey | Event definitions used | Observation records used |
 |---|---:|---:|
-| Terrestrial invertebrates | 77: 75 sweep points and 2 moth traps | 258 rows |
+| Terrestrial invertebrates | 77: 75 non-moth sampling events and 2 moth trap-nights | 258 rows |
 | Bog / freshwater | 18: 9 pond-dip, 2 kick and 7 Phase 1 | 15 aquatic rows and 38 Phase 1 plant rows |
 | Birds / bats | 65: 12 point counts, 32 bird-audio and 21 bat-audio | 522 rows |
 | Mammal cameras | 9 camera-date events | 19 table-referenced photographs |
@@ -29,7 +29,7 @@ coordinate precision for these woodland definitions; no sign is guessed.
 Two additional invalid event longitudes (North AG3/AG4) use unique agreeing
 coordinates explicitly present in their occurrence rows, with original event
 coordinates retained in source fields. Eight events still have unresolved
-numeric positions. There are 36 North and 39 South sweep events and two moth events.
+numeric positions. There are 36 North and 39 South non-moth sampling events and two moth events. The retained source SN code does not erase the field-protocol distinction: accessible vegetation used sweep-netting, while woodland used branch-beating.
 
 All 77 defined events now have occurrence rows. South woodland W1–W10 has
 19 rows and 24 reported quantities: nine events have detections and W6 is an
@@ -168,8 +168,10 @@ Habitat tables describe the number of recorded positions for each source code,
 not polygon area. Boundary positions can contribute to more than one code.
 For the current QGIS position map and its spatial screening, see
 `mapping/vegetation/README.md` in the repository root. Independent habitat
-mapping uses the shared field evidence and separately sourced imagery; no
-Xiuh cartographic files are required. The updated map evidence audit is in
+mapping uses the shared field evidence and separately sourced imagery. The
+26-November Vegetation Group GeoPDF and nine images now supplement method/access
+evidence; see `mapping/vegetation_field_evidence/README.md`. They do not by
+themselves validate complete habitat extents. The updated map evidence audit is in
 `mapping/phase1_working/delineation/evidence_review_checks.json`.
 
 ![Vegetation DAFOR records](vegetation_dafor_records.svg)

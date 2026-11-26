@@ -1,0 +1,28 @@
+# Reviewed versions and historical snapshots
+
+| Evidence stage | Commit/source | Meaning |
+| --- | --- | --- |
+| Original main before integration | `5c7e06048225e7dbfa0ea4972a531862744b7fd7` | Recovery point before the reviewed working-branch series |
+| Online insect/bird updates | `0d80ac77d6003138762111063af4ef9ab1ae5c3c` | Current-source comparisons and descriptive rebuild; earlier NA/coordinate follow-ups have later evidence |
+| Coordinate and NA integration | `2544c0cc3f9e69fbb258d0d8d3f71258bbc687cc` | 65 event/address joins; 18 locations; source README NA interpretation |
+| Vegetation field map integration | `9c1c1078bf0929b60215b3403e7a391dd4622919` | Original GeoPDF, access sketches and two detailed map updates; biological result baseline unchanged |
+| Evening figure preparation | `cc0ffd9b711c83d2c374675db0bea60277525568` | Two compact core candidates, optional plot, real TNR checks and 20-number index |
+| Repository organisation | This documentation commit | Navigation, reference snapshots, outline and current/historical verification separation; no biological-data edit |
+
+The complete workbooks remain dated 24 November. The 26-November online value
+extracts and 16:15 targeted three-record follow-up have their own scope. Do not
+rename them as a complete new workbook download or a later live check.
+
+The canonical QGIS project has 17 layouts. The separate candidate project has
+19, retaining the old 17 and adding two candidate layouts. These are different
+projects, not conflicting layout counts.
+
+The literature snapshot was completed before the final candidate preview.
+Some source cells therefore describe a pending map/preview; that is historical
+snapshot wording. The current figure entry is `mapping/report_candidates/`.
+Reference IDs and scientific claims have not been silently rewritten.
+
+The earlier verification README is preserved in
+`results/verification/history/README_2026-11-25.md`. A historical missing-woodland
+statement there is not a current data gap. Read the current verification index
+and latest handoff before resuming work.

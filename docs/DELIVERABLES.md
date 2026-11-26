@@ -1,0 +1,36 @@
+# 成果导航 / Deliverables
+
+更新于2026-11-26。当前仅完成准备、提纲与候选图；没有正式正文、最终选址或已证明的干预成效。
+
+## 建议阅读顺序
+
+1. [三页实际尺寸候选图](../mapping/report_candidates/exports/Arran_Candidate_Figures_Actual_Size.pdf)：先看C1生境证据、C2管理/通行，再决定可选C3蕨地描述图是否必要。
+2. [中文论证提纲](../report/preparation/outline_2026-11-26_ZH.md)：每节要回答什么、证据在哪里、哪些判断尚不能推出。
+3. [六项条件性行动](../report/references/snapshot_2026-11-26/decision_sheet.csv)：不是最终恢复处方。
+4. [20条数字与来源](../mapping/report_candidates/core_numbers_and_sources.csv)：用来核对单位、分母和来源，不混合不同调查方法。
+
+## 全部成果类别
+
+| 类别 | 现有成果 | 入口 |
+| --- | --- | --- |
+| 正文候选图 | 2组核心地图、1张可选统计图；真实Times New Roman；170 mm图宽预览 | [候选图说明](../mapping/report_candidates/README_ZH.md) |
+| 生境与影像 | 正式两地块边界、7暂定内部单元、target notes、季节/高分辨率影像对照 | [生境工程说明](../mapping/phase1_working/README.md) |
+| 管理与通行 | 56条管理线索/41源位置；官方路线与现场入口、溪流/不可达草图区分 | [管理图集](../mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf) |
+| 调查位置 | 植物、昆虫、蛾灯、鸟定点、声学、相机、pond-dip、kick、bog植物9类地图 | [九方法图集](../mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf) |
+| 描述分析 | 昆虫、蛾灯、鸟蝠、水生、相机和植被CSV/JSON与6张SVG | [结果解释](../results/current/README.md) / [五页证据PDF](../results/report_evidence/Arran_Descriptive_Evidence_2026-11-26.pdf) |
+| 数据整理 | 6份完整原表、26日有界在线值、源行导出、字段字典、显式纠正/缺失审计 | [源清单](../metadata/sources.csv) / [字段字典](../metadata/field_dictionary.csv) |
+| 鸟蝠定位与状态 | 65事件/18地址、5场NA分类、界外位置原位保留及3条集中跟进 | [连接输出](../results/bird_bat_integration/) |
+| 植物组新图 | 原始GeoPDF和9图、配准及14个可编辑示意要素、点号冲突记录 | [新图证据](../mapping/vegetation_field_evidence/README.md) |
+| 文献与论证 | 42来源、29论点、12策略情景、4访问路径、6行动、BibTeX/RIS | [文献资料索引](../report/references/README.md) |
+| 提纲与准备度 | 简短中文工作提纲、6行动证据边界、3类决定性缺口 | [提纲](../report/preparation/outline_2026-11-26_ZH.md) |
+| 可复现性 | 数据分析脚本、原始/派生分离、环境要求及分阶段验收记录 | [验收索引](../results/verification/README.md) |
+| 完整图件目录 | 23项详细图表，加3个独立候选，不等于全部放正文 | [23项目录](../results/report_evidence/figure_inventory_2026-11-26.csv) / [3候选目录](../mapping/report_candidates/candidate_index.csv) |
+
+Buffer图2继续只归档，不自动进入正文或论证；原两项试验在协调资料中保留，本仓库的归档状态见[状态记录](../metadata/buffer_trial_archive_status_2026-11-26.json)。
+
+## 下一步真正需要收束
+
+- 列清“必须保留的受体—候选恢复改变—可能损失”，明确评价目标，再比较选址及策略。
+- 将六行动补成正/负影响、地理尺度、条件和可改变判断的证据对照。现场尚未测量的限制机制保持待验证，不用外地案例代填。
+- 对影响最终推荐的自动声学标签只做有必要的核查；两鸟NA与孤立蝙蝠由协调端集中跟进，其他准备继续。
+- 用户审阅候选图及提纲后，才决定展开哪些正文部分；本轮不自动写正式正文。
