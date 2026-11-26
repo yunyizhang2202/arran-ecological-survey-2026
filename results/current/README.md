@@ -112,17 +112,15 @@ omissions, `SS-BBS-AUBI-E159-2` and `SS-BBS-AUBI-M169-1`, are NA in the
 26 November (listed modified 25 November 20:04). All 522 source occurrence rows
 reconcile with the old snapshot. Only event localities at source rows 63/65
 changed from `requiring.spread.cyber` to `requiring.speared.cyber`; these are
-retained directly, without inventing numeric coordinates. The earlier 25-November
+retained directly. The accepted 26-Nov coordinate package version 1 now joins all 65 defined events to 18 converted address locations (six count stations and 12 acoustic locations); derived coordinates and boundary checks are in `../bird_bat_integration/`, with field GPS uncertainty left blank. The earlier 25-November
 online-check claim was corrected separately: that earlier check saw listing
 metadata only. The present cell evidence has its own acquisition manifest and
-`results/verification/bird_bat_source_diff_2026-11-26.*`. Other NA
-events are not automatically classified as omissions or non-detections.
+`results/verification/bird_bat_source_diff_2026-11-26.*`. The raw 24-Nov workbook README row 31 explicitly explains NA as failed recordings or periods without WAV files. The other three NA-only events are therefore recording-data unavailable, rather than unknown-cause or successful non-detections. The two prior confirmed entry omissions retain their specific history pending original-record evidence; neither category is filled with zero.
 One positive bat row lacks a matching event definition; it remains an
 occurrence-only detection and does not acquire inferred effort or position.
 
 The point-count figure uses the protocol-verified 12 visits at six stations.
-Acoustic North/South placements and effective recording effort remain outside
-the scope of a comparable slope-level detection-rate estimate.
+All bird/bat address positions are now mapped. Three addresses remain 5.13–23.66 m outside their declared plots, without snapping. Address conversions do not identify devices or effective recording effort, so no comparable slope-level detection rate is estimated.
 
 ![Bird point counts](bird_point_count_records.svg)
 

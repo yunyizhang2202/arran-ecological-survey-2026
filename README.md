@@ -1,4 +1,13 @@
 > Current execution update, 26 November: insect W1–W10 results received;
+
+Current dispatch: **ARRAN-DISPATCH-FINAL-2026-11-26** supersedes earlier tasks.
+The accepted coordinate package version 1 now links 65 bird/bat events to 18
+address locations (6 count stations / 12 acoustic locations); three remain
+outside their declared plot, without snapping or invented GPS accuracy. README
+row 31 identifies three other NA periods as recording data unavailable; the two
+prior entry omissions remain unresolved. See `results/bird_bat_integration/`, the
+updated survey atlas and `results/verification/execution_handoff_2026-11-26.md`.
+Buffer figure 2 is archive-only; no full reanalysis was needed for this integration.
 > management/access and method-specific survey-location maps are in
 > [mapping/management_and_coverage](mapping/management_and_coverage/README.md).
 > Updated descriptive evidence is dated 26 November; the 25 November PDF is historical.

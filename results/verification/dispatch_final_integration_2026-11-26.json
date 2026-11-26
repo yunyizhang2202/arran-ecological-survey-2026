@@ -1,0 +1,52 @@
+{
+  "dispatch_key": "ARRAN-DISPATCH-FINAL-2026-11-26",
+  "verification_date": "2026-11-26",
+  "passed": true,
+  "events_joined": 65,
+  "unique_addresses": 18,
+  "outside_locations": 3,
+  "outside_events": 13,
+  "NA_recording_unavailable": 3,
+  "NA_prior_entry_omission": 2,
+  "no_snapping_or_uncertainty_imputation": true,
+  "orphan_not_assigned": true,
+  "preexisting_edit_retention": {
+    "all_65_preexisting_source_paths_and_addresses_preserved": true,
+    "all_other_179_inventory_features_unchanged": true,
+    "backup_sha256": "0780b7a6b716fc05156176c547a1e7bf78a307e0017d1f6dab03911e3e4ba74a"
+  },
+  "unchanged_core_and_source_files_checked_against_parent": 53,
+  "parent_commit": "0d80ac77d6003138762111063af4ef9ab1ae5c3c",
+  "unchanged_logical_GPKGs": [
+    "mapping/phase1_working/data/phase1_working.gpkg",
+    "mapping/vegetation/data/arran_vegetation.gpkg"
+  ],
+  "project_relocation_valid": true,
+  "layouts": 17,
+  "provisional_habitat_units": 7,
+  "current_figure_inventory_entries": 23,
+  "buffer_figure_2_archive_only": true,
+  "pdfs": {
+    "mapping/management_and_coverage/exports/Survey_Locations_bird_point_count.pdf": {
+      "pages": 1,
+      "sha256": "193832a0f69516c8286f3dbd86a00c79c2b198847d7bd44eb3bf918057de4f5e"
+    },
+    "mapping/management_and_coverage/exports/Survey_Locations_acoustic.pdf": {
+      "pages": 1,
+      "sha256": "211cde581f74ffab425ceeab9275d70ef04a9b4eed78185f67e95f1f736ff256"
+    },
+    "mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf": {
+      "pages": 9,
+      "sha256": "b6fc13af623b5f43d4459ddc5116246624397a8cb23bd67ae35146cd02455b23"
+    },
+    "mapping/management_and_coverage/exports/Arran_Survey_Methods_and_Gaps.pdf": {
+      "pages": 2,
+      "sha256": "e1c44b6f15c9fb432d3c6931bb3b636705e48588637a5321bd36ba4726ecc44e"
+    },
+    "results/report_evidence/Arran_Descriptive_Evidence_2026-11-26.pdf": {
+      "pages": 5,
+      "sha256": "41c2638de72e6fac7381c5276bcec5966d2ed507620d4944445c8af1a2cdbc92"
+    }
+  },
+  "scope": "Targeted coordinate/status/source/relocated-project/PDF checks. Core analyses were not rerun. Visual inspection is recorded separately in the handoff."
+}

@@ -46,8 +46,8 @@ interpolation. Image credits, north arrows, scales and dates are on the plates.
 | Vegetation | 75 source coordinate positions | 73 | Two distant positions withheld; 13 separate occurrence rows lack coordinates |
 | Insect sweep | 75 source events | 67 | Eight positions unresolved; seven bog rows have provisional event aliases |
 | Moth traps | 2 trap-night events | 2 | One night per slope; effective operating time unknown |
-| Bird point counts | 12 visits at 6 confirmed stations | 0 | what3words labels available; numeric coordinates not acquired/verified |
-| Bird/bat acoustics | 53 processing events, 12 locality labels | 0 | Five NA-only events; shared-device histories, numeric positions and effective effort unresolved |
+| Bird point counts | 12 visits at 6 confirmed stations | 6 | Converted address positions; field GPS accuracy unknown |
+| Bird/bat acoustics | 53 processing events, 12 address locations | 12 | NA: 3 recording-data unavailable, 2 prior entry omissions; device histories and effective effort unresolved |
 | Cameras | 9 camera-date events, 3 camera IDs | 2 | Camera3 position, actual relocation/operating histories and unassigned device failure |
 | Pond dips | 9 sites | 9 | Six within-site replicates are not six independent sites |
 | Kick samples | 2 stream sites | 2 | South source-zero marker does not prove all stream biodiversity absent |
@@ -60,8 +60,7 @@ editable layers and `unresolved_survey_locations.csv`; the 13 vegetation
 occurrence rows without coordinates are separately retained in both GPKG
 and CSV. Repeated visits can share a coordinate. No point buffers, surveyed
 area, unsurveyed-area percentage or cross-method detection rate is calculated.
-Bird panels deliberately show the unresolved-location notice rather than
-invented station coordinates.
+Bird panels now map unique converted address positions, filtered by the source-assigned plot; repeated processing events are retained in separate editable layers. Three acoustic locations (13 events) lie 5.13–23.66 m outside their declared plot and remain at their original coordinates. The 3 m what3words grid is not field GPS accuracy, which remains blank.
 
 `tables/method_effort_and_completeness.csv` and `monitoring_priorities.csv`
 separate nominal effort, failures reported in the methods, missing results,
@@ -97,17 +96,31 @@ Other group file listings were checked, but not re-downloaded or fully
 compared this round; their listing dates do not establish cell completeness.
 The existing selected vegetation tabs and bog aquatic/Phase 1 separation remain.
 
+## Final dispatch integration
+
+Maintenance key `ARRAN-DISPATCH-FINAL-2026-11-26` replaces the earlier task list.
+The accepted coordinate package is version 1, copied verbatim to
+`source/bird_bat_coordinates_2026-11-26/`; its source hashes match this checkout.
+All 65 event IDs, current source addresses and source rows join exactly to 18
+locations. The rejected old `requiring.spread.cyber` coordinate remains audit-only.
+No external conversion was repeated. The raw README row 31 explains the three
+other NA periods as recording data unavailable; two previously confirmed entry
+omissions retain their specific evidence. No original WAV/runtime logs are
+available in the accepted inputs, and the orphan bat record receives no location.
+
+`results/bird_bat_integration/` contains the separate event-location/status table,
+18-location summary, five-event NA table and three-record focused review. Core
+abundance/detection results were not recalculated because their source values did
+not change. Buffer figure 2 is archive-only, excluded from the current inventory.
+
 ## Rebuild and checks
 
 ```bash
-python scripts/audit_insect_refresh.py
-python scripts/audit_bird_refresh.py
-python scripts/analyse_current.py
-python scripts/audit_execution.py
-QT_QPA_PLATFORM=offscreen /usr/bin/python3 mapping/management_and_coverage/build_maps.py
+python scripts/integrate_bird_locations.py
+QT_QPA_PLATFORM=offscreen /usr/bin/python3 mapping/management_and_coverage/build_maps.py --only-bird-pdfs
 python mapping/management_and_coverage/prepare_report_outputs.py
 QT_QPA_PLATFORM=offscreen /usr/bin/python3 mapping/phase1_working/verify_working_map.py
-python scripts/verify_current.py
+python scripts/verify_dispatch_integration.py
 ```
 
 Use the installed QGIS Python for the map builder and bundled analysis

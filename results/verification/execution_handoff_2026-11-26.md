@@ -1,49 +1,47 @@
 # Arran 数据与制图交接｜2026-11-26
 
-已接续 Notion ARRAN-DISPATCH-2026-11-25，完成 D1 管理/访问图、D2 分方法位置与缺口图、D5 图表/来源清单；本轮也实际取得并核对昆虫和鸟蝠在线单元格值。未撰写提交正文、联系组员或合并主分支。不等待 Xiuh 个人制图成果。
+本轮已按 **ARRAN-DISPATCH-FINAL-2026-11-26** 替代旧待办，接续已验收提交 `0d80ac77`。本文件更新的是坐标与NA解释接入；此前管理图、昆虫补齐及描述统计的成果继续沿用。文献与正文由另一个对话负责。
 
-## 输入版本与核查范围
+## 输入版本
 
-- 六份原 XLSX 全部保留原字节及11月24日快照身份，SHA-256见 `metadata/sources.csv`。
-- 昆虫：学校原表列11月25日15:23、Daniel Allan修改；11月26日实际读取两张在线表，69条非空事件表行、258条观察行。原239条观察和56条事件表行的共同单元格均未变；增加19条观察、13条事件定义。原始值提取及范围/hash见 `data/raw_snapshots/insect_online_2026-11-26/` 和对应manifest。不是完整新版XLSX下载。
-- 鸟蝠：列11月25日20:04、James Cavanagh修改；11月26日实际读取两张在线表。73条非空事件表行含65个调查事件，522条观察行。全部观察值未变；事件表仅63/65行 locality 从 `requiring.spread.cyber` 改为 `requiring.speared.cyber`。两个有界提取及逐格对照已留存，不冒称完整XLSX。
-- 鸟蝠来源更正：总协调11月25日仅见12:56列表信息，未读目标行；旧交接中“25日在线核查516/517/360”的说法已更正。本执行端26日独立取得这些单元格证据，时间与来源另列，不追溯改称25日已核查。
-- 植物仍只用最终南坡表和原始北坡表；bog仍分9个水生地点与7个Phase 1地点。其他组本轮只另查共享目录版本信息，不据列表宣称内容已完整或未改变；见 `metadata/sharepoint_listing_checks_2026-11-26.json`。
-- 管理探索源为更新后的 `Arran_Exploration_2026-11-25.zip`，保留官方路径、来源、管理线索源行。影像沿用已验收的2026-09-11 Sentinel-2、其他日期参考、2023-06-16 GE01和2025 LiDAR，不重复搜索。
+- 六份完整XLSX仍是11月24日快照，原字节未改，来源/hash见 `metadata/sources.csv`。昆虫、鸟蝠使用11月26日实际读取的在线单元格值，分别对应列表修改时间11月25日15:23、20:04；不是新版完整XLSX下载。
+- 接入总协调已完成的鸟蝠坐标包**第1版**，18处现行地址、65事件；八个原文件逐字节复制到 `mapping/management_and_coverage/source/bird_bat_coordinates_2026-11-26/`。包内四项源文件hash与本仓库一致，没有重新提交地址转换。
+- 坐标来源为GeocachingToolbox可见结果链接参数，转换日11月26日、WGS84。三词地址三米网格不等于现场GPS精度；`coordinateUncertaintyInMeters`保持空值。
+- 实际读取11月24日原件 `birds_bats.xlsx` README B31，确认NA通用含义为录音失败或未产生WAV文件、该时段无数据。来源行、原文及特例规则见 `metadata/bird_bat_NA_evidence_2026-11-26.json`。
+- 植物仍仅用确认最终南坡和原始北坡；bog九水生点、两溪流点、七Phase 1点分开。影像、外边界、七暂定内部单元和56条管理重点沿用既有验收，没有新增影像搜索或Buffer试验。
 
-## 本轮结果
+## 完成与主要结果
 
-**昆虫原缺口已关闭。** 合并去重后仍为77个事件（75扫网、2蛾灯），现在全部有观察行。南坡 woodland W1–W10新增19行、记录数量合计24；9个点有检出，W6明确 `absent/0`，不再列为缺录。251条观察精确关联，7条北坡bog记录仍仅暂定别名关联；两条重复occurrenceID继续标记，南坡蛾灯源日期冲突仍按已确认规则仅写衍生日期。Bracken145/85、去蜱40/20和蛾灯104/23均不变，不能据此作坡地优劣或种丰富度结论。
+1. **65事件全部精确连接18位置。** 12次鸟定点访问对应6站；53个鸟/蝠声学处理事件对应12个地址位置，不当成53台设备、独立动物或53设备夜。事件与位置分别保留为可编辑图层/CSV；地图按源声明的坡地分面，重复事件不重复画成独立站点。
+2. **保留两处源地址更正及边界外位置。** 事件表63/65行使用 `requiring.speared.cyber`（55.697135,-5.273464）；旧 `requiring.spread.cyber` 的中国坐标仅在审计文件中保留。3个地址位于声明地块外，涉及13个事件：penny.prone.topics 7.73m、gosh.sweetly.toads 5.13m、sharpened.shapes.ruling 23.66m。地图加星号，原位保留，未吸附边界。
+3. **NA有明确分类，不再把其余三场记成原因未知。** `SS-BBS-AUBI-E139-2`、`SS-BBS-AUBI-M159-1`、`SS-BBS-AUBI-A159-1`依README记为录音数据不可用；`SS-BBS-AUBI-E159-2`、`SS-BBS-AUBI-M169-1`仍保留此前明确的录入遗漏历史。五场均保持原NA，不补0、不计成功录音未检出。
+4. **仅针对既有三条问题记录核查。** 两场漏录没有可对应的原始输出；孤立蝙蝠行360 `SS-BBS-AUBA-E139-1`、Nyctalus leisleri、状态1仍无事件定义。保留这条观察，不猜测事件、位置或努力。选定仓库及交接包没有可核实际运行秒数的录音/部署日志；名义录音窗口不转成有效努力。
+5. **更新两张鸟蝠地图、九方法地图集、方法/缺口表、五页描述证据和23项图表目录。** 接续原QGIS工程，17布局和7暂定生境几何保留。Buffer图2仅归档备用，不进入当前报告图表目录。没有重跑未变的全套分析或增加模型。
+6. **昆虫原缺录仍已解决。** 77定义事件均有观察行，南坡W1–W10有19行、数量24，W6明确absent/0。Bracken145/85、去蜱40/20、蛾灯104/23不变；这不是整坡优劣或物种丰富度比较。本轮未再次向组员追补。
 
-**坐标有15个事件得到直接来源支持。** 更新combined事件表明确给出13个woodland西经和更细坐标；它们与旧habitat-only表重叠时只计一个事件，同时保留两处来源。AG3/AG4用该事件各条观察中唯一一致的有效坐标，保留原错误经度。其余8个昆虫位置没有猜改正负号。
+## 成果路径
 
-**鸟蝠结果未补齐。** 新在线值仍有两场已确认漏录 `SS-BBS-AUBI-E159-2`、`SS-BBS-AUBI-M169-1` 为NA。第360行 `SS-BBS-AUBA-E139-1`、Nyctalus leisleri、状态1仍缺事件定义，保留观察但不进入有位置/努力的事件分析。其他3个NA-only鸟音事件不推断原因。137条状态0但数量为正的记录仍按状态0解释，声学数值不算独立动物。
+- 可编辑工程：`mapping/phase1_working/Arran_Phase1_Working.qgz`；继续保持整个mapping目录结构。
+- 鸟定点地图：`mapping/management_and_coverage/exports/Survey_Locations_bird_point_count.pdf`。
+- 鸟蝠声学地图：`mapping/management_and_coverage/exports/Survey_Locations_acoustic.pdf`。
+- 九方法地图集：`mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf`（9页）；方法与监测缺口：`Arran_Survey_Methods_and_Gaps.pdf`（2页）。
+- 原南北生境图：`mapping/phase1_working/exports/North_Phase1_Habitat_Map.pdf`、`South_Phase1_Habitat_Map.pdf`。暂定状态不变；未判定地面保留。
+- 原管理/访问图：`mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf`（2页）。
+- 描述证据：`results/report_evidence/Arran_Descriptive_Evidence_2026-11-26.pdf`（5页）；图表目录：`figure_inventory_2026-11-26.csv`（23项）。
+- 派生坐标/NA/三条问题记录：`results/bird_bat_integration/`；可编辑图层和完整调查位置表：`mapping/management_and_coverage/data/`、`tables/`。
 
-**管理与访问图。** 56条管理重点对应41个源位置，保留证据、源行、位置、日期、候选行动、置信度、行动前条件和相交暂定单元ID。重点可重叠：食草/更新核查、湿地及开放生境、杜鹃身份/范围、木本自然更新。官方路径重算：北坡AR12相交473.67m、AR13相交280.26m；AR13为道路。南坡与此次取得的核心路径不相交，不代表没有其他通行。没有游客量、旅游损伤测量、封闭区或统一缓冲推断。
+## 验收与同步
 
-**分方法位置与监测缺口。** 9类方法分别出图。植物75源坐标位置中73落图，另2个远端位置及13条无坐标观察单列；75扫网事件中67可落图、8未定位；2个蛾灯地点；12鸟定点访问/6已确认站点及53声学处理事件仍只有what3words、无已核经纬度；9个相机日期事件中6条具有坐标、仅2个独特已定位地点，Camera3的3条事件位置未定；9水生bog地点、2溪流地点与7个Phase 1植物地点分开。缺结果、缺位置、明确源未检出和方法记录的设备故障分开，未生成“未调查面积百分比”。
+`results/verification/dispatch_final_integration_2026-11-26.json`记录定向验收通过：65连接、18唯一地址、3边界外/13事件、NA三加二、孤立记录不分配、来源路径及两处地址更正保留。53份未变核心结果和源文件与父提交逐字节相同；原生境及植物GPKG全部逻辑表值不变。工程复制到新目录后图层均有效、17布局完整；两张更新地图、方法表和描述证据页已实际渲染检查。
 
-## 成果入口
+开工时已有两处未提交GPKG先逐文件保存原字节；管理库原有65条来源路径及两处地址更正已保留进新版本，其他179条调查要素不变。生境库及植物库只有SQLite缓存/头部层面的字节变动、逻辑行未改；它们不被恢复覆盖，也不混入本轮提交。
 
-- 原工程继续保存：`mapping/phase1_working/Arran_Phase1_Working.qgz`。原6布局和7个暂定边界保留；新增2管理图、9方法图，共17布局。新可编辑图层：`mapping/management_and_coverage/data/management_and_coverage.gpkg`。
-- 南北管理图：`mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf`（另有南北单页）。
-- 九方法地图：`mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf`。
-- 方法单位、缺口及监测优先事项：`mapping/management_and_coverage/exports/Arran_Survey_Methods_and_Gaps.pdf` 及 `tables/` 内CSV。
-- 更新描述证据：`results/report_evidence/Arran_Descriptive_Evidence_2026-11-26.pdf`，5页；南坡woodland新SVG和逐事件CSV在 `results/current/`。
-- 23项图表清单：`results/report_evidence/figure_inventory_2026-11-26.csv`，列文件、单位、输入时点、可支持结论、限制和建议用途。旧11月25日PDF保留为历史。
-- 详细规则、重建命令和各方法单位表：`mapping/management_and_coverage/README.md`。
+远端更新仍限于 `codex/arran-data-maps-20261125` 与既有Draft PR #1，不合并main。本轮最终提交号和同一执行包的新版本在Notion本轮回执及包内 `PACKAGE_MANIFEST.json`记录；代码验收、远端同步与执行包保存分别确认。
 
-## 验收与GitHub边界
+## 真正未解决的外部缺口及影响
 
-在线值与旧原件的逐行/逐格对照通过；原件hash不变。独立干净目录重建37份CSV/JSON与6张SVG一致。新地图层、17布局及工程搬移后来源有效；原七几何、非重叠、地块内裁切与剩余范围对账保持。PDF已检查实际渲染和关键页文本。核验JSON分别留在 `results/verification/`、`mapping/management_and_coverage/checks.json` 和原制图目录。
+- **两场既有录入遗漏：** 若总协调后续取得Zoe回复或对应原输出，可补这两场；目前不能作为未检出，也不能宣称鸟结果完整。
+- **孤立蝙蝠记录的事件归属：** 需要原记录键或部署证据；目前仅可保留总体观察，不能进入地点/努力分析。
+- **实际有效录音努力：** 只有未来取得原始WAV或有效运行日志才能核验；这不是新增追问任务，也不阻塞本轮。现不计算每小时检出率、密度或occupancy。
 
-本轮接续分支 `codex/arran-data-maps-20261125`，起点a24b6b8e；此前该提交已核实在远端。主分支仍5c7e0604，草稿PR #1未合并。本文件不预先声称新增文件已推送；收尾实际远端提交号与交付包身份另写回Notion交接及最终答复，包内manifest记录打包时提交。
-
-## 只交回重要外部缺口及影响
-
-1. 鸟蝠两场漏录、孤立事件对应关系仍需原记录/补录证据；分别限制完整结果及位置/努力分析。其余NA原因不猜。昆虫W1–W10不再需要外部追补。
-2. 设备实际运行、故障和搬动历史未核齐；没有有效声学/相机努力，不计算可比检出率。已知一台故障不擅自分配给某个ID。
-3. 原始/可核验位置资料仍需补足：8个昆虫事件、鸟类6站及声学部署（保留更正后的what3words供核对）、Camera3、植物无坐标及远端记录。影响空间证据和后续样点布设，不阻止现有描述结果或其他图层。缺口表已有完整ID，不让用户逐项转述。
-4. 七个生境单元仍是低置信度影像判读，大片未判区域保持显式；正式边界/泥炭水文及行动可行性需要现场复核。当前管理图足以比较候选重点，不能当已批准工程或经实地验证的面积。
-
-新版完整XLSX未下载作为来源形式限制留档；本轮已取得的分析字段值可重现，不以此停止其余工作。2024蕨类原值语义未核实，未作为定量图层，不列为D1/D2阻塞项。
+八个昆虫位置、Camera3和植物原有缺坐标继续留在内部缺口表；不因一般方法已解释而猜填。无需用户再次传达已答的NA通用含义、录音窗口、阈值、0/1规则、地址转换或昆虫林地问题。

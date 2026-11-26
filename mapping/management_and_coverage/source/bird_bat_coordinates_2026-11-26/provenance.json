@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-26",
+  "current_addresses": 18,
+  "events": 65,
+  "converted_current_addresses": 18,
+  "linked_events": 65,
+  "point_count_events": 12,
+  "acoustic_events": 53,
+  "current_address_boundary_counts": {
+    "outside_within_100m": 3,
+    "inside": 15
+  },
+  "review_addresses": [],
+  "clays_existing_source_difference_m": 0.275,
+  "sources": [
+    {
+      "path": "/workspace/scratch/a1c3340a2aaa/arran_repo/data/tables/birds_bats/Sampling_Events.csv",
+      "sha256": "574b2c9eca715adf4f77497dbfc5e8f8c4bc3593bc021c5b829e996899a5d947"
+    },
+    {
+      "path": "/workspace/scratch/a1c3340a2aaa/arran_repo/results/verification/bird_bat_source_diff_2026-11-26.csv",
+      "sha256": "08f3aae38e0a145e455d2cc9653a7a4e085c7105320f808bb2763d44323278fc"
+    },
+    {
+      "path": "/workspace/scratch/a1c3340a2aaa/arran_repo/mapping/vegetation/source/proposed_sites.kml",
+      "sha256": "eab71b8c0e2ed235fdd3c798abdd6d658449be2f3f2dde692e56fc502cdc1ef1"
+    },
+    {
+      "path": "/workspace/scratch/a1c3340a2aaa/arran_repo/mapping/vegetation/tables/vegetation_positions_spatial_checked.csv",
+      "sha256": "d1abd076c8ab013cfa09a97c9fcad80f8192fea308fd771b6118a5642d1e237d"
+    }
+  ],
+  "conversion_service": "https://www.geocachingtoolbox.com/index.php?page=w3w&status=result",
+  "limitations": [
+    "Grid resolution is not field GPS accuracy; uncertainty unknown.",
+    "100m is a review trigger, not a measured error bound.",
+    "Converted points are survey positions, not animal locations.",
+    "No original workbook or execution repository modified."
+  ]
+}

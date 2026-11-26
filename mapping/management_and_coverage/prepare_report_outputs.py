@@ -37,13 +37,13 @@ small=ParagraphStyle('small',fontName='MapText',fontSize=8,leading=11)
 heading=ParagraphStyle('heading',fontName='MapBold',fontSize=11,leading=15,spaceAfter=7)
 def para(value,style=body):return Paragraph(escape(str(value)),style)
 inventory=read(HERE/'tables/method_effort_and_completeness.csv')
-headers=['Recording unit','Records','Mapped distinct coordinates','Unlocated records','Missing / unknown result records','Nominal effort / unit distinction']
+headers=['Recording unit','Records','Mapped distinct coordinates','Unlocated records','Unavailable / missing result records','Nominal effort / unit distinction']
 nominal={
  'vegetation':'75 source coordinate locations. 368 occurrence rows; 13 lack coordinates. Not independent quadrats.',
  'insect_sweep':'75 source events, four declared sweeps each. Seven bog alias rows and duplicate IDs remain flagged.',
  'moth_trap':'One nominal trap-night per slope, about 12 h. Effective trap-hours unknown.',
- 'bird_point_count':'12 visits at 6 protocol-confirmed stations; nominal 10 min per visit. what3words only.',
- 'acoustic':'32 bird / 21 bat processing events; 12 source locality labels. Not 53 devices or device-nights.',
+ 'bird_point_count':'12 visits at 6 protocol-confirmed stations; nominal 10 min per visit. All six converted address locations mapped; field GPS accuracy unknown.',
+ 'acoustic':'32 bird / 21 bat processing events; 12 mapped address locations. NA: 3 recording-data unavailable, 2 prior entry omissions. Not 53 devices or device-nights.',
  'camera':'9 camera-date rows, 3 camera IDs; 6.5 nominal camera-days. One device failure not assigned to rows.',
  'pond_dip':'9 sites x 6 within-site replicates. Protocol 120 nominal dips per site; not 54 independent sites.',
  'kick_sample':'2 sites x 6 within-site replicates. Protocol 60 nominal kicks per site.',
@@ -57,7 +57,7 @@ table.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#e5eee9')
                           ('VALIGN',(0,0),(-1,-1),'TOP'),('TOPPADDING',(0,0),(-1,-1),6),('BOTTOMPADDING',(0,0),(-1,-1),6)]))
 story=[para('Survey recording units, locations and monitoring gaps',title),
        para('26 November 2026. Insect and bird/bat online values read 26 Nov (listed modified 25 Nov 15:23 and 20:04). Other groups: preserved 24 Nov snapshots. Effective operating effort is not verified for between-slope rate estimates.'),table,
-       Spacer(1,10),para('Mapped coordinates are source locations, not sampling footprints. Repeated visits can share a coordinate. Unlocated records are retained without geometry. Vegetation has two distant coordinate positions withheld, plus 13 separate occurrence rows without coordinates; these are different units. No distance circle or surveyed-area percentage is reported.',small),
+       Spacer(1,10),para('Bird/bat coordinates join all 65 events to 18 supplied address locations; three locations lie 5.13–23.66 m outside their declared plots. Field GPS accuracy remains unknown. Mapped coordinates are source locations, not sampling footprints. Repeated visits can share a coordinate. Unlocated records are retained without geometry. Vegetation has two distant coordinate positions withheld, plus 13 separate occurrence rows without coordinates; these are different units. No distance circle or surveyed-area percentage is reported.',small),
        PageBreak(),para('Additional monitoring that can change a management decision',title)]
 for row in read(HERE/'tables/monitoring_priorities.csv'):
     story.extend([para(row['priority'],heading),para('Existing limitation: '+row['trigger']),para('Next observation: '+row['next_observation']),para('Decision affected: '+row['decision_affected'])])
@@ -76,7 +76,7 @@ bird='Bird/bat online tables read 26-Nov; listed modified 25-Nov 20:04; 522 occu
 for filename,unit,claim,limit in [
  ('insect_bracken.svg','Four-sweep event recorded quantities','15 North / 14 South events; quantities 145 / 85, excluding ticks 40 / 20.','Slope and date confounded; accessible edge sampling; no richness or population inference.'),
  ('insect_south_woodland.svg','South woodland source-event quantities','Ten events; 19 rows; quantity 24; W6 explicitly absent / zero.','Mixed taxonomic ranks; source protocol label retained; no species-richness or rate comparison.'),
- ('bird_point_count_records.svg','Visit x exact reported taxon-label detection cells','12 visits at six protocol-confirmed stations; status-based detections.','Reported labels unverified; no mapped coordinates or standardised richness.'),
+ ('bird_point_count_records.svg','Visit x exact reported taxon-label detection cells','12 visits at six protocol-confirmed stations; status-based detections.','Reported labels unverified; six converted station positions available separately; no standardised richness.'),
  ('bog_aquatic_records.svg','Aquatic source-event quantities by method','Nine pond-dip sites and two kick-sample sites kept distinct.','Mixed ranks and methods; zero marker does not prove stream biodiversity absent.'),
  ('mammal_photo_records.svg','Camera-table photograph references','15 deer, 3 squirrel, 1 cat photo references.','Possible repeat animals; no effective operating time or density estimate.'),
  ('vegetation_dafor_records.svg','Source occurrence rows by ordinal DAFOR category','368 rows from confirmed North / final South tabs.','Unequal recording; DAFOR is not a numeric abundance sum; no standardised richness.')]:
@@ -94,7 +94,7 @@ for method in methods:
     row=next(r for r in inventory if r['method']==method)
     record(f'mapping/management_and_coverage/exports/Survey_Locations_{method}.pdf',row['recording_unit'],new if method.startswith('insect') or method=='moth_trap' else bird if method in ['bird_point_count','acoustic'] else current,
            'Source positions, repeated-record distinctions and retained location / result gaps.',row['interpretation'],
-           'Methods / appendix; unlocated bird panels are a gap illustration, not surveyed-area maps')
+           'Methods / appendix; source positions and result gaps do not establish surveyed area')
 record('mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf','Two management evidence map plates','See individual plates','Combined North / South management maps.','Candidate priorities can overlap; no engineering prescription.','Review bundle')
 record('mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf','Nine method map plates','See individual method plates','Method-specific location and recording-gap atlas.','No surveyed-area completeness or comparable detection rate.','Appendix / review bundle')
 record('mapping/management_and_coverage/exports/Arran_Survey_Methods_and_Gaps.pdf','Method-specific source records, locations and nominal effort','26-Nov execution audit; source dates kept distinct','Nine-method completeness table and four decision-relevant monitoring priorities.','Counts use different units and cannot be added into a biological sample size.','Methods table / discussion monitoring priorities')

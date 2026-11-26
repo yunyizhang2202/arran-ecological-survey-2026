@@ -12,6 +12,10 @@ import os
 import re
 import sys
 import warnings
+import argparse
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--only-bird-pdfs',action='store_true',help='Refresh project/supporting layers, export only the two changed bird plates')
+args=parser.parse_args()
 os.environ.setdefault('QT_QPA_PLATFORM', 'offscreen')
 from qgis.core import *
 from qgis.PyQt.QtCore import QVariant
@@ -186,16 +190,23 @@ for r in inv:
                 '1 nominal trap-night; approximately 12 h' if method=='moth_trap' else r['declared_size']+' '+r['size_unit'],r['source_file']+':'+r['source_row'],r['eventID'],
                 {'coordinate_basis':r['coordinate_basis'],'event_join':'provisional bog alias' if any(o['event_join']=='provisional_bog_alias' for o in oo) else 'exact',
                  'source_occurrence_rows':r['source_occurrence_rows'],'duplicate_occurrence_ids':any(o['duplicate_occurrenceID']=='True' for o in oo)})
-bird_inventory=read(ROOT/'results/current/birds_bats/event_inventory.csv')
+bird_inventory=read(ROOT/'results/bird_bat_integration/event_location_and_recording_status.csv')
 bird_raw={r['eventID']:r for r in load_table('Sampling Events','bird_bat')}
 for r in bird_inventory:
     raw=bird_raw[r['eventID']]
-    state='result_missing_or_unknown' if r['coverage']=='NA_or_blank_only' else 'reported_detection' if int(r['positive_taxon_label_cells']) else 'explicit_nondetection'
-    observation('bird_point_count' if r['method']=='point_count' else 'acoustic',r['eventID'],raw.get('decimalLatitude'),raw.get('decimalLongitude'),state,
+    state=r['recording_data_state'] if r['coverage']=='NA_or_blank_only' else 'reported_detection' if int(r['positive_taxon_label_cells']) else 'explicit_nondetection'
+    observation('bird_point_count' if r['method']=='point_count' else 'acoustic',r['eventID'],r['decimalLatitude'],r['decimalLongitude'],state,
                 'Status-based taxon-label detection cells; no inferred individual counts',r['event_date'],str(raw.get('samplingEffort') or ''),
                 raw['source_file']+':Sampling Events:'+r['source_event_row'],str(raw.get('locality') or ''),
                 {'processing_method':r['method'],'station':r.get('station',''),'reported_site':r.get('site',''),
-                 'source_occurrence_rows':r['source_occurrence_rows'],'device_identity':'Not inferred from processing events or source locality text'})
+                 'source_occurrence_rows':r['source_occurrence_rows'],'device_identity':'Not inferred from processing events or source locality text',
+                 'location_status':'converted_source_address','latitude_source':raw.get('decimalLatitude',''),'longitude_source':raw.get('decimalLongitude',''),
+                 'source_snapshot_address':r['source_snapshot_address'],'current_source_address':r['current_source_address'],
+                 'source_correction_applied':r['source_correction_applied'],'coordinateUncertaintyInMeters':r['coordinateUncertaintyInMeters'],
+                 'coordinate_basis':r['conversion_source']+'; '+r['conversion_date'],
+                 'inside_declared_plot':r['inside_declared_plot'],'distance_to_declared_plot_m':r['distance_to_declared_plot_m'],
+                 'recording_data_state':r['recording_data_state'],'NA_interpretation':r['NA_interpretation'],
+                 'recording_state_basis':r['recording_state_basis']})
 for r in read(ROOT/'results/current/mammal/events.csv'):
     observation('camera',r['eventID'],r['latitude_analysis'],r['longitude_analysis'],
                 'reported_detection' if int(r['referenced_photo_rows']) else 'result_missing_or_unknown',
@@ -219,6 +230,35 @@ save('unresolved_survey_locations',[r for r,g in records if g is None])
 vegetation_unlocated=read(ROOT/'results/current/vegetation/rows_without_coordinates.csv')
 save('vegetation_occurrence_rows_without_coordinates',vegetation_unlocated)
 layer('Vegetation unlocated occurrence rows (13)','Point',[(r,None) for r in vegetation_unlocated])
+bird_locations=read(ROOT/'results/bird_bat_integration/survey_location_summary.csv')
+location_records=[]
+for row in bird_locations:
+    geometry=spatial(row['decimalLatitude'],row['decimalLongitude']);assert geometry is not None
+    distance=geometry.distance(plots[row['site']])
+    assert abs(distance-float(row['distance_to_declared_plot_m']))<.02
+    assert plots[row['site']].intersects(geometry)==(row['inside_declared_plot']=='True')
+    row['map_label']=row['location_id']+('*' if row['inside_declared_plot']=='False' else '')
+    if row['survey_method']=='acoustic':
+        row['map_label']+=' '+row['event_count']+'e'
+        if int(row['events_recording_data_unavailable'])+int(row['events_prior_entry_omission']):
+            row['map_label']+=' /'+str(int(row['events_recording_data_unavailable'])+int(row['events_prior_entry_omission']))+'NA'
+    location_records.append((row,geometry))
+bird_points=layer('Bird and bat survey address locations (18)','Point',location_records)
+save('bird_bat_survey_address_locations',[r for r,g in location_records])
+for method in ['bird_point_count','acoustic']:
+    rows_for_method=[(r,g) for r,g in location_records if r['survey_method']==method]
+    lyr=layer('Address locations - '+method,'Point',rows_for_method)
+    symbols=[]
+    for state,color,shape,title_state in [
+        ('reported_detection','#276b65','circle','Location has source detections'),
+        ('detections_and_unavailable_or_missing','#985c9c','diamond','Location has detections and NA periods'),
+        ('recording_data_unavailable','#737983','square','Recording data unavailable'),
+        ('entry_omission_unresolved','#d38b25','triangle','Prior entry omission unresolved')]:
+        symbols.append(QgsRendererCategory(state,QgsMarkerSymbol.createSimple({'name':shape,'color':color,'size':'3','outline_color':'white','outline_width':'.35'}),title_state))
+    lyr.setRenderer(QgsCategorizedSymbolRenderer('location_result_state',symbols));label(lyr,'"map_label"',7)
+    # Save individual processing/visit events separately; map unique addresses.
+    if method=='bird_point_count':bird_station_layer=lyr
+    else:acoustic_location_layer=lyr
 methods=[('vegetation','Vegetation record positions'),('insect_sweep','Sweep-net source events'),('moth_trap','Moth trap-night events'),
          ('bird_point_count','Bird point-count visits'),('acoustic','Bird / bat acoustic processing events'),('camera','Camera-date events'),
          ('pond_dip','Pond-dip sites'),('kick_sample','Stream kick-sampling sites'),('bog_phase1','Bog Phase 1 plant sites')]
@@ -226,8 +266,8 @@ notes={
  'vegetation':'368 occurrence rows, 75 numeric source positions: 73 shown and two distant positions withheld. Thirteen occurrence rows lack numeric coordinates. Available transect/event IDs do not define a surveyed line or independent quadrats.',
  'insect_sweep':'75 event definitions all have source results. Eight numeric locations remain unresolved. South W1-W10 now have 19 rows / quantity 24, including explicit W6 zero. Source protocol says four sweeps; do not combine mixed taxon ranks into species richness.',
  'moth_trap':'Two nominal trap-nights, one per slope, 13-14 September. Twelve hours is protocol duration, not validated operating time. South source dates are resolved only in separate derived fields.',
- 'bird_point_count':'Twelve visits at six protocol-confirmed stations. The source gives what3words localities but no numeric coordinates. No station is placed by guessing. Ten-minute visits are nominal. Missing numeric positions prevent a spatial station-coverage map.',
- 'acoustic':'32 bird and 21 bat processing events can share devices and windows. Five bird events are NA-only; only two have confirmed omission histories. Four devices and failures are reported in the methods, but effective device-nights / durations and location histories are unresolved. Do not add bird and bat processing events as independent devices.',
+ 'bird_point_count':'Twelve visits at six stations, joined to the supplied converted source addresses. N1-N3 / S1-S3 label stations, not separate repeat visits. Coordinates represent survey locations; field GPS uncertainty is unknown. Ten-minute visits remain nominal.',
+ 'acoustic':'32 bird / 21 bat processing events at 12 source-address locations, not 53 devices or nights. Five bird events remain NA: three periods have no recording data under README row 31; two retain prior entry-omission histories. Effective operating duration is unknown. Labels show processing events (e) and NA periods; A IDs are address labels, not device IDs.',
  'camera':'Nine camera-date rows, three camera IDs, 6.5 nominal camera-days; effective operating time unknown. Two events have no photo-table entries, not verified absence. One failed device is reported but cannot be assigned to an event. Camera3 numeric placement remains unresolved; relocation history is not reconstructed.',
  'pond_dip':'Nine aquatic sites. Each has six within-site replicates under the nominal 120-dip protocol; these do not become 54 independent sites. This layer is separate from the seven Phase 1 plant sites.',
  'kick_sample':'Two stream sites, one per source slope after the confirmed South identifier correction. Sixty nominal kicks per site, six within-site replicates. A source zero is a reported aquatic non-detection, not zero stream biodiversity.',
@@ -240,21 +280,33 @@ for method,title in methods:
     effort.append({'method':method,'recording_unit':title,'source_records':len(rr),'records_with_numeric_locations':sum(g is not None for r,g in rr),
                    'distinct_mapped_coordinate_locations':len(spatial_keys),'records_with_unresolved_locations':sum(g is None for r,g in rr),
                    'records_with_detections':counts['reported_detection'],'records_with_explicit_nondetection':counts['explicit_nondetection'],
-                   'records_with_missing_or_unknown_results':counts['result_missing_or_unknown'],
+                   'records_with_missing_or_unknown_results':counts['result_missing_or_unknown']+counts['recording_data_unavailable']+counts['entry_omission_unresolved'],
+                   'records_with_recording_data_unavailable':counts['recording_data_unavailable'],
+                   'records_with_prior_entry_omission':counts['entry_omission_unresolved'],
                    'unique_source_locality_labels':len({r['source_location_key'] for r,g in rr if r['source_location_key']}),
                    'additional_unlocated_occurrence_rows':len(vegetation_unlocated) if method=='vegetation' else '',
                    'effective_effort':'unknown; no comparable detection rate calculated','interpretation':notes[method]})
     lyr=layer('Locations - '+method,'Point',rr)
     categories=[]
-    for state,color,shape,title_state in [('reported_detection','#2a7767','circle','Source detections'),('explicit_nondetection','#397ca9','square','Explicit source non-detection'),('result_missing_or_unknown','#d38b25','triangle','Result missing / unknown')]:
+    for state,color,shape,title_state in [('reported_detection','#2a7767','circle','Source detections'),('explicit_nondetection','#397ca9','square','Explicit source non-detection'),('result_missing_or_unknown','#d38b25','triangle','Result missing / unknown'),('recording_data_unavailable','#737983','square','Recording data unavailable'),('entry_omission_unresolved','#d38b25','triangle','Prior entry omission unresolved')]:
         symbol=QgsMarkerSymbol.createSimple({'name':shape,'color':color,'outline_color':'white','outline_width':'.35','size':'2.5'})
         categories.append(QgsRendererCategory(state,symbol,title_state))
     lyr.setRenderer(QgsCategorizedSymbolRenderer('result_state',categories));facet_layers[method]=lyr
+facet_layers['bird_point_count']=bird_station_layer
+facet_layers['acoustic']=acoustic_location_layer
+bird_site_layers={}
+for method in ['bird_point_count','acoustic']:
+    for site in ['North','South']:
+        filtered=facet_layers[method].clone()
+        filtered.setName('Address locations - '+method+' - '+site)
+        assert filtered.setSubsetString('"site" = '+"'"+site+"'")
+        p.addMapLayer(filtered,False);group.addLayer(filtered).setItemVisibilityChecked(False)
+        bird_site_layers[(method,site)]=filtered
 save('method_effort_and_completeness',effort)
 
 priorities=[
- {'priority':'Resolve spatial metadata','trigger':'Eight insect events, all 12 bird-count visits / 53 audio events, Camera3 and 13 vegetation rows lack usable placements; two vegetation positions are distant.',
-  'next_observation':'Reconcile original coordinate fields / georeference verified what3words and actual deployment locations; retain all original values.',
+ {'priority':'Resolve remaining spatial / deployment metadata','trigger':'Bird point-count / acoustic coordinates are now linked to 18 addresses. Eight insect events, Camera3 and 13 vegetation rows remain unlocated; two vegetation positions are distant.',
+  'next_observation':'Retain the completed bird coordinate conversion; reconcile only remaining original coordinates and actual deployment history when existing evidence is available.',
   'decision_affected':'Where evidence supports habitat or access action; no spatial coverage or absence conclusion until resolved.'},
  {'priority':'Repeat method-matched baseline','trigger':'Sweep dates differ by slope, single moth night and unequal / unknown audio or camera operating time.',
   'next_observation':'Repeat the same methods and taxonomic resolution across habitat, topography and route-distance strata; log timing, failures and subsamples.',
@@ -294,6 +346,7 @@ def new_layout(name,title,subtitle):
 
 
 def export(layout,name):
+    if args.only_bird_pdfs and name not in {'Survey_Locations_bird_point_count','Survey_Locations_acoustic'}:return
     settings=QgsLayoutExporter.PdfExportSettings();settings.dpi=170
     assert QgsLayoutExporter(layout).exportToPdf(str(HERE/'exports'/f'{name}.pdf'),settings)==QgsLayoutExporter.Success
     png=QgsLayoutExporter.ImageExportSettings();png.dpi=100
@@ -321,7 +374,7 @@ for method,title in methods:
                       'Separate recording units. Field dates: 13–16 September 2026 as recorded. Background: Sentinel-2, 11 September 2026, 10 m. Prepared 26 November 2026.')
     for site,x in [('North',10),('South',153)]:
         add_text(layout,site+' supplied plot',x,38,136,10,11,True)
-        map_item(layout,[facet_layers[method],plot_layers[site],background],site,x,50,136,175)
+        map_item(layout,[bird_site_layers.get((method,site),facet_layers[method]),plot_layers[site],background],site,x,50,136,175)
         if not row['records_with_numeric_locations']:
             notice=add_text(layout,'Locations not plotted\nNumeric coordinates unavailable\nThis is not an unsurveyed-area map.',x+12,112,112,26,9,True)
             notice.setBackgroundEnabled(True);notice.setBackgroundColor(QColor(255,255,255,230))
@@ -329,10 +382,15 @@ for method,title in methods:
     import textwrap
     wrapped='\n'.join(textwrap.wrap(notes[method],width=43))
     add_text(layout,wrapped,298,56,112,155,9)
-    stats=(f"Source records: {row['source_records']}\nRecords with numeric locations: {row['records_with_numeric_locations']}\nDistinct mapped coordinates: {row['distinct_mapped_coordinate_locations']}\nUnresolved location records: {row['records_with_unresolved_locations']}\nDetection / explicit non-detection / unknown: {row['records_with_detections']} / {row['records_with_explicit_nondetection']} / {row['records_with_missing_or_unknown_results']}")
+    stats=(f"Source records: {row['source_records']}\nRecords with numeric locations: {row['records_with_numeric_locations']}\nDistinct mapped coordinates: {row['distinct_mapped_coordinate_locations']}\nUnresolved location records: {row['records_with_unresolved_locations']}\nDetection / explicit non-detection / unavailable or missing: {row['records_with_detections']} / {row['records_with_explicit_nondetection']} / {row['records_with_missing_or_unknown_results']}")
+    if method=='acoustic':stats+='\nNA: 3 recording-data unavailable; 2 prior entry omissions'
     add_text(layout,stats,10,232,284,39,9)
-    add_text(layout,'Green circle: source detection\nBlue square: explicit source non-detection\nAmber triangle: result missing / unknown',298,218,112,29,8.5)
-    add_text(layout,'Points show recorded locations only. Repeated visits can occupy one point. No sampling-radius buffers, surveyed-area percentages or unobserved habitat absences are inferred.\nUnlocated records remain in the editable layer and table. Bird/bat panels intentionally contain no guessed positions. Effective effort is unknown; nominal effort is listed separately.\nSentinel-2: ESA / Copernicus, Earth Search. Insect and bird online values read 26 Nov (listed modified 25 Nov 15:23 / 20:04); other groups 24 Nov. See method_effort_and_completeness.csv.',10,271,400,20,7.8)
+    if method in {'bird_point_count','acoustic'}:
+        add_text(layout,'Circle: source detections\nDiamond: detections plus NA periods\n* Source position outside declared plot\nEach panel shows its source-assigned plot.\nNo point was moved or snapped.',298,218,112,36,8.5)
+        add_text(layout,'Imagery: ESA / Copernicus Sentinel-2 via Earth Search, 11 Sep 2026, 10 m. Converted addresses: GeocachingToolbox, 26 Nov. WGS84; field GPS accuracy unknown. Three address locations lie 5.13–23.66 m beyond their declared plot.\nThe three recording-unavailable periods are not successful non-detections; the two earlier entry omissions retain their specific evidence. Orphan bat occurrence is not mapped.\n65 defined events join 18 addresses (6 count stations / 12 acoustic locations). Positions do not establish device identity, successful recording duration or animal positions.',10,271,400,20,7.8)
+    else:
+        add_text(layout,'Green circle: source detection\nBlue square: explicit source non-detection\nAmber triangle: result missing / unknown',298,218,112,29,8.5)
+        add_text(layout,'Points show recorded locations only. Repeated visits can occupy one point. No sampling-radius buffers, surveyed-area percentages or unobserved habitat absences are inferred.\nUnlocated records remain in the editable layer and table. Effective effort is unknown; nominal effort is listed separately. Bird address conversions retain unknown field GPS accuracy.\nSentinel-2: ESA / Copernicus, Earth Search. Insect and bird online values read 26 Nov (listed modified 25 Nov 15:23 / 20:04); other groups 24 Nov. See method_effort_and_completeness.csv.',10,271,400,20,7.8)
     export(layout,'Survey_Locations_'+method)
 
 p.setFilePathStorage(Qgis.FilePathType.Relative)
@@ -345,7 +403,10 @@ checks={'review_date':'2026-11-26','existing_layouts_preserved':sorted(old_layou
         'management_unlocated_rows':sum(g is None for r,g in management_records),
         'survey_record_rows':len(rows),'method_counts':effort,'habitat_geometries_unchanged':True,
         'existing_boundary_count':len(habitat_wkb),'no_radius_buffers_or_coverage_percentages':True,
+        'bird_bat_events_with_coordinates':65,'bird_bat_unique_address_locations':18,
+        'bird_bat_outside_declared_plot_locations':3,'bird_bat_outside_declared_plot_events':13,
+        'no_point_snapping':True,'field_coordinate_uncertainty_not_imputed':True,
         'qgis_version':Qgis.QGIS_VERSION,'all_new_layers_valid':all(n.layer().isValid() for n in group.findLayers()),
-        'source_hashes':{str(f.relative_to(ROOT)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted((HERE/'source').iterdir())}}
+        'source_hashes':{str(f.relative_to(ROOT)):hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted((HERE/'source').rglob('*')) if f.is_file()}}
 (HERE/'checks.json').write_text(json.dumps(checks,indent=2)+'\n')
 print(json.dumps({k:v for k,v in checks.items() if k not in {'method_counts','source_hashes'}},indent=2))

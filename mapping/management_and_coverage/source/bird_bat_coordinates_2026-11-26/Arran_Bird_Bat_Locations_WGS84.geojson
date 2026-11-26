@@ -1,0 +1,473 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.282314,
+          55.706002
+        ]
+      },
+      "properties": {
+        "what3words": "templates.digesting.galloping",
+        "decimalLatitude": 55.706002,
+        "decimalLongitude": -5.282314,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "North",
+        "event_count": 2,
+        "eventIDs": "BBS-PC-149-1 | BBS-PC-159-5",
+        "source_rows": "2 | 8",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.281071,
+          55.706325
+        ]
+      },
+      "properties": {
+        "what3words": "expensive.showering.tangible",
+        "decimalLatitude": 55.706325,
+        "decimalLongitude": -5.281071,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "North",
+        "event_count": 2,
+        "eventIDs": "BBS-PC-149-2 | BBS-PC-159-6",
+        "source_rows": "3 | 9",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.27136,
+          55.696488
+        ]
+      },
+      "properties": {
+        "what3words": "hubcaps.timed.letter",
+        "decimalLatitude": 55.696488,
+        "decimalLongitude": -5.27136,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 2,
+        "eventIDs": "BBS-PC-159-1 | BBS-PC-159-8",
+        "source_rows": "4 | 11",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.284419,
+          55.698941
+        ]
+      },
+      "properties": {
+        "what3words": "eagles.mixes.loaning",
+        "decimalLatitude": 55.698941,
+        "decimalLongitude": -5.284419,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 2,
+        "eventIDs": "BBS-PC-159-2 | BBS-PC-159-9",
+        "source_rows": "5 | 12",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.285041,
+          55.698725
+        ]
+      },
+      "properties": {
+        "what3words": "coach.fewer.minivans",
+        "decimalLatitude": 55.698725,
+        "decimalLongitude": -5.285041,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 2,
+        "eventIDs": "BBS-PC-159-3 | BBS-PC-159-10",
+        "source_rows": "6 | 13",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.269781,
+          55.701528
+        ]
+      },
+      "properties": {
+        "what3words": "pupils.hurry.notice",
+        "decimalLatitude": 55.701528,
+        "decimalLongitude": -5.269781,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "North",
+        "event_count": 2,
+        "eventIDs": "BBS-PC-159-4 | BBS-PC-159-7",
+        "source_rows": "7 | 10",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.282314,
+          55.705867
+        ]
+      },
+      "properties": {
+        "what3words": "stocked.accusing.unclaimed",
+        "decimalLatitude": 55.705867,
+        "decimalLongitude": -5.282314,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "North",
+        "event_count": 4,
+        "eventIDs": "NS-BBS-AUBA-E139-1 | NS-BBS-AUBI-E139-1 | NS-BBS-AUBI-M149-1 | NS-BBS-AUBI-A149-1",
+        "source_rows": "14 | 25 | 26 | 27",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.281071,
+          55.706379
+        ]
+      },
+      "properties": {
+        "what3words": "quantity.snoozing.modifies",
+        "decimalLatitude": 55.706379,
+        "decimalLongitude": -5.281071,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "North",
+        "event_count": 6,
+        "eventIDs": "NS-BBS-AUBA-M149-1 | NS-BBS-AUBA-E149-1 | NS-BBS-AUBA-M159-1 | NS-BBS-AUBI-E149-1 | NS-BBS-AUBI-M159-1 | NS-BBS-AUBI-A159-1",
+        "source_rows": "15 | 17 | 19 | 28 | 30 | 32",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.279014,
+          55.703334
+        ]
+      },
+      "properties": {
+        "what3words": "sigh.swimmer.sedative",
+        "decimalLatitude": 55.703334,
+        "decimalLongitude": -5.279014,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "North",
+        "event_count": 6,
+        "eventIDs": "NS-BBS-AUBA-M149-2 | NS-BBS-AUBA-E149-2 | NS-BBS-AUBA-M159-2 | NS-BBS-AUBI-E149-2 | NS-BBS-AUBI-M159-2 | NS-BBS-AUBI-A159-2",
+        "source_rows": "16 | 18 | 20 | 29 | 31 | 33",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.282936,
+          55.706002
+        ]
+      },
+      "properties": {
+        "what3words": "penny.prone.topics",
+        "decimalLatitude": 55.706002,
+        "decimalLongitude": -5.282936,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "North",
+        "event_count": 4,
+        "eventIDs": "NS-BBS-AUBA-E159-1 | NS-BBS-AUBA-M169-1 | NS-BBS-AUBI-E159-1 | NS-BBS-AUBI-M169-1",
+        "source_rows": "21 | 23 | 34 | 36",
+        "inside_declared_plot": false,
+        "distance_to_declared_plot_m": 7.73,
+        "spatial_review": "outside_within_100m",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.268298,
+          55.701663
+        ]
+      },
+      "properties": {
+        "what3words": "gosh.sweetly.toads",
+        "decimalLatitude": 55.701663,
+        "decimalLongitude": -5.268298,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "North",
+        "event_count": 4,
+        "eventIDs": "NS-BBS-AUBA-E159-3 | NS-BBS-AUBA-M169-2 | NS-BBS-AUBI-E159-2 | NS-BBS-AUBI-M169-2",
+        "source_rows": "22 | 24 | 35 | 37",
+        "inside_declared_plot": false,
+        "distance_to_declared_plot_m": 5.13,
+        "spatial_review": "outside_within_100m",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.28772,
+          55.697405
+        ]
+      },
+      "properties": {
+        "what3words": "relegate.listening.greyhound",
+        "decimalLatitude": 55.697405,
+        "decimalLongitude": -5.28772,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 7,
+        "eventIDs": "SS-BBS-AUBA-M149-1 | SS-BBS-AUBA-E149-1 | SS-BBS-AUBA-E149-2 | SS-BBS-AUBA-E159-1 | SS-BBS-AUBI-E149-1 | SS-BBS-AUBI-M159-1 | SS-BBS-AUBI-A159-1",
+        "source_rows": "38 | 42 | 43 | 45 | 57 | 59 | 61",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.285424,
+          55.697917
+        ]
+      },
+      "properties": {
+        "what3words": "replace.teardrop.imparting",
+        "decimalLatitude": 55.697917,
+        "decimalLongitude": -5.285424,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 4,
+        "eventIDs": "SS-BBS-AUBA-M149-2 | SS-BBS-AUBI-E149-2 | SS-BBS-AUBI-M159-2 | SS-BBS-AUBI-A159-2",
+        "source_rows": "39 | 58 | 60 | 62",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.284467,
+          55.699615
+        ]
+      },
+      "properties": {
+        "what3words": "cone.tearfully.smelter",
+        "decimalLatitude": 55.699615,
+        "decimalLongitude": -5.284467,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 5,
+        "eventIDs": "SS-BBS-AUBA-E139-3 | SS-BBS-AUBA-M149-3 | SS-BBS-AUBI-E139-3 | SS-BBS-AUBI-M149-3 | SS-BBS-AUBI-A149-3",
+        "source_rows": "40 | 41 | 50 | 53 | 56",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.283271,
+          55.700127
+        ]
+      },
+      "properties": {
+        "what3words": "sharpened.shapes.ruling",
+        "decimalLatitude": 55.700127,
+        "decimalLongitude": -5.283271,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 5,
+        "eventIDs": "SS-BBS-AUBA-M159-2 | SS-BBS-AUBA-E159-2 | SS-BBS-AUBA-M169-1 | SS-BBS-AUBI-E159-2 | SS-BBS-AUBI-M169-2",
+        "source_rows": "44 | 46 | 47 | 64 | 66",
+        "inside_declared_plot": false,
+        "distance_to_declared_plot_m": 23.66,
+        "spatial_review": "outside_within_100m",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.282314,
+          55.697701
+        ]
+      },
+      "properties": {
+        "what3words": "clays.managed.rocks",
+        "decimalLatitude": 55.697701,
+        "decimalLongitude": -5.282314,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 3,
+        "eventIDs": "SS-BBS-AUBI-E139-1 | SS-BBS-AUBI-M149-1 | SS-BBS-AUBI-A149-1",
+        "source_rows": "48 | 51 | 54",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.283893,
+          55.699911
+        ]
+      },
+      "properties": {
+        "what3words": "derailed.paler.sweetener",
+        "decimalLatitude": 55.699911,
+        "decimalLongitude": -5.283893,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 3,
+        "eventIDs": "SS-BBS-AUBI-E139-2 | SS-BBS-AUBI-M149-2 | SS-BBS-AUBI-A149-2",
+        "source_rows": "49 | 52 | 55",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.273464,
+          55.697135
+        ]
+      },
+      "properties": {
+        "what3words": "requiring.speared.cyber",
+        "decimalLatitude": 55.697135,
+        "decimalLongitude": -5.273464,
+        "geodeticDatum": "WGS84",
+        "coordinateUncertaintyInMeters": "",
+        "site": "South",
+        "event_count": 2,
+        "eventIDs": "SS-BBS-AUBI-E159-1 | SS-BBS-AUBI-M169-1",
+        "source_rows": "63 | 65",
+        "inside_declared_plot": true,
+        "distance_to_declared_plot_m": 0.0,
+        "spatial_review": "inside",
+        "conversion_source": "GeocachingToolbox visible result Google maps link",
+        "conversion_date": "2026-11-26"
+      }
+    }
+  ]
+}

@@ -29,6 +29,9 @@ prefix = f'Arran_Execution_{args.date}/'
 manifest = {'base_commit': '5c7e06048225e7dbfa0ea4972a531862744b7fd7',
             'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT).decode().strip(),
             'execution_date':args.date,
+            'dispatch_key':'ARRAN-DISPATCH-FINAL-2026-11-26',
+            'bird_bat_coordinate_package_version':1,
+            'local_sqlite_byte_differences':'Two unchanged logical GPKGs may retain local SQLite header/cache bytes; per-file hashes describe the actual packaged bytes.',
             'source_branch':'codex/arran-data-maps-20261125',
             'contents': 'Current source data, analysis outputs, scripts and complete offline QGIS assets',
             'files': []}
@@ -48,6 +51,7 @@ with zipfile.ZipFile(args.out, 'w', compression=zipfile.ZIP_DEFLATED, compressle
                      'Descriptive evidence PDF: results/report_evidence/.\n'
                      f'Chinese execution handoff: results/verification/execution_handoff_{args.date}.md.\n'
                      'Insect and bird/bat analyses use online values read 26 November; original 24-Nov XLSX files remain unchanged.\n'
+                     'Final dispatch: 18 accepted bird/bat address locations join 65 events; NA states are three recording-data unavailable and two prior entry omissions.\n'
                      'Online extraction is not a full XLSX download. Dates, ranges, row/cell comparisons and hashes are documented.\n'
                      'All habitat boundaries are provisional. Historical imagery and LiDAR do not become 2026 field observations.\n')
 with zipfile.ZipFile(args.out) as archive:

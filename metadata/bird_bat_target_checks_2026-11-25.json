@@ -37,7 +37,7 @@
   ],
   "complete_new_workbook_downloaded": false,
   "other_cells_verified": false,
-  "other_NA_events": "Unknown cause; neither assumed omission nor zero",
+  "other_NA_events": "Historical unknown-cause interpretation superseded 26-Nov: README row 31 identifies the three other NA periods as recording data unavailable; see bird_bat_NA_evidence_2026-11-26.json. The two prior confirmed entry omissions retain their specific history.",
   "status_rule": "occurrenceStatus controls detection; positive quantity does not override zero status",
   "acoustic_quantity_rule": "Not independent animals",
   "provenance_correction_recorded": "2026-11-26",

@@ -1,0 +1,54 @@
+{
+  "dispatch_key": "ARRAN-DISPATCH-FINAL-2026-11-26",
+  "checked_at": "2026-11-26",
+  "coordinate_package_version": 1,
+  "events_joined": 65,
+  "unique_addresses": 18,
+  "point_count_visits": 12,
+  "point_count_stations": 6,
+  "acoustic_processing_events": 53,
+  "acoustic_address_locations": 12,
+  "outside_declared_plot_locations": 3,
+  "outside_declared_plot_events": 13,
+  "NA_recording_states": {
+    "result_rows_available_runtime_unverified": 60,
+    "recording_data_unavailable": 3,
+    "entry_omission_unresolved": 2
+  },
+  "README_source_row": "README!B31, complete 24-Nov XLSX snapshot",
+  "all_five_NA_unimputed": true,
+  "orphan_retained_unassigned": true,
+  "source_address_corrections_preserved": true,
+  "effective_audio_seconds_not_estimated": true,
+  "raw_recordings_or_operating_logs_available": false,
+  "raw_record_check_scope": "Only the two known omission events and the orphan; selected existing tables, archive notes and filenames checked; no new external query.",
+  "source_provenance_hashes_verified": [
+    {
+      "path": "data/tables/birds_bats/Sampling_Events.csv",
+      "sha256": "574b2c9eca715adf4f77497dbfc5e8f8c4bc3593bc021c5b829e996899a5d947"
+    },
+    {
+      "path": "results/verification/bird_bat_source_diff_2026-11-26.csv",
+      "sha256": "08f3aae38e0a145e455d2cc9653a7a4e085c7105320f808bb2763d44323278fc"
+    },
+    {
+      "path": "mapping/vegetation/source/proposed_sites.kml",
+      "sha256": "eab71b8c0e2ed235fdd3c798abdd6d658449be2f3f2dde692e56fc502cdc1ef1"
+    },
+    {
+      "path": "mapping/vegetation/tables/vegetation_positions_spatial_checked.csv",
+      "sha256": "d1abd076c8ab013cfa09a97c9fcad80f8192fea308fd771b6118a5642d1e237d"
+    }
+  ],
+  "coordinate_input_hashes": {
+    "Arran_Bird_Bat_Event_Location_Links_2026-11-26.csv": "5e284cd0d5bd82d69f3cd50b851ffb31ab4e9ed760c3879fec3e809f2e9fa89a",
+    "Arran_Bird_Bat_Location_Lookup_2026-11-26.csv": "e3859399d5ab33c3df2dc228ad6f8e00aea3eaa17ae6cc3b35d33d79b9240ca8",
+    "Arran_Bird_Bat_Locations_WGS84.geojson": "7220686afa6940fe8346363a706ed88fd4d1138812a04a4e973b7a28a42e7c07",
+    "README.md": "47359b203890abdc8e77dabc1b98962553167221b8f0a47e2e2a6b622e859558",
+    "build_coordinate_lookup.py": "a18ace88ac308441f1db8b4c3a29c03607aa2b6b95a3c2ca2b5e175e978f87bb",
+    "conversion_audit_including_rejected_old_address.csv": "bfaa36095ded9c77568d0e6ffc5ea33815f20aa8f955243196f849ff9324600c",
+    "provenance.json": "8aa418c9b5ae6ecaaebbb6738acd29bc57af8c0640ba35462c0fd46d37c4ca74",
+    "source_address_corrections.csv": "6cf5b3708de889443a847b1530e6943d2e140918f0afb845ef1b4d7969f91d69"
+  },
+  "passed": true
+}

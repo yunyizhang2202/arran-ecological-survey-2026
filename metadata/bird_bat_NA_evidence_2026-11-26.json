@@ -1,0 +1,26 @@
+{
+  "source_file": "data/raw/birds_bats.xlsx",
+  "source_snapshot": "2026-11-24 19:00",
+  "source_sha256": "8c1644cf855ad6abe7d28c1c286cfda352df36089d083966ce6810d46e086b21",
+  "source_sheet": "README",
+  "read_date": "2026-11-26",
+  "rows": {
+    "30": "Instead of using present/absent we used 1 = present, 0 = absent for each species of bat from the list provided by Guillaume.",
+    "31": "If a recording failed or didn't produce any wav files we listed N/As since we had no data from that period.",
+    "42": "*if using presence / absence data use the OCCURENCE STATUS column !!! "
+  },
+  "general_NA_interpretation": "Recording failed or no WAV files; no data from that period. Not a successful-recording non-detection.",
+  "specific_omission_events": [
+    "SS-BBS-AUBI-E159-2",
+    "SS-BBS-AUBI-M169-1"
+  ],
+  "precedence": "Retain the two earlier explicit entry-omission histories pending specific output/recording evidence. Apply README rule to the other three NA-only events.",
+  "no_new_external_questions": [
+    "General NA meaning",
+    "Known recording windows",
+    "Detection status field",
+    "Threshold settings and absence of per-species manual verification",
+    "Address conversion"
+  ],
+  "effective_recording_effort": "Unknown; no existing WAV/processing/operating log found in the selected repository and supplied handoffs. No effort-rate calculation."
+}
