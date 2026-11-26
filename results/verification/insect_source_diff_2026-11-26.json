@@ -1,0 +1,16 @@
+{
+  "Sampling Events": {
+    "old_rows": 56,
+    "new_rows": 69,
+    "added_rows": 13,
+    "removed_rows": 0,
+    "changed_common_cells": 0
+  },
+  "Associated Occurrences": {
+    "old_rows": 239,
+    "new_rows": 258,
+    "added_rows": 19,
+    "removed_rows": 0,
+    "changed_common_cells": 0
+  }
+}

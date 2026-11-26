@@ -13,8 +13,10 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
-parser.add_argument('--out', type=Path, default=ROOT.parent / 'Arran_Execution_Pack_2026-11-25.zip')
+parser.add_argument('--date',default='2026-11-26',help='Execution delivery date, not the field-survey or raw-workbook date')
+parser.add_argument('--out', type=Path)
 args = parser.parse_args()
+if args.out is None:args.out=ROOT.parent/f'Arran_Execution_Pack_{args.date}.zip'
 paths = [p for p in subprocess.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode().split('\0')
          if p and not p.startswith(('archive/', 'mapping/phase1_working/asset_parts/'))]
 assets = json.loads((ROOT / 'metadata/map_asset_parts.json').read_text())['assets']
@@ -23,8 +25,11 @@ for asset in assets:
     assert hashlib.sha256(path.read_bytes()).hexdigest() == asset['sha256'], asset['path']
     paths.append(asset['path'])
 paths = sorted(set(paths))
-prefix = 'Arran_Execution_2026-11-25/'
+prefix = f'Arran_Execution_{args.date}/'
 manifest = {'base_commit': '5c7e06048225e7dbfa0ea4972a531862744b7fd7',
+            'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT).decode().strip(),
+            'execution_date':args.date,
+            'source_branch':'codex/arran-data-maps-20261125',
             'contents': 'Current source data, analysis outputs, scripts and complete offline QGIS assets',
             'files': []}
 with zipfile.ZipFile(args.out, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
@@ -34,14 +39,16 @@ with zipfile.ZipFile(args.out, 'w', compression=zipfile.ZIP_DEFLATED, compressle
         archive.writestr(prefix + name, data)
     archive.writestr(prefix + 'PACKAGE_MANIFEST.json', json.dumps(manifest, indent=2) + '\n')
     archive.writestr(prefix + 'OPEN_FIRST.txt',
-                     'Arran execution package - 25 November 2026\n\n'
+                     f'Arran execution package - {args.date}\n\n'
                      'Extract the whole folder. Open mapping/phase1_working/Arran_Phase1_Working.qgz.\n'
                      'All rasters are already restored; no network or Python run is required to view maps.\n'
                      'Keep mapping/vegetation/ next to mapping/phase1_working/.\n'
                      'Maps and their dated structural references: mapping/phase1_working/exports/.\n'
+                     'New management/access and nine-method survey maps: mapping/management_and_coverage/exports/.\n'
                      'Descriptive evidence PDF: results/report_evidence/.\n'
-                     'Chinese execution handoff: results/verification/execution_handoff_2026-11-25.md.\n'
-                     'Bird data remain the 24-November complete snapshot plus separately reported 25-November target checks.\n'
+                     f'Chinese execution handoff: results/verification/execution_handoff_{args.date}.md.\n'
+                     'Insect and bird/bat analyses use online values read 26 November; original 24-Nov XLSX files remain unchanged.\n'
+                     'Online extraction is not a full XLSX download. Dates, ranges, row/cell comparisons and hashes are documented.\n'
                      'All habitat boundaries are provisional. Historical imagery and LiDAR do not become 2026 field observations.\n')
 with zipfile.ZipFile(args.out) as archive:
     assert archive.testzip() is None

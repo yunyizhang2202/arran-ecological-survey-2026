@@ -1,3 +1,8 @@
+> Current execution update, 26 November: insect W1–W10 results received;
+> management/access and method-specific survey-location maps are in
+> [mapping/management_and_coverage](mapping/management_and_coverage/README.md).
+> Updated descriptive evidence is dated 26 November; the 25 November PDF is historical.
+
 # Arran ecological survey, 2026
 
 Data, metadata, annotated analysis code and QGIS mapping for the Lochranza
@@ -12,8 +17,9 @@ interpretation](results/current/README.md). This includes all 75 insect sweep
 event definitions, separates the two tables embedded in the bog occurrence
 sheet, applies the confirmed South stream correction in derived fields, and
 uses occurrenceStatus for bird/bat detection summaries. Raw workbooks remain
-unchanged. South woodland insect occurrence rows are absent from the selected
-sources; these event definitions are retained without zero imputation.
+unchanged. Online insect value tables read on 26 November supply all South
+woodland W1–W10 results: 19 rows / quantity 24, including explicit W6 absence.
+The preserved 24 November XLSX remains an older snapshot, not a new download.
 The moth trap-night tables now resolve the documented South date error in
 explicit derived fields, preserving all source dates and the strict raw-date
 screen. North/South recorded catches are 104/23 across one trap-night each.
@@ -112,11 +118,15 @@ validation totals refer to its own dated inputs, not the 24-November data.
   map, boundary, imagery or personal cartographic product is requested or awaited.
   Field point codes support type; polygon extent and mixed-unit dominance remain
   explicit interpretation questions.
-- Bird/bat data use the class SharePoint update of 24 November at 19:00.
+- Bird/bat data now use online values read 26 November, listed modified
+  25 November 20:04; the complete 24 November XLSX remains preserved.
   `SS-BBS-AUBI-E159-2` and `SS-BBS-AUBI-M169-1`, previously confirmed as entry
   omissions, still contain NA. They are not non-detections. The coordinating
-  conversation's 25-November online checks at rows 516/517 and orphan row 360
-  are recorded separately in metadata/bird_bat_target_checks_2026-11-25.json.
+  conversation corrected its 25-November claim: only listing metadata was checked.
+  The present execution separately read those cells on 26 November. All 522
+  occurrence values reconcile; two event-locality spellings changed. See
+  metadata/bird_bat_online_snapshot_2026-11-26.json and the dated source diff.
+  The earlier provenance correction remains in bird_bat_target_checks_2026-11-25.json.
   They do not constitute a complete new workbook download.
 - `SS-BBS-AUBA-E139-1` has one occurrence without a matching Sampling Events
   identifier. See `mapping/vegetation/tables/bird_bat_current_issues.csv`.

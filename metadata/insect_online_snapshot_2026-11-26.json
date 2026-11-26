@@ -1,0 +1,26 @@
+{
+  "retrieved_at": "2026-11-26 Europe/London",
+  "listed_modified_at": "2026-11-25 15:23 Europe/London",
+  "listed_modified_by": "Daniel Allan",
+  "source_url": "https://uoe.sharepoint.com/:x:/r/sites/MscEcoEvoBio/_layouts/15/Doc.aspx?sourcedoc=%7B4AB9C2E0-1C90-47A7-B304-AE0883090697%7D&file=COMBINED%20INSECT%20DATA%20COPY.xlsx&action=default&mobileredirect=true&wdslf=spodoclib-c&wdwpf=doclib-t",
+  "workbook_name": "COMBINED INSECT DATA COPY.xlsx",
+  "acquisition": "Excel online UI Copy on selected A1:AZ400 for each data table, saved as UTF-8 TSV; copied displayed values only",
+  "complete_xlsx_downloaded": false,
+  "scope_limit": "No formulas, formatting, comments, hidden sheets or cells outside selected ranges acquired. README INSECTS copied blank. Retained original 24-Nov XLSX unchanged.",
+  "tables": {
+    "Sampling Events": {
+      "file": "data/raw_snapshots/insect_online_2026-11-26/Sampling_Events.tsv",
+      "sha256": "e2294f5ffa11c0ac038ff74d579058d4b9745f58eac4a32f05fcc7ab62b319b1",
+      "bytes": 11147,
+      "selected_range": "A1:AZ400",
+      "nonempty_data_rows": 69
+    },
+    "Associated Occurrences": {
+      "file": "data/raw_snapshots/insect_online_2026-11-26/Associated_Occurrences.tsv",
+      "sha256": "7e1d845891df5735df7512122f99baf2f20df0e44805159184efdca295cd33e8",
+      "bytes": 31064,
+      "selected_range": "A1:AZ400",
+      "nonempty_data_rows": 258
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "check_date": "2026-11-25",
-  "evidence_origin": "User-supplied handoff from coordinating conversation; online target checks, not a new complete download",
+  "evidence_origin": "Original user handoff claimed online target checks; coordinating Notion handoff read 26-Nov explicitly corrects this: only the 25-Nov listing modification information was observed. Target cell values below are verified only in the preserved 24-Nov local workbook.",
   "workbook_name": "event_ipt_template_v2_example_data (2).xlsx",
   "online_listing_modified_at": "2026-11-25 12:56 Europe/London",
   "online_listing_modified_by": "James Cavanagh",
@@ -12,29 +12,36 @@
       "source_sheet": "Associated Occurrences",
       "source_row": 516,
       "eventID": "SS-BBS-AUBI-E159-2",
-      "online_result": "NA",
-      "interpretation": "Previously confirmed entry omission; never a non-detection"
+      "interpretation": "Previously confirmed entry omission; never a non-detection",
+      "initial_handoff_claim_not_online_verified": "NA",
+      "verified_cell_snapshot": "2026-11-24 local workbook only"
     },
     {
       "source_sheet": "Associated Occurrences",
       "source_row": 517,
       "eventID": "SS-BBS-AUBI-M169-1",
-      "online_result": "NA",
-      "interpretation": "Previously confirmed entry omission; never a non-detection"
+      "interpretation": "Previously confirmed entry omission; never a non-detection",
+      "initial_handoff_claim_not_online_verified": "NA",
+      "verified_cell_snapshot": "2026-11-24 local workbook only"
     },
     {
       "source_sheet": "Associated Occurrences",
       "source_row": 360,
       "eventID": "SS-BBS-AUBA-E139-1",
-      "online_result": "Identifier remains; no match found in Sampling Events",
       "local_taxon": "Nyctalus leisleri",
       "local_occurrenceStatus": 1,
-      "interpretation": "Retain raw occurrence; exclude from event-placement and effort-based analyses"
+      "interpretation": "Retain raw occurrence; exclude from event-placement and effort-based analyses",
+      "initial_handoff_claim_not_online_verified": "Identifier remains; no match found in Sampling Events",
+      "verified_cell_snapshot": "2026-11-24 local workbook only"
     }
   ],
   "complete_new_workbook_downloaded": false,
   "other_cells_verified": false,
   "other_NA_events": "Unknown cause; neither assumed omission nor zero",
   "status_rule": "occurrenceStatus controls detection; positive quantity does not override zero status",
-  "acoustic_quantity_rule": "Not independent animals"
+  "acoustic_quantity_rule": "Not independent animals",
+  "provenance_correction_recorded": "2026-11-26",
+  "correction_source": "Arran Notion handoff ARRAN-DISPATCH-2026-11-25; https://app.notion.com/p/3f7eb78828a5817fb69ccc2c48f08ace",
+  "online_target_cells_verified": false,
+  "follow_up": "Online cell-value tables independently read on 26-Nov from workbook listed modified 25-Nov 20:04; see bird_bat_online_snapshot_2026-11-26.json and results/verification/bird_bat_source_diff_2026-11-26.json. This follow-up does not turn the earlier listing check into a retrospective cell check."
 }

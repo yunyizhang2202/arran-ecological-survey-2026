@@ -9,4 +9,4 @@ SS,AG,9,9,29,9,29,59.0,exact_eligible_records,Strict raw-date/exact-link screen;
 SS,B,14,14,33,14,33,85.0,exact_eligible_records,Strict raw-date/exact-link screen; moth totals use moth_event_summary.csv
 SS,MT,1,1,11,0,0,,source_rows_excluded_by_strict_screen,Strict raw-date/exact-link screen; moth totals use moth_event_summary.csv
 SS,S,6,6,18,5,16,33.0,exact_eligible_records,Strict raw-date/exact-link screen; moth totals use moth_event_summary.csv
-SS,W,10,0,0,0,0,,missing_occurrence_rows_not_zero,Strict raw-date/exact-link screen; moth totals use moth_event_summary.csv
+SS,W,10,10,19,10,19,24.0,exact_eligible_records,Strict raw-date/exact-link screen; moth totals use moth_event_summary.csv

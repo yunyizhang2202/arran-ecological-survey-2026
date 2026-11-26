@@ -1,0 +1,26 @@
+{
+  "retrieved_at": "2026-11-26 Europe/London",
+  "listed_modified_at": "2026-11-25 20:04 Europe/London",
+  "listed_modified_by": "James Cavanagh",
+  "source_url": "https://uoe.sharepoint.com/:x:/r/sites/MscEcoEvoBio/_layouts/15/Doc.aspx?sourcedoc=%7B36697B64-67C9-42F2-A049-6C25A72E2FB1%7D&file=event_ipt_template_v2_example_data%20(2).xlsx&action=default&mobileredirect=true&wdslf=spodoclib-c&wdwpf=doclib-t",
+  "workbook_name": "event_ipt_template_v2_example_data (2).xlsx",
+  "acquisition": "Excel online UI selected-range Copy saved as UTF-8 TSV. Displayed cell values only.",
+  "complete_xlsx_downloaded": false,
+  "scope_limit": "Not a full XLSX; formulas, formatting, comments and cells outside selected ranges not acquired. Original 24-Nov XLSX preserved.",
+  "tables": {
+    "Sampling Events": {
+      "file": "data/raw_snapshots/bird_bat_online_2026-11-26/Sampling_Events.tsv",
+      "sha256": "83b79fa65ab7bf4014f835336a78bee1752710f4a23cdb2f3f4d7c59b54d894d",
+      "bytes": 15371,
+      "selected_range": "A1:AZ200",
+      "nonempty_data_rows": 73
+    },
+    "Associated Occurrences": {
+      "file": "data/raw_snapshots/bird_bat_online_2026-11-26/Associated_Occurrences.tsv",
+      "sha256": "017180871b6134d011b93780230a6596ece9ffb207ffa26f7a6155d034e0924c",
+      "bytes": 96118,
+      "selected_range": "A1:AZ1000",
+      "nonempty_data_rows": 522
+    }
+  }
+}

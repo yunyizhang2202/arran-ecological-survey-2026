@@ -1,0 +1,259 @@
+eventID	occurrenceID	basisOfRecord	eventDate	commonName	scientificName	occurrenceStatus	organismQuantity	organismQuantityType	taxonRank	kingdom	countryCode	decimalLatitude	decimalLongitude
+NS-INS-MT-149	NS-INS-MT-149-1	HumanObservation	2026-09-14		Athetis hospes	present	2	individual	species	animalia	SCT		
+	NS-INS-MT-149-2	HumanObservation	2026-09-14		Celypha lacunana	present	2	individual	species	animalia	SCT		
+	NS-INS-MT-149-3	HumanObservation	2026-09-14		Halyzia sedecimguttata	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-4	HumanObservation	2026-09-14		Phiaris palustrana	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-5	HumanObservation	2026-09-14		Anchoscelis lunosa	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-6	HumanObservation	2026-09-14		Phlogophora meticulosa	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-7	HumanObservation	2026-09-14		Noctua pronuba	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-8	HumanObservation	2026-09-14		Eugnorisma glareosa	present	5	individual	species	animalia	SCT		
+	NS-INS-MT-149-9	HumanObservation	2026-09-14		Aporophyla nigra	present	2	individual	species	animalia	SCT		
+	NS-INS-MT-149-10	HumanObservation	2026-09-14		Gortyna flavago	present	7	individual	species	animalia	SCT		
+	NS-INS-MT-149-11	HumanObservation	2026-09-14		Xestia xanthographa	present	14	individual	species	animalia	SCT		
+	NS-INS-MT-149-12	HumanObservation	2026-09-14		Forficula auricularia	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-13	HumanObservation	2026-09-14		Pedicia rivosa	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-14	HumanObservation	2026-09-14		Colostygia pectinataria	present	3	individual	species	animalia	SCT		
+	NS-INS-MT-149-15	HumanObservation	2026-09-14		Athalia rosae	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-16	HumanObservation	2026-09-14		Trichoptera	present	3	individual	order	animalia	SCT		
+	NS-INS-MT-149-17	HumanObservation	2026-09-14		Arachnida	present	2	individual	class	animalia	SCT		
+	NS-INS-MT-149-18	HumanObservation	2026-09-14		Valenzuela burmeisteri 	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-19	HumanObservation	2026-09-14		Rivula sericealis	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-20	HumanObservation	2026-09-14		Netelia	present	2	individual	genus	animalia	SCT		
+	NS-INS-MT-149-21	HumanObservation	2026-09-14		Chloroclysta siterata	present	2	individual	species	animalia	SCT		
+	NS-INS-MT-149-22	HumanObservation	2026-09-14		Limoniidae	present	1	individual	family	animalia	SCT		
+	NS-INS-MT-149-23	HumanObservation	2026-09-14		Xestia c-nigrum	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-24	HumanObservation	2026-09-14		Denticucullus pygmina	present	1	individual	species	animalia	SCT		
+	NS-INS-MT-149-25	HumanObservation	2026-09-14		Nicrophorus investigator	present	6	individual	species	animalia	SCT		
+	NS-INS-MT-149-26	HumanObservation	2026-09-14		Tipulidae	present	33	individual	family	animalia	SCT		
+	NS-INS-MT-149-27	HumanObservation	2026-09-14		Diptera	present	8	individual	order	animalia	SCT		
+SS-INS-MT-149	SS-INS-MT-149-1	HumanObservation	2026-09-15		Ennomos alniaria	present	1	individual	species	animalia	SCT		
+	SS-INS-MT-149-2	HumanObservation	2026-09-16		Denticucullus pygmina	present	5	individual	species	animalia	SCT		
+	SS-INS-MT-149-3	HumanObservation	2026-09-17		Photedes minima	present	1	individual	species	animalia	SCT		
+	SS-INS-MT-149-4	HumanObservation	2026-09-18		Xestia xanthographa	present	7	individual	species	animalia	SCT		
+	SS-INS-MT-149-5	HumanObservation	2026-09-19		Noctua comes	present	1	individual	species	animalia	SCT		
+	SS-INS-MT-149-6	HumanObservation	2026-09-20		Aporophyla nigra	present	2	individual	species	animalia	SCT		
+	SS-INS-MT-149-7	HumanObservation	2026-09-21		Colostygia pectinataria	present	2	individual	species	animalia	SCT		
+	SS-INS-MT-149-8	HumanObservation	2026-09-22		Dysstroma truncata truncata	present	1	individual	species	animalia	SCT		
+	SS-INS-MT-149-9	HumanObservation	2026-09-23		Agonopterix yeatiana	present	1	individual	species	animalia	SCT		
+	SS-INS-MT-149-10	HumanObservation	2026-09-24		Acleris aspersana	present	1	individual	species	animalia	SCT		
+	SS-INS-MT-149-11	HumanObservation	2026-09-25		Tipulidae	present	1	individual	family	animalia	SCT		
+NS-INS-SN-149-H1	NS-INS-SN-149-H1-1	HumanObservation	2026-09-14		Ixodida	present	3	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H1-2	HumanObservation	2026-09-14		Diptera	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H1-3	HumanObservation	2026-09-14		Coleoptera	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H1-4	HumanObservation	2026-09-14		Lochmaea suturalis	present	1	individuals	species	Animalia	SCT		
+NS-INS-SN-149-H2	NS-INS-SN-149-H2-1	HumanObservation	2026-09-14		Tetranychidae	present	1	individuals	family	Animalia	SCT		
+	NS-INS-SN-149-H2-2	HumanObservation	2026-09-14		Stygnocoris sabulosus	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-H2-3	HumanObservation	2026-09-14		Diptera	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H2-4	HumanObservation	2026-09-14		Arachnida	present	1	individuals	order	Animalia	SCT		
+NS-INS-SN-149-H3	NS-INS-SN-149-H3-1	HumanObservation	2026-09-14		Ixodida	present	3	individuals	order	Animalia	SCT		
+NS-INS-SN-149-H4	NS-INS-SN-149-H4-1	HumanObservation	2026-09-14		Ixodida	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H4-2	HumanObservation	2026-09-14		Diptera	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H4-3	HumanObservation	2026-09-14		Lochmaea suturalis	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-H4-4	HumanObservation	2026-09-14		Nabis ericetorum	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-H4-5	HumanObservation	2026-09-14		Gymnoscelis rufifasciata	present	1	individuals	species	Animalia	SCT		
+NS-INS-SN-149-H5	NS-INS-SN-149-H5-1	HumanObservation	2026-09-14		Diptera	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H5-2	HumanObservation	2026-09-14		Lochmaea suturalis	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-H5-3	HumanObservation	2026-09-14		Orthotylus ericetorum	present	3	individuals	species	Animalia	SCT		
+NS-INS-SN-149-H6	NS-INS-SN-149-H6-1	HumanObservation	2026-09-14		Ixodida	present	2	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H6-2	HumanObservation	2026-09-14		Arachnida	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H6-3	HumanObservation	2026-09-14		Lochmaea suturalis	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-H6-4	HumanObservation	2026-09-14		Chrysomelidae alticini	present	1	individuals	tribe	Animalia	SCT		
+	NS-INS-SN-149-H6-5	HumanObservation	2026-09-14		Xestia agathina	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-H6-6	HumanObservation	2026-09-14		Luctridae	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H6-7	HumanObservation	2026-09-14		Orthotylus ericetorum	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-H6-8	HumanObservation	2026-09-14		Lepidoptera	present	1	individuals	order	Animalia	SCT		
+NS-INS-SN-149-H7	NS-INS-SN-149-H7-1	HumanObservation	2026-09-14		Diptera	present	2	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H7-2	HumanObservation	2026-09-14		Arachnida	present	2	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-H7-3	HumanObservation	2026-09-14		Lochmaea suturalis	present	2	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-H7-4	HumanObservation	2026-09-14		Eupithecia centaureata	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-H7-5	HumanObservation	2026-09-14		Cicadellidae	present	1	individuals	family	Animalia	SCT		
+	NS-INS-SN-149-H7-6	HumanObservation	2026-09-14		Orthotylus ericetorum	present	1	individuals	species	Animalia	SCT		
+NS-INS-SN-149-BG1	NS-INS-SN-149-Bog1-1	HumanObservation	2026-09-14		Ixodida	present	2	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-Bog1-2	HumanObservation	2026-09-14		Diptera	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-Bog1-3	HumanObservation	2026-09-14		Tipulidae	present	1	individuals	family	Animalia	SCT		
+	NS-INS-SN-149-Bog1-4	HumanObservation	2026-09-14		Macrothylacia rubi	present	3	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-Bog1-5	HumanObservation	2026-09-14		Lochmaea suturalis	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-Bog1-6	HumanObservation	2026-09-14		Tetranychidae	present	1	individuals	family	Animalia	SCT		
+	NS-INS-SN-149-Bog1-7	HumanObservation	2026-09-14		Cicadellidae	present	2	individuals	family	Animalia	SCT		
+NS-INS-SN-149-W1	NS-INS-SN-149-W1-1	HumanObservation	2026-09-14		Diptera	present	8	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-W1-2	HumanObservation	2026-09-14		Arachnida	present	1	individuals	order	Animalia	SCT		
+NS-INS-SN-149-W2	NS-INS-SN-149-W2-1	HumanObservation	2026-09-14		Diptera	present	12	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-W2-2	HumanObservation	2026-09-14		Arachnida	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-W2-3	HumanObservation	2026-09-14		Hemiptera	present	3	individuals	order	Animalia	SCT		
+NS-INS-SN-149-W3	NS-INS-SN-149-W3-1	HumanObservation	2026-09-14		Diptera	present	7	individuals	order	Animalia	SCT		
+NS-INS-SN-149-B1	NS-INS-SN-149-B1-1	HumanObservation	2026-09-14		Ixodida	present	5	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B1-2	HumanObservation	2026-09-14		Scatopse notata	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-B1-3	HumanObservation	2026-09-14		Araneae	present	3	individuals	order	Animalia	SCT		
+NS-INS-SN-149-B2	NS-INS-SN-149-B2-1	HumanObservation	2026-09-14		Ixodida	present	9	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B2-2	HumanObservation	2026-09-14		Hymenoptera	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B2-3	HumanObservation	2026-09-14		Scatopse notata	present	1	individuals	species	Animalia	SCT		
+NS-INS-SN-149-B3	NS-INS-SN-149-B3-1	HumanObservation	2026-09-14		Ixodida	present	3	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B3-2	HumanObservation	2026-09-14		Scatopse notata	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-B3-3	HumanObservation	2026-09-14		Collembola	present	2	individuals	class	Animalia	SCT		
+NS-INS-SN-149-B4	NS-INS-SN-149-B4-1	HumanObservation	2026-09-14		Ixodida	present	11	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B4-2	HumanObservation	2026-09-14		Araneae	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B4-3	HumanObservation	2026-09-14		Scatopse notata	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-B4-4	HumanObservation	2026-09-14		Psychodidae	present	1	individuals	family	Animalia	SCT		
+NS-INS-SN-149-B5	NS-INS-SN-149-B5-1	HumanObservation	2026-09-14		Ixodida	present	9	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B5-2	HumanObservation	2026-09-14		Scatopse notata	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-B5-3	HumanObservation	2026-09-14		Araneae	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B5-4	HumanObservation	2026-09-14		Formicidae	present	1	individuals	family	Animalia	SCT		
+NS-INS-SN-149-B6	NS-INS-SN-149-B6-1	HumanObservation	2026-09-14		Ixodida	present	5	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B6-2	HumanObservation	2026-09-14		Aphididae	present	1	individuals	family	Animalia	SCT		
+	NS-INS-SN-149-B6-3	HumanObservation	2026-09-14		Collembola	present	2	individuals	class	Animalia	SCT		
+NS-INS-SN-149-B7	NS-INS-SN-149-B7-1	HumanObservation	2026-09-14		Ixodida	present	4	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B7-2	HumanObservation	2026-09-14		Culicidae	present	1	individuals	family	Animalia	SCT		
+	NS-INS-SN-149-B7-3	HumanObservation	2026-09-14		Tipulidae	present	1	individuals	family	Animalia	SCT		
+NS-INS-SN-149-B8	NS-INS-SN-149-B8-1	HumanObservation	2026-09-14		Ixodida	present	7	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B8-2	HumanObservation	2026-09-14		Gelis	present	1	individuals	genus	Animalia	SCT		
+NS-INS-SN-149-B9	NS-INS-SN-149-B9-1	HumanObservation	2026-09-14		Ixodida	present	8	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B9-2	HumanObservation	2026-09-14		Mesembrina meridiana	present	1	individuals	species	Animalia	SCT		
+	NS-INS-SN-149-B9-3	HumanObservation	2026-09-14		Araneae	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B9-4	HumanObservation	2026-09-14		Hymenoptera	present	2	individuals	order	Animalia	SCT		
+NS-INS-SN-149-B10	NS-INS-SN-149-B10-1	HumanObservation	2026-09-14		Ixodida	present	2	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B10-2	HumanObservation	2026-09-14		Gelis	present	1	individuals	genus	Animalia	SCT		
+	NS-INS-SN-149-B10-3	HumanObservation	2026-09-14		Sepsis	present	1	individuals	genus	Animalia	SCT		
+NS-INS-SN-149-B11	NS-INS-SN-149-B11-1	HumanObservation	2026-09-14		Ixodida	present	6	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B11-2	HumanObservation	2026-09-14		Araneae	present	2	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B11-3	HumanObservation	2026-09-14		Hymenoptera	present	1	individuals	order	Animalia	SCT		
+NS-INS-SN-149-B12	NS-INS-SN-149-B12-1	HumanObservation	2026-09-14		Ixodida	present	9	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B12-2	HumanObservation	2026-09-14		Collembola	present	1	individuals	class	Animalia	SCT		
+NS-INS-SN-149-B13	NS-INS-SN-149-B13-1	HumanObservation	2026-09-14		Ixodida	present	10	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B13-2	HumanObservation	2026-09-14		Aphididae	present	2	individuals	family	Animalia	SCT		
+	NS-INS-SN-149-B13-3	HumanObservation	2026-09-14		Araneae	present	1	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B13-4	HumanObservation	2026-09-14		Collembola	present	3	individuals	class	Animalia	SCT		
+NS-INS-SN-149-B14	NS-INS-SN-149-B14-1	HumanObservation	2026-09-14		Ixodida	present	8	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B14-2	HumanObservation	2026-09-14		Aphididae	present	1	individuals	family	Animalia	SCT		
+NS-INS-SN-149-B15	NS-INS-SN-149-B15-1	HumanObservation	2026-09-14		Ixodida	present	9	individuals	order	Animalia	SCT		
+	NS-INS-SN-149-B15-2	HumanObservation	2026-09-14		Neophilaenus	present	1	individuals	genus	Animalia	SCT		
+	NS-INS-SN-149-B15-3	HumanObservation	2026-09-14		Araneae	present	1	individuals	order	Animalia	SCT		
+SS-INS-SN-159-B1	SS-INS-SN-159-B1-1	HumanObservation	2026-09-15		Ixodida	present	12	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B1-2	HumanObservation	2026-09-15		Culicidae	present	1	individuals	family	Animalia	SCT		
+SS-INS-SN-159-B2	SS-INS-SN-159-B2-1	HumanObservation	2026-09-15		Ixodida	present	5	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B2-2	HumanObservation	2026-09-15		Miridae	present	1	individuals	family	Animalia	SCT		
+SS-INS-SN-159-B3	SS-INS-SN-159-B3-1	HumanObservation	2026-09-15		Ixodida	present	3	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B3-2	HumanObservation	2026-09-15		Syrphidae	present	1	individuals	family	Animalia	SCT		
+SS-INS-SN-159-B4	SS-INS-SN-159-B4-1	HumanObservation	2026-09-15		Ixodida	present	5	individuals	order	Animalia	SCT		
+SS-INS-SN-159-B5	SS-INS-SN-159-B5-1	HumanObservation	2026-09-15		Ixodida	present	7	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B5-2	HumanObservation	2026-09-15		Culicidae	present	1	individuals	family	Animalia	SCT		
+SS-INS-SN-159-B6	SS-INS-SN-159-B6-1	HumanObservation	2026-09-15		Ixodida	present	4	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B6-2	HumanObservation	2026-09-15		Mesembrina meridiana	present	1	individuals	species	Animalia	SCT		
+	SS-INS-SN-159-B6-3	HumanObservation	2026-09-15		Araneae	present	1	individuals	order	Animalia	SCT		
+SS-INS-SN-159-B7	SS-INS-SN-159-B7-1	HumanObservation	2026-09-15		Ixodida	present	9	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B7-2	HumanObservation	2026-09-15		Braconidae	present	1	individuals	family	Animalia	SCT		
+	SS-INS-SN-159-B7-3	HumanObservation	2026-09-15		Araneae	present	2	individuals	order	Animalia	SCT		
+SS-INS-SN-159-B8	SS-INS-SN-159-B8-1	HumanObservation	2026-09-15		Ixodida	present	5	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B8-2	HumanObservation	2026-09-15		Psocodea	present	1	individuals	order	Animalia	SCT		
+SS-INS-SN-159-B9	SS-INS-SN-159-B9-1	HumanObservation	2026-09-15		Ixodida	present	8	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B9-2	HumanObservation	2026-09-15		Hymenoptera	present	1	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B9-3	HumanObservation	2026-09-15		Collembola	present	1	individuals	class	Animalia	SCT		
+	SS-INS-SN-159-B9-4	HumanObservation	2026-09-15		Formicidae	present	1	individuals	family	Animalia	SCT		
+SS-INS-SN-159-B10	SS-INS-SN-159-B10-1	HumanObservation	2026-09-15		Ixodida	present	2	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B10-2	HumanObservation	2026-09-15		Formicidae	present	1	individuals	family	Animalia	SCT		
+	SS-INS-SN-159-B10-3	HumanObservation	2026-09-15		Collembola	present	1	individuals	class	Animalia	SCT		
+SS-INS-SN-159-B11	SS-INS-SN-159-B11-1	HumanObservation	2026-09-15		Ixodida	present	1	individuals	order	Animalia	SCT		
+SS-INS-SN-159-B12	SS-INS-SN-159-B12-1	HumanObservation	2026-09-15		Ixodida	present	1	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B12-2	HumanObservation	2026-09-15		Formicidae	present	1	individuals	family	Animalia	SCT		
+SS-INS-SN-159-B13	SS-INS-SN-159-B13-1	HumanObservation	2026-09-15		Ixodida	present	2	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B13-2	HumanObservation	2026-09-15		Araneae	present	1	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B13-3	HumanObservation	2026-09-15		Coleoptera	present	1	individuals	order	Animalia	SCT		
+SS-INS-SN-159-B14	SS-INS-SN-159-B14-1	HumanObservation	2026-09-15		Ixodida	present	1	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B14-2	HumanObservation	2026-09-15		Lepidoptera	present	1	individuals	order	Animalia	SCT		
+	SS-INS-SN-159-B14-3	HumanObservation	2026-09-15		Coleoptera	present	1	individuals	order	Animalia	SCT		
+NS-INS-SN-149-AG1	NS-INS-SN-149-AG1-1	HumanObservation	2026-09-14	harvestman	Opiliones	present	1	individuals	order	Animalia	SCT	55.706033	-5.278633
+	NS-INS-SN-149-AG1-2	HumanObservation	2026-09-14	tick	Ixodida	present	3	individuals	order	Animalia	SCT	55.706033	-5.278633
+	NS-INS-SN-149-AG1-3	HumanObservation	2026-09-14	spider	Aranae	present	1	individuals	order	Animalia	SCT	55.706033	-5.278633
+	NS-INS-SN-149-AG1-4	HumanObservation	2026-09-14	leafhopper	Cicadellidae	present	1	individuals	family	Animalia	SCT	55.706033	-5.278633
+	NS-INS-SN-149-AG1-5	HumanObservation	2026-09-14	fly	Diptera	present	2	individuals	order	Animalia	SCT	55.706033	-5.278633
+	NS-INS-SN-149-AG1-6	HumanObservation	2026-09-14	moth (larvae)	Lepidoptera	present	1	individuals	order	Animalia	SCT	55.706033	-5.278633
+NS-INS-SN-149-AG2	NS-INS-SN-149-AG2-1	HumanObservation	2026-09-14	spider	Aranae	present	2	individuals	order	Animalia	SCT	55.706	-5.27835
+	NS-INS-SN-149-AG2-2	HumanObservation	2026-09-14	fly	Diptera	present	1	individuals	order	Animalia	SCT	55.706	-5.27835
+	NS-INS-SN-149-AG2-3	HumanObservation	2026-09-14	tick	Ixodida	present	4	individuals	order	Animalia	SCT	55.706	-5.27835
+NS-INS-SN-149-AG3	NS-INS-SN-149-AG3-1	HumanObservation	2026-09-14	moth (larvae)	Lepidoptera	present	3	individuals	order	Animalia	SCT	55.7059	-5.278017
+	NS-INS-SN-149-AG3-2	HumanObservation	2026-09-14	fly	Diptera	present	5	individuals	order	Animalia	SCT	55.7059	-5.278017
+	NS-INS-SN-149-AG3-3	HumanObservation	2026-09-14	spider	Aranae	present	2	individuals	order	Animalia	SCT	55.7059	-5.278017
+	NS-INS-SN-149-AG3-4	HumanObservation	2026-09-14	tick	Ixodida	present	3	individuals	order	Animalia	SCT	55.7059	-5.278017
+NS-INS-SN-149-AG4	NS-INS-SN-149-AG4-1	HumanObservation	2026-09-14	beetle	Coleoptera 	present	1	individuals	order	Animalia	SCT	55.705833	-5.277717
+	NS-INS-SN-149-AG4-2	HumanObservation	2026-09-14	tick	Ixodida	present	1	individuals	order	Animalia	SCT	55.705833	-5.277717
+NS-INS-SN-149-AG5	NS-INS-SN-149-AG5-1	HumanObservation	2026-09-14	leafhopper	Hemiptera	present	2	individuals	order	Animalia	SCT	55.7057	-5.277533
+	NS-INS-SN-149-AG5-2	HumanObservation	2026-09-14	fly	Diptera	present	4	individuals	order	Animalia	SCT	55.7057	-5.277533
+NS-INS-SN-149-AG6	NS-INS-SN-149-AG6-1	HumanObservation	2026-09-14	true bug	Hemiptera	present	1	individuals	order	Animalia	SCT	55.705567	-5.2772
+	NS-INS-SN-149-AG6-2	HumanObservation	2026-09-14	spider	Aranae	present	1	individuals	order	Animalia	SCT	55.705567	-5.2772
+NS-INS-SN-149-AG7	NS-INS-SN-149-AG7-1	HumanObservation	2026-09-14	leafhopper	Cicadellidae	present	4	individuals	family	Animalia	SCT	55.705433	-5.27715
+	NS-INS-SN-149-AG7-2	HumanObservation	2026-09-14	moth (larvae)	Lepidoptera	present	3	individuals	order	Animalia	SCT	55.705433	-5.27715
+	NS-INS-SN-149-AG7-3	HumanObservation	2026-09-14	fly	Diptera	present	3	individuals	order	Animalia	SCT	55.705433	-5.27715
+	NS-INS-SN-149-AG7-4	HumanObservation	2026-09-14	tick	Ixodida	present	2	individuals	order	Animalia	SCT	55.705433	-5.27715
+	NS-INS-SN-149-AG7-5	HumanObservation	2026-09-14	moth (larvae)	Hemiptera	present	2	individuals	order	Animalia	SCT	55.705433	-5.27715
+NS-INS-SN-149-AG8	NS-INS-SN-149-AG8-1	HumanObservation	2026-09-14	leafhopper	Cicadellidae	present	3	individuals	family	Animalia	SCT	55.705383	-5.277283
+	NS-INS-SN-149-AG8-2	HumanObservation	2026-09-14	fly	Diptera	present	2	individuals	order	Animalia	SCT	55.705383	-5.277283
+	NS-INS-SN-149-AG8-3	HumanObservation	2026-09-14	tick	Ixodida	present	5	individuals	order	Animalia	SCT	55.705383	-5.277283
+NS-INS-SN-149-AG9	NS-INS-SN-149-AG9-1	HumanObservation	2026-09-14	leafhopper	Hemiptera	present	1	individuals	family	Animalia	SCT	55.705217	-5.27705
+	NS-INS-SN-149-AG9-2	HumanObservation	2026-09-14	tick	Ixodida	present	4	individuals	order	Animalia	SCT	55.705217	-5.27705
+NS-INS-SN-149-AG10	NS-INS-SN-149-AG10-1	HumanObservation	2026-09-14	leafhopper	Hemiptera	present	4	individuals	family	Animalia	SCT	55.705083	-5.276767
+	NS-INS-SN-149-AG10-2	HumanObservation	2026-09-14	fly	Diptera	present	3	individuals	order	Animalia	SCT	55.705083	-5.276767
+SS-INS-SN-159-AG1	SS-INS-SN-159-AG1-1	HumanObservation	2026-09-15	plant bug	Miridae	present	3	individuals	family	Animalia	SCT	55.697517	-5.284417
+SS-INS-SN-159-AG2	SS-INS-SN-159-AG2-1	HumanObservation	2026-09-15	fly	Diptera	present	1	individuals	order	Animalia	SCT	55.69725	-5.284567
+	SS-INS-SN-159-AG2-2	HumanObservation	2026-09-15	plant bug	Miridae	present	6	individuals	family	Animalia	SCT	55.69725	-5.284567
+	SS-INS-SN-159-AG2-3	HumanObservation	2026-09-15	tick	Ixodida	present	2	individuals	order	Animalia	SCT	55.69725	-5.284567
+	SS-INS-SN-159-AG2-4	HumanObservation	2026-09-15	leafhopper	Cicadellidae	present	1	individuals	family	Animalia	SCT	55.69725	-5.284567
+SS-INS-SN-159-AG3	SS-INS-SN-159-AG3-1	HumanObservation	2026-09-15	spider	Aranae	present	1	individuals	order	Animalia	SCT	55.697483	-5.2861
+	SS-INS-SN-159-AG3-2	HumanObservation	2026-09-15	fly	Diptera	present	2	individuals	order	Animalia	SCT	55.697483	-5.2861
+SS-INS-SN-159-AG4	SS-INS-SN-159-AG4-1	HumanObservation	2026-09-15	moth (larvae)	Lepidoptera	present	1	individuals	order	Animalia	SCT	55.698	-5.286483
+	SS-INS-SN-159-AG4-2	HumanObservation	2026-09-15	fly	Diptera	present	1	individuals	order	Animalia	SCT	55.698	-5.286483
+	SS-INS-SN-159-AG4-3	HumanObservation	2026-09-15	delphacid	Delphacidae	present	1	individuals	family	Animalia	SCT	55.698	-5.286483
+	SS-INS-SN-159-AG4-4	HumanObservation	2026-09-15	fly	Diptera	present	2	individuals	order	Animalia	SCT	55.698	-5.286483
+SS-INS-SN-159-AG5	SS-INS-SN-159-AG5-1	HumanObservation	2026-09-15	fly	Diptera	present	6	individuals	order	Animalia	SCT	55.698183	-5.286567
+	SS-INS-SN-159-AG5-2	HumanObservation	2026-09-15	leafhopper	Cicadellidae	present	1	individuals	family	Animalia	SCT	55.698183	-5.286567
+	SS-INS-SN-159-AG5-3	HumanObservation	2026-09-15	moth (larvae)	Lepidoptera	present	1	individuals	order	Animalia	SCT	55.698183	-5.286567
+	SS-INS-SN-159-AG5-4	HumanObservation	2026-09-15	midge (larvae)	Chironomidae	present	1	individuals	family	Animalia	SCT	55.698183	-5.286567
+SS-INS-SN-159-AG6	SS-INS-SN-159-AG6-1	HumanObservation	2026-09-15	delphacid	Delphacidae	present	2	individuals	family	Animalia	SCT	55.698233	-5.286817
+	SS-INS-SN-159-AG6-2	HumanObservation	2026-09-15	leafhopper	Cicadellidae	present	2	individuals	family	Animalia	SCT	55.698233	-5.286817
+	SS-INS-SN-159-AG6-3	HumanObservation	2026-09-15	tick	Ixodida	present	1	individuals	order	Animalia	SCT	55.698233	-5.286817
+	SS-INS-SN-159-AG6-4	HumanObservation	2026-09-15	spider	Aranae	present	2	individuals	order	Animalia	SCT	55.698233	-5.286817
+	SS-INS-SN-159-AG6-5	HumanObservation	2026-09-15	fly	Diptera	present	1	individuals	order	Animalia	SCT	55.698233	-5.286817
+	SS-INS-SN-159-AG6-6	HumanObservation	2026-09-15	moth (larvae)	Lepidoptera	present	1	individuals	order	Animalia	SCT	55.698233	-5.286817
+SS-INS-SN-159-AG7	SS-INS-SN-159-AG7-1	HumanObservation	2026-09-15	fly	Diptera	present	1	individuals	order	Animalia	SCT	55.69835	-5.28705
+	SS-INS-SN-159-AG7-2	HumanObservation	2026-09-15	tick	Ixodida	present	5	individuals	order	Animalia	SCT	55.69835	-5.28705
+SS-INS-SN-159-AG8	SS-INS-SN-159-AG8-1	HumanObservation	2026-09-15	leafhopper	Cicadellidae	present	1	individuals	family	Animalia	SCT	55.69845	-5.2871
+	SS-INS-SN-159-AG8-2	HumanObservation	2026-09-15	fly	Diptera	present	3	individuals	order	Animalia	SCT	55.69845	-5.2871
+	SS-INS-SN-159-AG8-3	HumanObservation	2026-09-15	moth (larvae)	Lepidoptera	present	1	individuals	order	Animalia	SCT	55.69845	-5.2871
+SS-INS-SN-159-AG9	SS-INS-SN-159-AG9-1	HumanObservation	2026-09-15	spider	Aranae	present	2	individuals	order	Animalia	SCT	55.698583	-5.287383
+	SS-INS-SN-159-AG9-2	HumanObservation	2026-09-15	tick	Ixodida	present	5	individuals	order	Animalia	SCT	55.698583	-5.287383
+	SS-INS-SN-159-AG9-3	HumanObservation	2026-09-15	leafhopper	Cicadellidae	present	2	individuals	family	Animalia	SCT	55.698583	-5.287383
+SS-INS-SN-159-S1	SS-INS-SN-159-S1-1	HumanObservation	2026-09-15	tick	Ixodida	present	8	individuals	order	Animalia	SCT	55.699	-5.285
+	SS-INS-SN-159-S1-2	HumanObservation	2026-09-15	beetle (larvae)	Coleoptera	present	1	individuals	order	Animalia	SCT	55.699	-5.285
+SS-INS-SN-159-S2	SS-INS-SN-159-S2-2	HumanObservation	2026-09-15	tick	Ixodida	present	5	individuals	order	Animalia	SCT	55.698617	-5.285033
+	SS-INS-SN-159-S2-2	HumanObservation	2026-09-15	fly (ensign fly)	Sepsidae	present	1	individuals	family	Animalia	SCT	55.698617	-5.285033
+SS-INS-SN-159-S3	SS-INS-SN-159-S3-1	HumanObservation	2026-09-15	fly (ensign fly)	Tipulidae	present	1	individuals	family	Animalia	SCT	55.698183	-5.2849
+	SS-INS-SN-159-S3-2	HumanObservation	2026-09-15	fly (ensign fly)	Sepsidae	present	1	individuals	family	Animalia	SCT	55.698183	-5.2849
+SS-INS-SN-159-S4	SS-INS-SN-159-S4-1	HumanObservation	2026-09-15	leafhopper	Cicadellidae	present	1	individuals	family	Animalia	SCT	55.69725	-5.284517
+	SS-INS-SN-159-S4-2	HumanObservation	2026-09-15	rove beetle 	Staphylinidae	present	1	individuals	family	Animalia	SCT	55.69725	-5.284517
+	SS-INS-SN-159-S4-3	HumanObservation	2026-09-15	lacewing	Neuroptera	present	1	individuals	order	Animalia	SCT	55.69725	-5.284517
+	SS-INS-SN-159-S4-4	HumanObservation	2026-09-15	tick	Ixodida	present	4	individuals	order	Animalia	SCT	55.69725	-5.284517
+SS-INS-SN-159-S5	SS-INS-SN-159-S5-1	HumanObservation	2026-09-15	spider	Aranae	present	1	individuals	order	Animalia	SCT	55.697217	-5.28495
+	SS-INS-SN-159-S5-2	HumanObservation	2026-09-15	plant bug	Miridae	present	1	individuals	family	Animalia	SCT	55.697217	-5.28495
+	SS-INS-SN-159-S5-3	HumanObservation	2026-09-15	delphacid	Delphacidae	present	2	individuals	family	Animalia	SCT	55.697217	-5.28495
+	SS-INS-SN-159-S5-4	HumanObservation	2026-09-15	fly (ensign fly)	Sepsidae	present	1	individuals	family	Animalia	SCT	55.697217	-5.28495
+	SS-INS-SN-159-S5-5	HumanObservation	2026-09-15	beetle	Coleoptera	present	1	individuals	order	Animalia	SCT	55.697217	-5.28495
+	SS-INS-SN-159-S5-6	HumanObservation	2026-09-15	tick	Ixodida	present	2	individuals	order	Animalia	SCT	55.697217	-5.28495
+SS-INS-SN-159-S6	SS-INS-SN-159-S6-1	HumanObservation	2026-09-15	tick	Ixodida	present	3	individuals	order	Animalia	SCT	55.69735	-5.2858
+	SS-INS-SN-159-S6-2	HumanObservation	2026-09-15	spider	Aranae	present	4	individuals	order	Animalia	SCT	55.69735	-5.2858
+SS-INS-SN-159-W1	SS-INS-SN-159-W1-1	HumanObservation	2026-09-15	hawthorn shield bug	Acanthosoma haemorrhoidale	present	1	individuals	species	Animalia	SCT	55.69948	-5.284802
+	SS-INS-SN-159-W1-2	HumanObservation	2026-09-15	spider	Aranae	present	1	individuals	order	Animalia	SCT	55.69948	-5.284802
+	SS-INS-SN-159-W1-3	HumanObservation	2026-09-15	fly	Diptera	present	1	individuals	order	Animalia	SCT	55.69948	-5.284802
+SS-INS-SN-159-W2	SS-INS-SN-159-W2-1	HumanObservation	2026-09-15	hawthorn shield bug	Acanthosoma haemorrhoidale	present	1	individuals	species	Animalia	SCT	55.699237	-5.285376
+	SS-INS-SN-159-W2-2	HumanObservation	2026-09-15	garden harvestman	Odiellus spinosus	present	2	individuals	species	Animalia	SCT	55.699237	-5.285376
+	SS-INS-SN-159-W2-3	HumanObservation	2026-09-15	spider	Aranae	present	1	individuals	order	Animalia	SCT	55.699237	-5.285376
+SS-INS-SN-159-W3	SS-INS-SN-159-W3-1	HumanObservation	2026-09-15	Garden Harvestman	Odiellus spinosus	present	1	individuals	species	Animalia	SCT	55.699129	-5.285567
+	SS-INS-SN-159-W3-2	HumanObservation	2026-09-15	fly	Diptera	present	1	individuals	order	Animalia	SCT	55.699129	-5.285567
+SS-INS-SN-159-W4	SS-INS-SN-159-W4-1	HumanObservation	2026-09-15	European Birch Aphid	Euceraphis betulae	present	2	individuals	species	Animalia	SCT	55.69789	-5.288103
+SS-INS-SN-159-W5	SS-INS-SN-159-W5-1	HumanObservation	2026-09-15	European Birch Aphid	Euceraphis betulae	present	1	individuals	species	Animalia	SCT	55.697944	-5.287864
+SS-INS-SN-159-W6	SS-INS-SN-159-W6-1	HumanObservation	2026-09-15	invertibrate	Animalia	absent	0	individuals	kingdom	Animalia	SCT	55.697863	-5.287911
+SS-INS-SN-159-W7	SS-INS-SN-159-W7-1	HumanObservation	2026-09-15	fly	Diptera	present	2	individuals	order	Animalia	SCT	55.696057	-5.286811
+SS-INS-SN-159-W8	SS-INS-SN-159-W8-1	HumanObservation	2026-09-15	spider	Aranae	present	3	individuals	order	Animalia	SCT	55.696165	-5.286907
+	SS-INS-SN-159-W8-2	HumanObservation	2026-09-15	fly	Diptera	present	1	individuals	order	Animalia	SCT	55.696165	-5.286907
+SS-INS-SN-159-W9	SS-INS-SN-159-W9-1	HumanObservation	2026-09-15	spider	Aranae	present	1	individuals	order	Animalia	SCT	55.697485	-5.284371
+SS-INS-SN-159-W10	SS-INS-SN-159-W10-1	HumanObservation	2026-09-15	Harvestman	Paroligolophus agrestis	present	1	individuals	species	Animalia	SCT	55.697728	-5.283845
+	SS-INS-SN-159-W10-2	HumanObservation	2026-09-15	European Alder Spittlebug	Aphrophora alni 	present	2	individuals	species	Animalia	SCT	55.697728	-5.283845
+	SS-INS-SN-159-W10-3	HumanObservation	2026-09-15	spider	Aranae	present	1	individuals	order	Animalia	SCT	55.697728	-5.283845
+	SS-INS-SN-159-W10-4	HumanObservation	2026-09-15	fly	Diptera	present	1	individuals	order	Animalia	SCT	55.697728	-5.283845

@@ -1,0 +1,56 @@
+{
+  "checked_at": "2026-11-26 Europe/London",
+  "source": "School SharePoint MscEcoEvoBio / Shared Documents, visible listings",
+  "files": [
+    {
+      "group": "insect",
+      "file": "COMBINED INSECT DATA COPY.xlsx",
+      "listed_modified_at": "2026-11-25 15:23",
+      "modified_by": "Daniel Allan",
+      "verification": "Both online data tables copied and compared with preserved XLSX"
+    },
+    {
+      "group": "birds_bats",
+      "file": "event_ipt_template_v2_example_data (2).xlsx",
+      "listed_modified_at": "2026-11-25 20:04",
+      "modified_by": "James Cavanagh",
+      "verification": "Both online data tables copied and compared; occurrence values unchanged; two locality spellings changed"
+    },
+    {
+      "group": "vegetation",
+      "file": "event_ipt_VegGroup_v2.xlsx",
+      "listed_modified_at": "2026-11-24 15:12",
+      "modified_by": "Chloe Crossland",
+      "verification": "Listing only this round, not a new full cell comparison"
+    },
+    {
+      "group": "mammal",
+      "file": "event_ipt_MamGroup.xlsx",
+      "listed_modified_at": "2026-10-07 16:35",
+      "modified_by": "Ross Noble",
+      "verification": "Listing only this round; no re-read of photographs"
+    },
+    {
+      "group": "bog",
+      "file": "Excel Bog (1).xlsx",
+      "listed_modified_at": "2026-11-24 21:13",
+      "modified_by": "Christy Lavenia",
+      "verification": "Listing only this round, not a new full cell comparison"
+    },
+    {
+      "group": "bog",
+      "file": "Bog Sample Site Coordinates.xlsx",
+      "listed_modified_at": "2026-11-24 16:33",
+      "modified_by": "Hope Wandless",
+      "verification": "Listing only this round; existing georeferenced bog points retained"
+    },
+    {
+      "group": "bog",
+      "file": "Book.xlsx",
+      "listed_modified_at": "2026-11-24 16:32",
+      "modified_by": "Hope Wandless",
+      "verification": "Listing only this round; not merged as a duplicate observation source"
+    }
+  ],
+  "limitation": "Listing dates do not establish cell contents or completeness. Only insect and bird tables received new cell-value comparisons."
+}

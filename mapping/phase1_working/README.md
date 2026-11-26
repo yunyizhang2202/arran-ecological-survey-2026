@@ -1,3 +1,8 @@
+> 26 November continuation: the same QGIS project now also contains two
+> management/access and nine method-location layouts (17 total). The original
+> six layouts and seven habitat geometries remain. See
+> [management and survey-location outputs](../management_and_coverage/README.md).
+
 # Phase 1 working maps and field evidence
 
 Open `Arran_Phase1_Working.qgz` with the repository's `mapping/vegetation/`

@@ -21,13 +21,17 @@ def read(path):
 manifest = read(ROOT / 'metadata/sources.csv')
 assert all(hashlib.sha256((ROOT / r['file']).read_bytes()).hexdigest() == r['sha256'] for r in manifest)
 events = read(OUT / 'insect/events.csv')
-missing = [r for r in events if r['site'] == 'SS' and r['habitat_code'] == 'W']
-assert len(missing) == 10
-assert all(r['source_occurrence_rows'] == '0' and r['recorded_quantity_exact'] == '' for r in missing)
+woodland = [r for r in events if r['site'] == 'SS' and r['habitat_code'] == 'W']
+assert len(woodland) == 10
+assert all(int(r['source_occurrence_rows']) > 0 for r in woodland)
+assert sum(float(r['recorded_quantity_exact']) for r in woodland) == 24
+assert next(r for r in woodland if r['eventID'].endswith('-W6'))['recorded_quantity_exact']=='0.0'
 strata = read(OUT / 'insect/habitat_sampling_inventory.csv')
 assert all(r['quantity_exact_link_rows'] == '' for r in strata if r['exact_eligible_rows'] == '0')
 
 meta = json.loads((ROOT / 'metadata/bird_bat_target_checks_2026-11-25.json').read_text())
+online_meta=json.loads((ROOT/'results/verification/bird_bat_source_diff_2026-11-26.json').read_text())
+assert online_meta['passed'] and len(online_meta['online_targets_read_this_round'])==3
 with warnings.catch_warnings():
     warnings.simplefilter('ignore')
     wb = openpyxl.load_workbook(ROOT / meta['local_workbook'], data_only=True)
@@ -42,7 +46,8 @@ for check in meta['checks']:
     else:
         assert row['eventID'] not in keys and row['scientificName'] == 'Nyctalus leisleri' and row['occurrenceStatus'] == 1
     target_results.append({'source_row': check['source_row'], 'eventID': check['eventID'],
-                           'local_target_consistent_with_reported_online_check': True})
+                           'local_24Nov_value_checked': True,
+                           '25Nov_online_cell_check_verified': False})
 
 occ = read(OUT / 'birds_bats/occurrences.csv')
 cells = read(OUT / 'birds_bats/event_taxon_detection_cells.csv')
@@ -64,16 +69,17 @@ assert next(r for r in bog if r['eventID_source'] == 'NS-INV-KS-149-1')['site'] 
 vegetation = read(OUT / 'vegetation/occurrences.csv')
 assert len(vegetation) == 368
 assert {r['source_sheet'] for r in vegetation} == {'Associated Occurrences - North ', 'Associated Occurances - South ^'}
-report = {'review_date': '2026-11-25', 'passed': True,
-          'source_workbook_hashes_match': True, 'missing_south_woodland_stratum_remains_blank': True,
+report = {'review_date': '2026-11-26', 'passed': True,
+          'source_workbook_hashes_match': True, 'south_woodland_10_events_19_rows_24_quantity': True,
           'no_empty_stratum_quantity_imputed_to_zero': True,
           'bird_targets': target_results, 'online_checks_origin': meta['evidence_origin'],
           'local_bird_snapshot': meta['local_snapshot'], 'complete_25Nov_bird_workbook_downloaded': False,
+          'online_bird_values_read_26Nov':True,'bird_online_snapshot_listed_modified_at':online_meta['listed_modified_at'],
           'zero_status_positive_quantity_rows_retained_as_zero_status': len(zero_conflicts),
           'orphan_detection_excluded_from_event_based_total': True,
           'bog_aquatic_and_phase1_sites_separate': True,
           'vegetation_only_two_confirmed_tabs': True,
-          'scope': 'Interpretation safeguards and local consistency; no independent recheck of the online workbook or ecological identities'}
+          'scope': 'Local interpretation safeguards and separately audited online insect / bird value extracts read 26-Nov. No full replacement XLSX; no retrospective claim of 25-Nov target-cell verification.'}
 path = ROOT / 'results/verification/execution_checks.json'
 path.write_text(json.dumps(report, indent=2) + '\n')
 print(json.dumps(report, indent=2))

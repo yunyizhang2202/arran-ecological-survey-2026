@@ -32,6 +32,12 @@ def verify():
     manifest = list(csv.DictReader((ROOT / 'metadata/sources.csv').open(encoding='utf-8-sig')))
     inputs = {row['file']: sha(ROOT / row['file']) for row in manifest}
     problems = [row['file'] for row in manifest if inputs[row['file']] != row['sha256']]
+    for name in ['insect','bird_bat']:
+        online_manifest = json.loads((ROOT / f'metadata/{name}_online_snapshot_2026-11-26.json').read_text())
+        for source in online_manifest['tables'].values():
+            inputs[source['file']] = sha(ROOT / source['file'])
+            if inputs[source['file']] != source['sha256']:
+                problems.append(source['file'])
     expected_raw = {ROOT / row['file'] for row in manifest}
     if expected_raw != set((ROOT / 'data/raw').glob('*.xlsx')):
         problems.append('workbook set differs from metadata/sources.csv')
@@ -46,7 +52,11 @@ def verify():
             isolated = Path(temporary)
             (isolated / 'scripts').mkdir()
             shutil.copytree(ROOT / 'data/raw', isolated / 'data/raw')
-            for name in ('analyse_current.py', 'current_vegetation.py'):
+            shutil.copytree(ROOT / 'data/raw_snapshots', isolated / 'data/raw_snapshots')
+            (isolated / 'metadata').mkdir()
+            shutil.copy2(ROOT / 'metadata/insect_online_snapshot_2026-11-26.json', isolated / 'metadata/insect_online_snapshot_2026-11-26.json')
+            shutil.copy2(ROOT / 'metadata/bird_bat_online_snapshot_2026-11-26.json', isolated / 'metadata/bird_bat_online_snapshot_2026-11-26.json')
+            for name in ('analyse_current.py', 'current_vegetation.py', 'insect_source.py'):
                 shutil.copy2(ROOT / 'scripts' / name, isolated / 'scripts' / name)
             run = subprocess.run([sys.executable, str(isolated / 'scripts/analyse_current.py')],
                                  capture_output=True, text=True)

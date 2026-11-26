@@ -1,0 +1,73 @@
+type	eventID	eventDate	samplingProtocol	sampleSizeValue	sampleSizeUnit	countryCode	parentEventID	samplingEffort	locationID	decimalLatitude	decimalLongitude	geodeticDatum	coordinateUncertaintyInMeters	footprintWKT
+Event	NS-INS-MT-149	2026-09-14	UV Moth Trap	1	Trap	SCT		Set up a moth trap overnight and collected in the morning	///melon.firming.grazed	55.70568	-5.28241	WGS84	30	
+Event	SS-INS-MT-149	2026-09-14	UV Moth Trap	1	Trap	SCT		Set up a moth trap overnight and collected in the morning	///sourced.accent.riverside	55.69854	-5.28404	WGS84	30	
+Event	NS-INS-SN-149-B1	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///gravel.prank.bloomers	55.70612	-5.28222	WGS84		
+Event	NS-INS-SN-149-B2	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///revealing.confining.cloth	55.7063	-5.28237	WGS84		
+Event	NS-INS-SN-149-B3	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///entitle.utter.finest	55.70622	-5.28193	WGS84		
+Event	NS-INS-SN-149-B4	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///usage.midfield.admits	55.70613	-5.28183	WGS84		
+Event	NS-INS-SN-149-B5	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///nail.blubber.childcare	55.70605	-5.2817	WGS84		
+Event	NS-INS-SN-149-B6	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///harvest.newly.seagulls	55.70595	-5.2816	WGS84		
+Event	NS-INS-SN-149-B7	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///outraged.limits.insurance	55.70578	-5.2814	WGS84		
+Event	NS-INS-SN-149-B8	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///surging.lakes.craziest	55.70557	-5.28135	WGS84		
+Event	NS-INS-SN-149-B9	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///wiggly.fastening.rationing	55.70555	-5.28135	WGS84		
+Event	NS-INS-SN-149-B10	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///couriers.departure.money	55.7053	-5.28127	WGS84		
+Event	NS-INS-SN-149-B11	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///rise.craftsmen.ponies	55.70507	-5.28083	WGS84		
+Event	NS-INS-SN-149-B12	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///cadet.senior.axed	55.70487	-5.2805	WGS84		
+Event	NS-INS-SN-149-B13	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///swordfish.feast.consults	55.70457	-5.27973	WGS84		
+Event	NS-INS-SN-149-B14	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///ramps.midfield.master	55.7043	-5.2793	WGS84		
+Event	NS-INS-SN-149-B15	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///ghosts.drums.pony	55.70422	-5.2803	WGS84		
+Event	SS-INS-SN-159-B1	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///outlines.swarm.cloth	55.69945	-5.28457	WGS84		
+Event	SS-INS-SN-159-B2	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///protrude.ends.inspected	55.69928	-5.28462	WGS84		
+Event	SS-INS-SN-159-B3	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///punctuate.wonderfully.locate	55.699	-5.2848	WGS84		
+Event	SS-INS-SN-159-B4	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///character.enhancement.letters	55.69875	-5.28508	WGS84		
+Event	SS-INS-SN-159-B5	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///villa.superhero.positions	55.69787	-5.28485	WGS84		
+Event	SS-INS-SN-159-B6	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///galaxies.teach.conspire	55.69782	-5.28447	WGS84		
+Event	SS-INS-SN-159-B7	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///surprised.land.smaller	55.69735	-5.28465	WGS84		
+Event	SS-INS-SN-159-B8	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///bribing.physical.polka	55.6973	-5.285	WGS84		
+Event	SS-INS-SN-159-B9	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///applied.prancing.burst	55.69752	-5.28442	WGS84		
+Event	SS-INS-SN-159-B10	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///item.cleanest.install	55.6971	-5.28585	WGS84		
+Event	SS-INS-SN-159-B11	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///extension.declines.really	55.69708	-5.2859	WGS84		
+Event	SS-INS-SN-159-B12	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///afternoon.pads.expressed	55.69705	-5.28605	WGS84		
+Event	SS-INS-SN-159-B13	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///showdown.smarting.instilled	55.69732	-5.28465	WGS84		
+Event	SS-INS-SN-159-B14	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///including.script.blubber	55.69717	-5.28628	WGS84		
+Event	NS-INS-SN-149-AG1	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///stared.balconies.muscular	55.706033	-5.278633	WGS84		
+Event	NS-INS-SN-149-AG2	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///piles.glitter.upstarts	55.706	-5.27835	WGS84		
+Event	NS-INS-SN-149-AG3	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///torches.northward.baking	55.7059	-10.556034	WGS84		
+Event	NS-INS-SN-149-AG4	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///stubbed.cowering.majors	55.705833	-10.555434	WGS84		
+Event	NS-INS-SN-149-AG5	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///impose.buckling.research	55.7057	-5.277533	WGS84		
+Event	NS-INS-SN-149-AG6	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///foggy.finishers.dust	55.705567	-5.2772	WGS84		
+Event	NS-INS-SN-149-AG7	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///feast.multiply.scoop	55.705433	-5.27715	WGS84		
+Event	NS-INS-SN-149-AG8	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///group.lamenting.dares	55.705383	-5.277283	WGS84		
+Event	NS-INS-SN-149-AG9	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///rules.helpful.backlog	55.705217	-5.27705	WGS84		
+Event	NS-INS-SN-149-AG10	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///lunges.ages.expel	55.705083	-5.276767	WGS84		
+Event	SS-INS-SN-159-AG1	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///applied.prancing.burst	55.697517	-5.284417	WGS84		
+Event	SS-INS-SN-159-AG2	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///pencil.remark.withdraws	55.69725	-5.284567	WGS84		
+Event	SS-INS-SN-159-AG3	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///stun.relished.offline	55.697483	-5.2861	WGS84		
+Event	SS-INS-SN-159-AG4	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///ridge.pram.animator	55.698	-5.286483	WGS84		
+Event	SS-INS-SN-159-AG5	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///cropping.embraced.stumpy	55.698183	-5.286567	WGS84		
+Event	SS-INS-SN-159-AG6	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///migrants.attending.overhead	55.698233	-5.286817	WGS84		
+Event	SS-INS-SN-159-AG7	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///stun.tangible.apartment	55.69835	-5.28705	WGS84		
+Event	SS-INS-SN-159-AG8	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///employers.sending.outdoors	55.69845	-5.2871	WGS84		
+Event	SS-INS-SN-159-AG9	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///javelin.decking.evidently	55.698583	-5.287383	WGS84		
+Event	SS-INS-SN-159-S1	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///tripods.occupiers.educated	55.699	-5.285	WGS84		
+Event	SS-INS-SN-159-S2	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///vivid.nightlife.adjusting 	55.698617	-5.285033	WGS84		
+Event	SS-INS-SN-159-S3	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///remaking.elevated.pats	55.698183	-5.2849	WGS84		
+Event	SS-INS-SN-159-S4	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///announced.suitcase.bracing	55.69725	-5.284517	WGS84		
+Event	SS-INS-SN-159-S5	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///mocked.tolerates.racetrack	55.697217	-5.28495	WGS84		
+Event	SS-INS-SN-159-S6	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///boarded.saved.blazers	55.69735	-5.2858	WGS84		
+Event	NS-INS-SN-149-W1	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///wiping.weddings.bleaching	55.70541	-5.28198	WGS84		
+Event	NS-INS-SN-149-W2	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///abode.stickler.slurping	55.70581	-5.28265	WGS84		
+Event	NS-INS-SN-149-W3	2026-09-14	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///ship.historic.stung	55.70579	-5.2826	WGS84		
+Event	SS-INS-SN-159-W1	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///obeyed.upwardly.diamond	55.69948	-5.284802	WGS84		
+Event	SS-INS-SN-159-W2	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///headsets.succeed.quiet	55.699237	-5.285376	WGS84		
+Event	SS-INS-SN-159-W3	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///together.lifters.joked	55.699129	-5.285567	WGS84		
+Event	SS-INS-SN-159-W4	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///busy.overtones.heavy	55.69789	-5.288103	WGS84		
+Event	SS-INS-SN-159-W5	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///evolving.caskets.loom	55.697944	-5.287864	WGS84		
+Event	SS-INS-SN-159-W6	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///rotate.line.suits	55.697863	-5.287911	WGS84		
+Event	SS-INS-SN-159-W7	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///dumpling.disbanded.flaking	55.696057	-5.286811	WGS84		
+Event	SS-INS-SN-159-W8	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///bagpipes.skill.buildings	55.696165	-5.286907	WGS84		
+Event	SS-INS-SN-159-W9	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///jaundice.warns.mysteies	55.697485	-5.284371	WGS84		
+Event	SS-INS-SN-159-W10	2026-09-15	Sweep Netting	4	sweeps	SCT		Four sweep-net sweeps per sampling point	///ignore.catchers.fall	55.697728	-5.283845	WGS84		
+														
+														
+														
