@@ -1,5 +1,11 @@
 > Current execution update, 26 November: insect W1–W10 results received;
 
+Evening preparation only: two compact 170 mm report-figure candidates and one
+optional descriptive plot are in `mapping/report_candidates/`, with a three-page
+actual-size preview and a 20-row number/unit/source index. New candidate text uses
+verified embedded Times New Roman. The canonical QGIS project and 17 layouts are
+preserved; no report body or final recommendation has been written.
+
 Afternoon continuation of the same dispatch: new Vegetation Group method/access
 evidence is integrated into the existing vegetation and South management plates.
 The original GeoPDF supports registration; field sketch precision remains unknown.

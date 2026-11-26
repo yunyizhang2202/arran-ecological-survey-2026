@@ -1,0 +1,18 @@
+{
+  "accepted_base_commit": "9c1c1078bf0929b60215b3403e7a391dd4622919",
+  "canonical_project_unmodified": true,
+  "canonical_layouts": 17,
+  "candidate_project_layouts": 19,
+  "new_layouts": 2,
+  "figure_width_mm": 170,
+  "figure_height_mm": 161,
+  "both_sites_scale": 20000,
+  "font_family_resolved": "Times New Roman",
+  "new_figure_text_family": "Times New Roman",
+  "minimum_figure_text_pt": 7.5,
+  "source_geometry_unchanged": true,
+  "candidate_only_not_final_numbering": true,
+  "no_new_survey_or_habitat_assignment": true,
+  "C1_support_scope": "Selected classification-support points, not all vegetation survey positions",
+  "C2_scope": "Source evidence positions by reported slope; full priorities and IDs remain in appendix/source tables"
+}

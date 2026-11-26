@@ -1,0 +1,19 @@
+{
+  "mapping/vegetation/tables/vegetation_occurrences_prepared.csv": "9f98955a1818abc1cb84153453686f720f984f58db4fd5a8eef4f63224687959",
+  "mapping/vegetation/tables/vegetation_positions_spatial_checked.csv": "d1abd076c8ab013cfa09a97c9fcad80f8192fea308fd771b6118a5642d1e237d",
+  "mapping/phase1_working/data/phase1_working.gpkg": "4b8c09ef090b109d043a0610d14478ad5c517b7b5af7112268fcfd77510d9dfe",
+  "mapping/management_and_coverage/tables/management_evidence.csv": "44612fc39f8f64fb949389ec0732c44cf4edc936995bf2b0bbb534f0784a27b7",
+  "mapping/management_and_coverage/data/management_and_coverage.gpkg": "b6b20f50d96f39e70297529ff2e60d3e727d8a0f60ad4b696d213a0f3b6418d1",
+  "results/current/insect/bracken_summary.csv": "aebef4bf37a7c7099a21228e61e6497eec489f236e3231f812b2d1c6a38b75c3",
+  "results/current/insect/south_woodland_event_results.csv": "5f320f05afb866f97e30631b1f40bf7ded63a2a15994669b6b46ea0316c7604f",
+  "results/current/insect/events.csv": "1c6d5adf1a8bce6787fcec368d3ed46862766b9a837000cdad3b6334ee0ed86e",
+  "results/current/insect/moth_event_summary.csv": "061e8e137563a4e639523dc226e0123328083dc4ca7f6bfb483e5e934c50ad05",
+  "results/current/birds_bats/point_count_visits.csv": "fd3041334a614d8e9a503d935d86d0e82bc337217fbd8b94c1e430ac9e1d450d",
+  "results/bird_bat_integration/event_location_and_recording_status.csv": "59ab522aed9b823db8da1f078f25c18d068c0e2bd00e6cb92ac1ce963205b8b6",
+  "results/bird_bat_integration/NA_event_status.csv": "53f37779ea02455432c88142afd2ccce5186fcffaeea4a99aae489e7a906a106",
+  "results/bird_bat_integration/target_record_review.csv": "41a9d30b10e54895b618ae541b743f4bd866b1f2a0d88fa811ce251bfa1291d0",
+  "results/current/bog/events.csv": "211ba2f62a7f8715622b15083206b57183a5dc8aa4449eccb7b7ca8e802f5bb6",
+  "results/current/bog/phase1_site_summary.csv": "e3ef29f65acd7ee2dec2b77a02895d7bd425af9302c1ae2a1a25ab46f15d13cc",
+  "results/current/mammal/events.csv": "4aeee198e64e44df11ab55f1db1ffa61717640d0cc57f063cbb5105d0a4bc203",
+  "results/current/mammal/photo_occurrence_records.csv": "1d8ccba29379d98c7ee412ec41c5911eaea674fcb8834ab1b36a2e05bf654a5f"
+}
