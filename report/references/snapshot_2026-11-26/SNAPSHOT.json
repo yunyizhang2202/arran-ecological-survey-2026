@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-26",
+  "source": "Reviewed literature evidence pack, afternoon version 5",
+  "evidence_rows": 42,
+  "claim_rows": 29,
+  "body_written": false,
+  "newline_policy": "UTF-8 text snapshots use LF; original source-byte and committed-text hashes retained separately.",
+  "files": [
+    {
+      "path": "evidence.csv",
+      "source_sha256": "0d37f7dbfbe691860931b9279dbda44a27066a6864c5627b0242bc32fd7cbc24",
+      "utf8_snapshot_sha256": "0d37f7dbfbe691860931b9279dbda44a27066a6864c5627b0242bc32fd7cbc24"
+    },
+    {
+      "path": "Arran_Claim_Citation_Matrix.csv",
+      "source_sha256": "3c7ecae42671a657f030b14be77085c9104d30477d54156c4ec16b0594de3a0b",
+      "utf8_snapshot_sha256": "3c7ecae42671a657f030b14be77085c9104d30477d54156c4ec16b0594de3a0b"
+    },
+    {
+      "path": "Arran_Site_Strategy_Matrix.csv",
+      "source_sha256": "1da0d3ece30fa930200f296f4db56f5139d6bf8e8f8fbb27beac352102f66b18",
+      "utf8_snapshot_sha256": "1da0d3ece30fa930200f296f4db56f5139d6bf8e8f8fbb27beac352102f66b18"
+    },
+    {
+      "path": "decision_sheet.csv",
+      "source_sha256": "8b5a80c6de34c3d3c406717dfa198d8e018d63eee8487e09e4e065368e9e6d19",
+      "utf8_snapshot_sha256": "8b5a80c6de34c3d3c406717dfa198d8e018d63eee8487e09e4e065368e9e6d19"
+    },
+    {
+      "path": "access_pathways.csv",
+      "source_sha256": "5146dad481357917e0672b02bc16969c5528ba70937f80043c95d5a8e0dc28cc",
+      "utf8_snapshot_sha256": "5146dad481357917e0672b02bc16969c5528ba70937f80043c95d5a8e0dc28cc"
+    },
+    {
+      "path": "plant_coverage_evidence.csv",
+      "source_sha256": "3a3ea81577527fca8e35fb4ac251aee5b0911dacf5973761dfaeec0db84306bf",
+      "utf8_snapshot_sha256": "3a3ea81577527fca8e35fb4ac251aee5b0911dacf5973761dfaeec0db84306bf"
+    },
+    {
+      "path": "Arran_References.bib",
+      "source_sha256": "744820f7061843cded855b3667753cfaec06f14e5f00b645021997c052bbfec4",
+      "utf8_snapshot_sha256": "744820f7061843cded855b3667753cfaec06f14e5f00b645021997c052bbfec4"
+    },
+    {
+      "path": "Arran_References.ris",
+      "source_sha256": "b1440ec8126e71e525b7e8dbc742a6004fb1a38bb709f7824b73607bc35791d7",
+      "utf8_snapshot_sha256": "b1440ec8126e71e525b7e8dbc742a6004fb1a38bb709f7824b73607bc35791d7"
+    }
+  ]
+}

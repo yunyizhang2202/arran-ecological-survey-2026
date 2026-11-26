@@ -1,0 +1,37 @@
+{
+  "review_date": "2026-11-26",
+  "passed": true,
+  "source_workbook_hashes_match": true,
+  "south_woodland_10_events_19_rows_24_quantity": true,
+  "no_empty_stratum_quantity_imputed_to_zero": true,
+  "bird_targets": [
+    {
+      "source_row": 516,
+      "eventID": "SS-BBS-AUBI-E159-2",
+      "local_24Nov_value_checked": true,
+      "25Nov_online_cell_check_verified": false
+    },
+    {
+      "source_row": 517,
+      "eventID": "SS-BBS-AUBI-M169-1",
+      "local_24Nov_value_checked": true,
+      "25Nov_online_cell_check_verified": false
+    },
+    {
+      "source_row": 360,
+      "eventID": "SS-BBS-AUBA-E139-1",
+      "local_24Nov_value_checked": true,
+      "25Nov_online_cell_check_verified": false
+    }
+  ],
+  "online_checks_origin": "Original user handoff claimed online target checks; coordinating Notion handoff read 26-Nov explicitly corrects this: only the 25-Nov listing modification information was observed. Target cell values below are verified only in the preserved 24-Nov local workbook.",
+  "local_bird_snapshot": "2026-11-24 19:00",
+  "complete_25Nov_bird_workbook_downloaded": false,
+  "online_bird_values_read_26Nov": true,
+  "bird_online_snapshot_listed_modified_at": "2026-11-25 20:04 Europe/London",
+  "zero_status_positive_quantity_rows_retained_as_zero_status": 137,
+  "orphan_detection_excluded_from_event_based_total": true,
+  "bog_aquatic_and_phase1_sites_separate": true,
+  "vegetation_only_two_confirmed_tabs": true,
+  "scope": "Local interpretation safeguards and separately audited online insect / bird value extracts read 26-Nov. No full replacement XLSX; no retrospective claim of 25-Nov target-cell verification."
+}

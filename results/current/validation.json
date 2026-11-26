@@ -46,11 +46,11 @@
       "SS": 39
     },
     "moth_events": 2,
-    "occurrence_rows": 239,
-    "exact_link_rows": 232,
+    "occurrence_rows": 258,
+    "exact_link_rows": 251,
     "provisional_alias_rows": 7,
     "unmatched_rows": 0,
-    "events_without_observation_rows": 10,
+    "events_without_observation_rows": 0,
     "bracken": [
       {
         "site": "NS",
@@ -177,5 +177,13 @@
     "mammals.xlsx": "7184a4d5044e8e8ef8c39d6cae498a3324d539705b2f3a363b06acd450adb3d4",
     "vegetation.xlsx": "3ff8c0726c530d5c32198ae52731edee5ae57c4735bdcf24562e0ade8c232c8d"
   },
-  "source_snapshot": "Selected data/raw workbooks downloaded 24 November 2026; no network refresh"
+  "online_insect_table_sha256": {
+    "data/raw_snapshots/insect_online_2026-11-26/Sampling_Events.tsv": "e2294f5ffa11c0ac038ff74d579058d4b9745f58eac4a32f05fcc7ab62b319b1",
+    "data/raw_snapshots/insect_online_2026-11-26/Associated_Occurrences.tsv": "7e1d845891df5735df7512122f99baf2f20df0e44805159184efdca295cd33e8"
+  },
+  "online_bird_bat_table_sha256": {
+    "data/raw_snapshots/bird_bat_online_2026-11-26/Sampling_Events.tsv": "83b79fa65ab7bf4014f835336a78bee1752710f4a23cdb2f3f4d7c59b54d894d",
+    "data/raw_snapshots/bird_bat_online_2026-11-26/Associated_Occurrences.tsv": "017180871b6134d011b93780230a6596ece9ffb207ffa26f7a6155d034e0924c"
+  },
+  "source_snapshot": "Preserved 24-Nov XLSX snapshots. Insect and bird/bat analyses use online value tables read 26-Nov; workbooks listed modified 25-Nov 15:23 and 20:04 respectively. No complete replacement XLSX downloaded."
 }

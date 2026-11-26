@@ -1,0 +1,42 @@
+{
+  "read_date": "2026-11-26",
+  "listed_modified_at": "2026-11-25 20:04 Europe/London",
+  "complete_xlsx_downloaded": false,
+  "summary": {
+    "Sampling Events": {
+      "old_nonempty_rows": 73,
+      "new_nonempty_rows": 73,
+      "changed_cells": 2
+    },
+    "Associated Occurrences": {
+      "old_nonempty_rows": 522,
+      "new_nonempty_rows": 522,
+      "changed_cells": 0
+    }
+  },
+  "online_targets_read_this_round": [
+    {
+      "source_row": 516,
+      "eventID": "SS-BBS-AUBI-E159-2",
+      "scientificName": "NA",
+      "occurrenceStatus": "NA",
+      "event_definition_present": true
+    },
+    {
+      "source_row": 517,
+      "eventID": "SS-BBS-AUBI-M169-1",
+      "scientificName": "NA",
+      "occurrenceStatus": "NA",
+      "event_definition_present": true
+    },
+    {
+      "source_row": 360,
+      "eventID": "SS-BBS-AUBA-E139-1",
+      "scientificName": "Nyctalus leisleri",
+      "occurrenceStatus": "1",
+      "event_definition_present": false
+    }
+  ],
+  "scope": "Online cell-value extracts at declared ranges, not a full workbook download or a retrospective 25-Nov target check",
+  "passed": true
+}

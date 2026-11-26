@@ -1,0 +1,41 @@
+{
+  "dispatch_key": "ARRAN-DISPATCH-FINAL-2026-11-26",
+  "continuation": "26-Nov afternoon vegetation field evidence",
+  "accepted_base_commit": "2544c0cc3f9e69fbb258d0d8d3f71258bbc687cc",
+  "source_originals_verified": 10,
+  "new_source_geopdf_original_downloaded": true,
+  "source_corner_fit_maximum_3857_m": 0.4885573349893093,
+  "field_sketch_accuracy_not_inferred": true,
+  "source_pin_images_reviewed": 51,
+  "unique_existing_coordinate_candidates": 50,
+  "pin_number_conflicts_retained": 2,
+  "editable_field_sketch_features": 14,
+  "source_files_and_biological_or_bird_results_unchanged": 86,
+  "unchanged_logical_GPKGs": [
+    "mapping/phase1_working/data/phase1_working.gpkg",
+    "mapping/vegetation/data/arran_vegetation.gpkg",
+    "mapping/management_and_coverage/data/management_and_coverage.gpkg"
+  ],
+  "formal_KML_and_seven_habitat_geometries_preserved": true,
+  "new_project_and_picture_paths_relocated_and_rendered": true,
+  "layouts_preserved": 17,
+  "figure_inventory_entries": 23,
+  "bird_target_followup_metadata_only": true,
+  "pdf_pages": {
+    "Survey_Locations_vegetation.pdf": 1,
+    "South_Management_and_Access.pdf": 1,
+    "Arran_Survey_Locations.pdf": 9,
+    "Arran_Management_and_Access.pdf": 2,
+    "Arran_Survey_Methods_and_Gaps.pdf": 2
+  },
+  "affected_pdf_sha256": {
+    "Survey_Locations_vegetation.pdf": "964a4bddc83ed6d9b33f9d5a8084483ff8f6ae64f75412688acad936dd113bed",
+    "South_Management_and_Access.pdf": "c60dc918998ecff88b2339ed05384c7f37ee93af1deb4e2de679f4281ed5f99d",
+    "Arran_Survey_Locations.pdf": "6edba3192da02efedab7b18ebc4e210ae5b1784f9c07c326919f166072df0750",
+    "Arran_Management_and_Access.pdf": "aa67bc35b6ff043d06ac357f009c566d66c481185e9371b5e89523409b024b44",
+    "Arran_Survey_Methods_and_Gaps.pdf": "57ca775231ba3141cf9f092f2b789a15feb96349386fae6bbc7246c95d13cadd"
+  },
+  "buffer_figure2_archive_only": true,
+  "passed": true,
+  "scope": "Source hashes, embedded registration, source-number review, unchanged data/joins/geometries, relocated image/layer paths and affected PDFs. No full-analysis rerun; visual review recorded in handoff."
+}

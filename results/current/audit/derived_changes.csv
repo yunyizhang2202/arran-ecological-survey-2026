@@ -1,4 +1,25 @@
 group,eventID,field,source,derived,basis,source_row
+insect,NS-INS-SN-149-W1,longitude,5.28198,-5.28198,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,10
+insect,NS-INS-SN-149-W2,longitude,5.28265,-5.28265,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,11
+insect,NS-INS-SN-149-W3,longitude,5.2826,-5.2826,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,12
+insect,SS-INS-SN-159-W1,longitude,5.2848,-5.284802,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,13
+insect,SS-INS-SN-159-W2,latitude,55.69924,55.699237,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,14
+insect,SS-INS-SN-159-W2,longitude,5.28538,-5.285376,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,14
+insect,SS-INS-SN-159-W3,latitude,55.69913,55.699129,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,15
+insect,SS-INS-SN-159-W3,longitude,5.28557,-5.285567,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,15
+insect,SS-INS-SN-159-W4,longitude,5.2881,-5.288103,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,16
+insect,SS-INS-SN-159-W5,latitude,55.69794,55.697944,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,17
+insect,SS-INS-SN-159-W5,longitude,5.28786,-5.287864,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,17
+insect,SS-INS-SN-159-W6,latitude,55.69786,55.697863,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,18
+insect,SS-INS-SN-159-W6,longitude,5.28791,-5.287911,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,18
+insect,SS-INS-SN-159-W7,latitude,55.69606,55.696057,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,19
+insect,SS-INS-SN-159-W7,longitude,5.28681,-5.286811,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,19
+insect,SS-INS-SN-159-W8,latitude,55.69616,55.696165,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,20
+insect,SS-INS-SN-159-W8,longitude,5.28691,-5.286907,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,20
+insect,SS-INS-SN-159-W9,latitude,55.69748,55.697485,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,21
+insect,SS-INS-SN-159-W9,longitude,5.28437,-5.284371,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,21
+insect,SS-INS-SN-159-W10,latitude,55.69773,55.697728,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,22
+insect,SS-INS-SN-159-W10,longitude,5.28384,-5.283845,Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged,22
 insect,NS-INS-MT-149,eventID_analysis,,NS-INS-MT-149,Recover from occurrenceID suffix; unique event definition required,3
 insect,NS-INS-MT-149,eventID_analysis,,NS-INS-MT-149,Recover from occurrenceID suffix; unique event definition required,4
 insect,NS-INS-MT-149,eventID_analysis,,NS-INS-MT-149,Recover from occurrenceID suffix; unique event definition required,5
@@ -178,6 +199,17 @@ insect,SS-INS-SN-159-S5,eventID_analysis,,SS-INS-SN-159-S5,Recover from occurren
 insect,SS-INS-SN-159-S5,eventID_analysis,,SS-INS-SN-159-S5,Recover from occurrenceID suffix; unique event definition required,237
 insect,SS-INS-SN-159-S5,eventID_analysis,,SS-INS-SN-159-S5,Recover from occurrenceID suffix; unique event definition required,238
 insect,SS-INS-SN-159-S6,eventID_analysis,,SS-INS-SN-159-S6,Recover from occurrenceID suffix; unique event definition required,240
+insect,SS-INS-SN-159-W1,eventID_analysis,,SS-INS-SN-159-W1,Recover from occurrenceID suffix; unique event definition required,242
+insect,SS-INS-SN-159-W1,eventID_analysis,,SS-INS-SN-159-W1,Recover from occurrenceID suffix; unique event definition required,243
+insect,SS-INS-SN-159-W2,eventID_analysis,,SS-INS-SN-159-W2,Recover from occurrenceID suffix; unique event definition required,245
+insect,SS-INS-SN-159-W2,eventID_analysis,,SS-INS-SN-159-W2,Recover from occurrenceID suffix; unique event definition required,246
+insect,SS-INS-SN-159-W3,eventID_analysis,,SS-INS-SN-159-W3,Recover from occurrenceID suffix; unique event definition required,248
+insect,SS-INS-SN-159-W8,eventID_analysis,,SS-INS-SN-159-W8,Recover from occurrenceID suffix; unique event definition required,254
+insect,SS-INS-SN-159-W10,eventID_analysis,,SS-INS-SN-159-W10,Recover from occurrenceID suffix; unique event definition required,257
+insect,SS-INS-SN-159-W10,eventID_analysis,,SS-INS-SN-159-W10,Recover from occurrenceID suffix; unique event definition required,258
+insect,SS-INS-SN-159-W10,eventID_analysis,,SS-INS-SN-159-W10,Recover from occurrenceID suffix; unique event definition required,259
+insect,NS-INS-SN-149-AG3,map_coordinates,"55.7059, -10.556034","55.7059, -5.278017","All available in-region occurrence coordinates for this exact event agree; use explicit occurrence coordinates, not an arithmetic or sign guess",172 | 173 | 174 | 175
+insect,NS-INS-SN-149-AG4,map_coordinates,"55.705833, -10.555434","55.705833, -5.277717","All available in-region occurrence coordinates for this exact event agree; use explicit occurrence coordinates, not an arithmetic or sign guess",176 | 177
 insect,SS-INS-MT-149,moth_collection_date,2026-09-15,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",29
 insect,SS-INS-MT-149,moth_collection_date,2026-09-16,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",30
 insect,SS-INS-MT-149,moth_collection_date,2026-09-17,2026-09-14,"Methods v4 section 2.4: one trap per hill, 13 Sep evening to 14 Sep morning; https://drive.google.com/file/d/1epprRjT4FKt9xJfz9LseydFEWj5cMe-W/view",31

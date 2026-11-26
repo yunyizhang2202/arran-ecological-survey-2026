@@ -10,3 +10,4 @@ __pycache__/
 restored_*/
 rebuilt*/
 .DS_Store
+mapping/management_and_coverage/exports/*.png

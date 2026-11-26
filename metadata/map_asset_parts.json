@@ -1,0 +1,169 @@
+{
+  "encoding": "Exact byte concatenation; no compression change, resampling or loss of information",
+  "restore": "python scripts/restore_map_assets.py",
+  "assets": [
+    {
+      "path": "mapping/phase1_working/imagery/Wayback_GE01_20230616_context.tif",
+      "bytes": 19346572,
+      "sha256": "0c168f1242981d7a2a21292acb694ba9168b18a44bbc9bf806ebc5bf5536f76a",
+      "parts": [
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part001",
+          "bytes": 2097152,
+          "sha256": "dcd2ba173d4d26f6e60005db55ad0e4f5135657b365896ceb272f3d5978066fd"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part002",
+          "bytes": 2097152,
+          "sha256": "4afd916824089e305fe8768d18a496cbe29193525797a15200e7626ca6a31da3"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part003",
+          "bytes": 2097152,
+          "sha256": "2afad9c5b50fbde973bbdcf398885718fba3cf5af6d2e34ff18116b5b3400bd8"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part004",
+          "bytes": 2097152,
+          "sha256": "1e98ef9c449221e3078258ad53c5b8f7bfa023e254fed58ba6fcf8524f82493a"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part005",
+          "bytes": 2097152,
+          "sha256": "dee2e50609658a6422de499243ef50c31a1a800ab16ccdabe03b0393438dbb27"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part006",
+          "bytes": 2097152,
+          "sha256": "6ebfde4b6cd4e73c908d922cc09ea0c6d067e3b7f3e41a98a5ab8a70b7a4990f"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part007",
+          "bytes": 2097152,
+          "sha256": "748d82a101257b867bcc20b48dcc8df87b20aa8c5d0cf159baadb0ed6740dd7b"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part008",
+          "bytes": 2097152,
+          "sha256": "19e0c4087a0a03a6475bb8a716742c664f5290d7363f26f06d6d5dd07774650b"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part009",
+          "bytes": 2097152,
+          "sha256": "682648e564e167ab8d6a939fdbdf3a09c61118d74bc39e21dbb43892a2bfad11"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/Wayback_GE01_20230616_context.tif.part010",
+          "bytes": 472204,
+          "sha256": "c3531ef0313e2aefbf9102721ff0bede6a2e4444f709612f1480a99659068795"
+        }
+      ]
+    },
+    {
+      "path": "mapping/phase1_working/imagery/lidar_2025/NLP_2025_dsm_1m_context.tif",
+      "bytes": 10496718,
+      "sha256": "116f4858435c564c65c12258b52c5026634e68f56a40b50f520aa4517a6a9899",
+      "parts": [
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dsm_1m_context.tif.part001",
+          "bytes": 2097152,
+          "sha256": "c059106e90bf226a17914f4a1ac985cdab8e253935995865cdd29d7fe526a36c"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dsm_1m_context.tif.part002",
+          "bytes": 2097152,
+          "sha256": "e1a1410336f01c7406b249bac264eceb7daa8c7e522937af547a99ff838f3c0f"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dsm_1m_context.tif.part003",
+          "bytes": 2097152,
+          "sha256": "a5d417c44ea77c3354b959f282f73589d354f86acf1a1c09960857bb435ec3e9"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dsm_1m_context.tif.part004",
+          "bytes": 2097152,
+          "sha256": "3715179a2e955d320443de80843830fe6b34c9509f4cc234e8b778eae7226fad"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dsm_1m_context.tif.part005",
+          "bytes": 2097152,
+          "sha256": "b55a0bb6cc75a782f2c4f74a221c15e0e02a2733021c9f8e85756a171ab35ff9"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dsm_1m_context.tif.part006",
+          "bytes": 10958,
+          "sha256": "4c6524c5cbfc8080a276893f2b7e79cfc7431708e169ea5cf89d9bc949c90deb"
+        }
+      ]
+    },
+    {
+      "path": "mapping/phase1_working/imagery/lidar_2025/NLP_2025_dtm_1m_context.tif",
+      "bytes": 10073709,
+      "sha256": "b270d1c8fc21f86f16d3020e742487e6d7ecc1c13e6bc87ebff5945175dc0152",
+      "parts": [
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dtm_1m_context.tif.part001",
+          "bytes": 2097152,
+          "sha256": "93470e283051d420d14ab7d204d738d26e61c84affd9a1b58fa4ede5bb136fb5"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dtm_1m_context.tif.part002",
+          "bytes": 2097152,
+          "sha256": "9df54c153b15502e09d0bd141554b1bd0e4d89bf2afad2a89b1301d3c29b9a75"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dtm_1m_context.tif.part003",
+          "bytes": 2097152,
+          "sha256": "8dc81899059e7c3b18e78cbd8ed710fc2afd45cbb33e207561bca45f781d95b6"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dtm_1m_context.tif.part004",
+          "bytes": 2097152,
+          "sha256": "4bc07c9048a299b7a1511bc9bf89c69d584251e201648709b8671449d41acee5"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_dtm_1m_context.tif.part005",
+          "bytes": 1685101,
+          "sha256": "30db25881784c15fc91aad1dc15b6356b50c2232150cfe9c7192db8a734079d7"
+        }
+      ]
+    },
+    {
+      "path": "mapping/phase1_working/imagery/lidar_2025/NLP_2025_surface_minus_terrain_1m.tif",
+      "bytes": 10487072,
+      "sha256": "f942380f5c8bbf15c5c863ea4ccb6d3bc22a510bcb79b33d67f87dc015e0ec9c",
+      "parts": [
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_surface_minus_terrain_1m.tif.part001",
+          "bytes": 2097152,
+          "sha256": "6c3d3edeb509ed27b76b602869e4891e82c9c289dd2e45a9f8693943ab47cd46"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_surface_minus_terrain_1m.tif.part002",
+          "bytes": 2097152,
+          "sha256": "e441017278f2989626293b15dc90daf465337109bd2ea9e6c25958e7baf3c2d9"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_surface_minus_terrain_1m.tif.part003",
+          "bytes": 2097152,
+          "sha256": "2436ea95b73e70faca737bb161a57bfa1052cf08747845a33431f8b8fe15838b"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_surface_minus_terrain_1m.tif.part004",
+          "bytes": 2097152,
+          "sha256": "0874249bed45070615c6f50b88dbf5ebb5dc87bfaf08ce67d6cb8f6f6db34eba"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_surface_minus_terrain_1m.tif.part005",
+          "bytes": 2097152,
+          "sha256": "4b79b3e624890ed90956a1689469f890855c52a31ba4217ab9aaf36f7dca6280"
+        },
+        {
+          "path": "mapping/phase1_working/asset_parts/NLP_2025_surface_minus_terrain_1m.tif.part006",
+          "bytes": 1312,
+          "sha256": "e7f110c5351d5bf31551dfec9fb2a5eb9173fc3c0ec9ce9278e05ac14290cae2"
+        }
+      ]
+    }
+  ]
+}

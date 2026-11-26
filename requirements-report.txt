@@ -1,0 +1,4 @@
+# Optional compact PDF evidence pack; QGIS/GDAL are supplied separately.
+reportlab>=4
+pypdf>=5
+svglib>=1.5

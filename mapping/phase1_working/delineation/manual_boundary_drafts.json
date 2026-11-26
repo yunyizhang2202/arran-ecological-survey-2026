@@ -31,15 +31,29 @@
       "source_scene": "Esri World Imagery, centre metadata query",
       "role": "Secondary canopy-margin context outside preferred Aug-Oct season",
       "source_image_sha256": "8e106aa63ebdc09435e1a3a7d397e700acc98893f9e582f8a153185e1841df7b"
+    },
+    "summer_2023": {
+      "crs": "EPSG:27700",
+      "extent": [
+        193056.020961316,
+        648916.131777629,
+        195116.820961316,
+        651512.739777629
+      ],
+      "width": 1400,
+      "height": 1764,
+      "date": "2023-06-16",
+      "source_scene": "Esri Wayback release 52304; GE01 acquisition 2023-06-16; source 0.46 m",
+      "source_raster": "imagery/Wayback_GE01_20230616_context.tif"
     }
   },
   "units": [
     {
       "habitat_id": "N-W01",
       "site": "North",
-      "phase1_code": "A1",
-      "habitat_label": "Woodland margin candidate",
-      "unit_role": "candidate_habitat_patch",
+      "phase1_code": "",
+      "habitat_label": "Woodland-location review envelope; extent unresolved",
+      "unit_role": "unresolved_woodland_margin",
       "frame": "april_canopy_context",
       "supporting_point_ids": [
         "N13"
@@ -131,8 +145,8 @@
         ]
       ],
       "boundary_basis": "Manual trace of visible woody margin in April 2025 context; geometry clipped to supplied plot. Seasonal 10 m imagery cannot resolve the exact canopy edge.",
-      "classification_basis": "2026 vegetation point N13 records A1 and tree taxa; retain source code without inferring woodland subtype.",
-      "review_needed": "Check the narrow woody strip and source-point alignment; boundary has not been field verified."
+      "classification_basis": "2026 N13 records A1 and tree taxa. June 2023 imagery and 2025 LiDAR do not establish continuous woodland across the sketched strip. Retain the field code as point evidence; do not assign the whole envelope A1.",
+      "review_needed": "Do not accept the strip as a continuous woodland footprint. LiDAR median surface-minus-terrain is 0.49 m; only 6.12% of its pixels exceed 2 m. Structural thresholds alone do not classify habitat, but they support withholding a whole-unit woodland code."
     },
     {
       "habitat_id": "S-W01",
@@ -597,6 +611,120 @@
       "boundary_basis": "Broad manual envelope following the western vegetation texture and supplied study limit in August 2025; this is an interpretation unit rather than an interpolated habitat map. Woodland candidate is removed.",
       "classification_basis": "The western field records contain bracken, acid and marshy grassland, wet heath, scrub and some bog labels. A single unit code or habitat proportion is not supported.",
       "review_needed": "Internal habitat boundaries and dominance remain unresolved. Source wet-habitat points are retained without extending them to unobserved ground."
+    },
+    {
+      "habitat_id": "S-BG01",
+      "site": "South",
+      "phase1_code": "E1.7",
+      "habitat_label": "Wet modified bog / pool-complex candidate",
+      "unit_role": "candidate_habitat_patch",
+      "frame": "summer_2023",
+      "supporting_point_ids": [
+        "BP1",
+        "BP2",
+        "BP3",
+        "BP4",
+        "BP5",
+        "BP6",
+        "BP7"
+      ],
+      "vertices": [
+        [
+          535,
+          1188
+        ],
+        [
+          555,
+          1182
+        ],
+        [
+          574,
+          1196
+        ],
+        [
+          585,
+          1219
+        ],
+        [
+          607,
+          1229
+        ],
+        [
+          631,
+          1244
+        ],
+        [
+          660,
+          1254
+        ],
+        [
+          690,
+          1268
+        ],
+        [
+          716,
+          1284
+        ],
+        [
+          733,
+          1302
+        ],
+        [
+          731,
+          1323
+        ],
+        [
+          713,
+          1339
+        ],
+        [
+          690,
+          1348
+        ],
+        [
+          664,
+          1344
+        ],
+        [
+          643,
+          1336
+        ],
+        [
+          620,
+          1344
+        ],
+        [
+          596,
+          1334
+        ],
+        [
+          582,
+          1314
+        ],
+        [
+          577,
+          1288
+        ],
+        [
+          569,
+          1265
+        ],
+        [
+          557,
+          1247
+        ],
+        [
+          532,
+          1232
+        ],
+        [
+          533,
+          1212
+        ]
+      ],
+      "boundary_basis": "Manual trace of the recognisable central brown wet-vegetation/pool texture and its green margins in 16 June 2023 GE01 imagery, compared with dated 2025/2026 Sentinel-2 context. Existing western mixed unit takes priority where sketches overlap. The line is not a hydrological or peat-depth boundary.",
+      "classification_basis": "The seven 2026 Bog Phase 1 sites record E1.7. Spatially relevant sites within or near this pool-complex envelope support a provisional type. Small visible pool features remain part of a reviewable wet-vegetation complex; no open-water habitat code or percentage is invented.",
+      "review_needed": "Check outer wet-vegetation extent and temporal change; the visible pool edge is not the outer bog boundary. Keep as an imagery/field-code candidate, with low boundary confidence and no verified habitat-area claim."
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "all_layers_valid_after_relocation": true,
+  "relative_paths_and_source_insets_resolved": true,
+  "candidate_layouts_rendered_after_relocation": [
+    "Report candidate / C1",
+    "Report candidate / C2"
+  ],
+  "canonical_layouts_retained_in_derived_project": 17,
+  "derived_project_layouts": 19,
+  "figure_sizes_mm": [
+    [
+      170.0,
+      161.0
+    ],
+    [
+      170.0,
+      161.0
+    ]
+  ],
+  "paired_scales": [
+    20000.0,
+    20000.0,
+    20000.0,
+    20000.0
+  ],
+  "minimum_new_layout_label_pt": 7.5,
+  "new_layout_font_family": "Times New Roman",
+  "background_covers_full_map_frames": true,
+  "source_site_support_filter_checked": true,
+  "passed": true
+}

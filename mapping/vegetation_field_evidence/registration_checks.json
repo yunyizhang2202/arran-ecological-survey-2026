@@ -1,0 +1,159 @@
+{
+  "source_pdf_sha256": "10c87a25cbdb23e02f5692371b56834a220958914fb8fcd2d46b525cb51f8903",
+  "embedded_geographic_controls": [
+    {
+      "pdf_xy": [
+        36.0,
+        54.0
+      ],
+      "latitude": 55.70058,
+      "longitude": -5.29145,
+      "residual_source_3857_m": 0.4885573321953416
+    },
+    {
+      "pdf_xy": [
+        36.0,
+        504.0
+      ],
+      "latitude": 55.69234,
+      "longitude": -5.29089,
+      "residual_source_3857_m": 0.488557331264019
+    },
+    {
+      "pdf_xy": [
+        756.0,
+        504.0
+      ],
+      "latitude": 55.69285,
+      "longitude": -5.26751,
+      "residual_source_3857_m": 0.4885573349893093
+    },
+    {
+      "pdf_xy": [
+        756.0,
+        54.0
+      ],
+      "latitude": 55.70108,
+      "longitude": -5.26807,
+      "residual_source_3857_m": 0.4885573284700513
+    }
+  ],
+  "page_to_source3857_affine": [
+    [
+      3.614791242704324,
+      0.13854125655480548
+    ],
+    [
+      0.13853092187628135,
+      -3.614695993022906
+    ],
+    [
+      -589179.1327125861,
+      7499228.769815989
+    ]
+  ],
+  "maximum_corner_fit_residual_source_3857_m": 0.4885573349893093,
+  "fit_is_not_field_accuracy": true,
+  "field_geometry_uncertainty_unknown": true,
+  "source_schematic_precision": "Do not derive channel width, transect strip area, exact inaccessible area or coverage percentage.",
+  "features_by_kind": {
+    "transect_segment": 5,
+    "stream_reference": 6,
+    "field_entrance": 2,
+    "inaccessible_sketch": 1
+  },
+  "contour_frame_edge_closures": [
+    [
+      [
+        503.1533508300781,
+        504.20440673828125
+      ],
+      [
+        224.22840881347656,
+        504.19903564453125
+      ]
+    ],
+    [
+      [
+        236.3177947998047,
+        53.80134582519531
+      ],
+      [
+        252.53964233398438,
+        53.80339050292969
+      ]
+    ]
+  ],
+  "pin_images": 51,
+  "pins_within_5m_of_existing_position": 51,
+  "unique_candidate_positions_within_5m": 50,
+  "largest_pin_discrepancies": [
+    {
+      "source_pin_image": 23,
+      "pdf_x": 244.2314224243164,
+      "pdf_y": 228.233154296875,
+      "candidate_point_id": "S27",
+      "nearest_distance_m": 2.818,
+      "second_nearest_distance_m": 8.132,
+      "candidate_eventIDs": "SS-Veg-TS-139-2",
+      "original_featurePoint_values": "23",
+      "original_source_rows": "94 | 95 | 96 | 97 | 98 | 99 | 100",
+      "match_status": "coordinate-consistent candidate; require visible number agreement",
+      "not_used_for_habitat_assignment": true
+    },
+    {
+      "source_pin_image": 48,
+      "pdf_x": 271.5303497314453,
+      "pdf_y": 98.27679443359375,
+      "candidate_point_id": "S54",
+      "nearest_distance_m": 2.516,
+      "second_nearest_distance_m": 10.923,
+      "candidate_eventIDs": "SS-Veg-TS-159-3",
+      "original_featurePoint_values": "16",
+      "original_source_rows": "175 | 176 | 177 | 178 | 179 | 180",
+      "match_status": "coordinate-consistent candidate; require visible number agreement",
+      "not_used_for_habitat_assignment": true
+    },
+    {
+      "source_pin_image": 10,
+      "pdf_x": 163.48474884033203,
+      "pdf_y": 259.34954833984375,
+      "candidate_point_id": "S20",
+      "nearest_distance_m": 2.163,
+      "second_nearest_distance_m": 21.58,
+      "candidate_eventIDs": "SS-Veg-TS-149-1R",
+      "original_featurePoint_values": "9",
+      "original_source_rows": "28 | 29 | 30 | 31 | 32",
+      "match_status": "coordinate-consistent candidate; require visible number agreement",
+      "not_used_for_habitat_assignment": true
+    },
+    {
+      "source_pin_image": 29,
+      "pdf_x": 244.71086883544922,
+      "pdf_y": 218.22116088867188,
+      "candidate_point_id": "S28",
+      "nearest_distance_m": 2.101,
+      "second_nearest_distance_m": 23.256,
+      "candidate_eventIDs": "SS-Veg-TS-149-2",
+      "original_featurePoint_values": "8",
+      "original_source_rows": "143",
+      "match_status": "coordinate-consistent candidate; require visible number agreement",
+      "not_used_for_habitat_assignment": true
+    },
+    {
+      "source_pin_image": 46,
+      "pdf_x": 214.56067657470703,
+      "pdf_y": 194.85531616210938,
+      "candidate_point_id": "S39",
+      "nearest_distance_m": 1.749,
+      "second_nearest_distance_m": 6.124,
+      "candidate_eventIDs": "SS-Veg-TS-139-1R",
+      "original_featurePoint_values": "1",
+      "original_source_rows": "2 | 3 | 4 | 5 | 6",
+      "match_status": "coordinate-consistent candidate; require visible number agreement",
+      "not_used_for_habitat_assignment": true
+    }
+  ],
+  "formal_KML_not_replaced": true,
+  "habitat_boundaries_not_changed": true
+}

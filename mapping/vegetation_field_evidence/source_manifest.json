@@ -1,0 +1,130 @@
+{
+  "dispatch_key": "ARRAN-DISPATCH-FINAL-2026-11-26",
+  "afternoon_continuation": true,
+  "input_base_commit": "2544c0cc3f9e69fbb258d0d8d3f71258bbc687cc",
+  "source_group": "Vegetation Group; map directory listed Xiuh Merchant",
+  "source_folder": "https://uoe.sharepoint.com/sites/MscEcoEvoBio/Shared%20Documents/Vegetation%20Group/Figs/",
+  "coordinate_reference": "Embedded original GeoPDF /VP /Measure; no new external coordinate conversion",
+  "coordinator_package": {
+    "library_file_id": "libfile_f5df701ed8d4819181550a6f664218e2",
+    "version": 1
+  },
+  "acquisition_datetime_utc": "2026-11-26T16:32:29.869994+00:00",
+  "raw_PDF_download_url": "https://uoe.sharepoint.com/sites/MscEcoEvoBio/Shared%20Documents/Vegetation%20Group/Figs/Method%20map.pdf",
+  "credits": "OS, Esri, HERE, Garmin, iPC, Microsoft, Vantor; Vegetation Group field explanation",
+  "source_to_derived": [
+    {
+      "source": "Method_map_original.pdf",
+      "derived": "data/geopdf_vectors_page.json",
+      "processing": "Explicit visible method paths and embedded controls only; hidden/overpainted habitat layers are not classified."
+    },
+    {
+      "source": "Method_map_original.pdf",
+      "derived": "data/method_map_panel.png",
+      "processing": "Page-one map frame crop, 1440x900 pixels, for clearly labelled source inset."
+    },
+    {
+      "source": "data/geopdf_vectors_page.json",
+      "derived": "data/field_method_evidence_WGS84.geojson",
+      "processing": "GeoPDF corner fit in Web Mercator, then WGS84/BNG; 14 source schematic features; precision not field validated."
+    },
+    {
+      "source": "data/field_method_evidence_WGS84.geojson",
+      "derived": "data/vegetation_field_evidence.gpkg",
+      "processing": "Editable EPSG:27700 layers in the continued project."
+    }
+  ],
+  "files": [
+    {
+      "path": "mapping/vegetation_field_evidence/source/Full map with feature points.jpg",
+      "bytes": 65710,
+      "sha256": "1acce6134f7ccc890434a1f05c8fa93ff0fb58eac4a82408807be8d7a9b41005",
+      "original_name": "Full map with feature points.jpg",
+      "source_kind": "original PNG/JPG from coordinator package version 1",
+      "source_listed_modified": "2026-11-26 13:08 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    },
+    {
+      "path": "mapping/vegetation_field_evidence/source/Full map without feature points.jpg",
+      "bytes": 62235,
+      "sha256": "a87aa3468aa2b6b5af5dbfae2dd92fed2ae24c1f06a154b6f62e46d0741a1514",
+      "original_name": "Full map without feature points.jpg",
+      "source_kind": "original PNG/JPG from coordinator package version 1",
+      "source_listed_modified": "2026-11-26 13:08 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    },
+    {
+      "path": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+      "bytes": 584149,
+      "sha256": "10c87a25cbdb23e02f5692371b56834a220958914fb8fcd2d46b525cb51f8903",
+      "original_name": "Method_map_original.pdf",
+      "source_kind": "downloaded original PDF",
+      "source_listed_modified": "2026-11-26 11:47 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    },
+    {
+      "path": "mapping/vegetation_field_evidence/source/featurepoints1.png",
+      "bytes": 1410470,
+      "sha256": "4916eee4523881ae5a1f2cb5525790becaa1bc03911b51bc16cae308f27e1592",
+      "original_name": "featurepoints1.png",
+      "source_kind": "original PNG/JPG from coordinator package version 1",
+      "source_listed_modified": "2026-11-26 13:08 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    },
+    {
+      "path": "mapping/vegetation_field_evidence/source/featurepoints2.png",
+      "bytes": 1366245,
+      "sha256": "002c2807b139186fcd7fc33393156a45233d9bc8e3cda20bdae9559885d2f50c",
+      "original_name": "featurepoints2.png",
+      "source_kind": "original PNG/JPG from coordinator package version 1",
+      "source_listed_modified": "2026-11-26 13:08 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    },
+    {
+      "path": "mapping/vegetation_field_evidence/source/featurepoints3.png",
+      "bytes": 1313733,
+      "sha256": "143d75c9379b85f241f9549e42b4cd2897f020a40c1e1cd5368cbea264985b00",
+      "original_name": "featurepoints3.png",
+      "source_kind": "original PNG/JPG from coordinator package version 1",
+      "source_listed_modified": "2026-11-26 13:08 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    },
+    {
+      "path": "mapping/vegetation_field_evidence/source/featurepoints4.png",
+      "bytes": 1347283,
+      "sha256": "5a80c81ace7f4c0c2617b58bad3f6b610176c43190bf93de8ef196eb3b1a6514",
+      "original_name": "featurepoints4.png",
+      "source_kind": "original PNG/JPG from coordinator package version 1",
+      "source_listed_modified": "2026-11-26 13:08 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    },
+    {
+      "path": "mapping/vegetation_field_evidence/source/featurepoints5.png",
+      "bytes": 1423498,
+      "sha256": "50e91fd7295d5a02d24eeac34c406438f9ee5938ca1afd4419bbf9a3d641d45b",
+      "original_name": "featurepoints5.png",
+      "source_kind": "original PNG/JPG from coordinator package version 1",
+      "source_listed_modified": "2026-11-26 13:08 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    },
+    {
+      "path": "mapping/vegetation_field_evidence/source/featurepoints6.png",
+      "bytes": 1262102,
+      "sha256": "612195821d76be892c2a1ce61301a0c9c9148ddced35a9d1860425dde8481c03",
+      "original_name": "featurepoints6.png",
+      "source_kind": "original PNG/JPG from coordinator package version 1",
+      "source_listed_modified": "2026-11-26 13:08 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    },
+    {
+      "path": "mapping/vegetation_field_evidence/source/featurepoints7.png",
+      "bytes": 1315805,
+      "sha256": "ede93412da78653d43bdf5fd9037a4fcf9e334a8a2cb25a6b86a70517d115882",
+      "original_name": "featurepoints7.png",
+      "source_kind": "original PNG/JPG from coordinator package version 1",
+      "source_listed_modified": "2026-11-26 13:08 Europe/London",
+      "imagery_capture_date": "unknown; printed map date is not imagery capture date"
+    }
+  ],
+  "source_preservation": "All ten original files kept byte-for-byte; no raw plant table changes, new sampling units or colour-to-habitat inference."
+}

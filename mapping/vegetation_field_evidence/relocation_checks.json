@@ -1,0 +1,22 @@
+{
+  "all_layers_valid_after_relocation": true,
+  "no_original_absolute_source_paths": true,
+  "relative_picture_paths_resolved": [
+    "vegetation_field_evidence/data/method_map_panel.png",
+    "vegetation_field_evidence/data/method_map_panel.png"
+  ],
+  "changed_layouts_rendered_from_relocated_copy": [
+    "Survey locations / vegetation",
+    "Management / South"
+  ],
+  "total_layouts": 17,
+  "bird_bat_address_locations": 18,
+  "provisional_habitat_units": 7,
+  "source_sketch_feature_counts": {
+    "transect_segment": 5,
+    "stream_reference": 6,
+    "field_entrance": 2,
+    "inaccessible_sketch": 1
+  },
+  "passed": true
+}

@@ -1,0 +1,160 @@
+{
+  "retrieval_date": "2026-11-25",
+  "capture_window": [
+    "2025-05-19",
+    "2025-12-31"
+  ],
+  "exact_local_capture_date_confirmed": false,
+  "native_resolution_m": 0.5,
+  "output_pixel_m": 1,
+  "derivation": "Difference between paired 1 m average-resampled DSM and DTM; negative values retained",
+  "interpretation": "Historical structural surface-height proxy only; buildings and processing effects are not separated. No automatic habitat classification.",
+  "licence": "Open Government Licence v3",
+  "attribution": "Crown copyright Scottish Government; Crown copyright and database right (2025)",
+  "source_api": "https://api.remotesensing.data.gov.scot",
+  "query": {
+    "collections": [
+      "scotland-gov/lidar/national-lidar-programme/dtm",
+      "scotland-gov/lidar/national-lidar-programme/dsm"
+    ],
+    "footprint": "POLYGON((-5.30 55.69,-5.25 55.69,-5.25 55.715,-5.30 55.715,-5.30 55.69))",
+    "spatialop": "intersects",
+    "limit": 50,
+    "offset": 0
+  },
+  "output_bounds_bng": [
+    193156,
+    649016,
+    195017,
+    651413
+  ],
+  "selected_sources": [
+    {
+      "name": "nr9349_50cm_dsm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dsm/27700/gridded/NR9349_50cm_DSM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18206444,
+      "tile": "NR9349"
+    },
+    {
+      "name": "nr9350_50cm_dsm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dsm/27700/gridded/NR9350_50cm_DSM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 13973417,
+      "tile": "NR9350"
+    },
+    {
+      "name": "nr9351_50cm_dsm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dsm/27700/gridded/NR9351_50cm_DSM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 14527390,
+      "tile": "NR9351"
+    },
+    {
+      "name": "nr9449_50cm_dsm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dsm/27700/gridded/NR9449_50cm_DSM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18394597,
+      "tile": "NR9449"
+    },
+    {
+      "name": "nr9450_50cm_dsm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dsm/27700/gridded/NR9450_50cm_DSM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18751195,
+      "tile": "NR9450"
+    },
+    {
+      "name": "nr9451_50cm_dsm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dsm/27700/gridded/NR9451_50cm_DSM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18324609,
+      "tile": "NR9451"
+    },
+    {
+      "name": "nr9549_50cm_dsm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dsm/27700/gridded/NR9549_50cm_DSM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18930505,
+      "tile": "NR9549"
+    },
+    {
+      "name": "nr9550_50cm_dsm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dsm/27700/gridded/NR9550_50cm_DSM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18351845,
+      "tile": "NR9550"
+    },
+    {
+      "name": "nr9551_50cm_dsm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dsm/27700/gridded/NR9551_50cm_DSM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18271983,
+      "tile": "NR9551"
+    },
+    {
+      "name": "nr9349_50cm_dtm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dtm/27700/gridded/NR9349_50cm_DTM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18197514,
+      "tile": "NR9349"
+    },
+    {
+      "name": "nr9350_50cm_dtm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dtm/27700/gridded/NR9350_50cm_DTM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 13791687,
+      "tile": "NR9350"
+    },
+    {
+      "name": "nr9351_50cm_dtm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dtm/27700/gridded/NR9351_50cm_DTM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 14595199,
+      "tile": "NR9351"
+    },
+    {
+      "name": "nr9449_50cm_dtm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dtm/27700/gridded/NR9449_50cm_DTM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18332609,
+      "tile": "NR9449"
+    },
+    {
+      "name": "nr9450_50cm_dtm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dtm/27700/gridded/NR9450_50cm_DTM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18723322,
+      "tile": "NR9450"
+    },
+    {
+      "name": "nr9451_50cm_dtm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dtm/27700/gridded/NR9451_50cm_DTM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18337425,
+      "tile": "NR9451"
+    },
+    {
+      "name": "nr9549_50cm_dtm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dtm/27700/gridded/NR9549_50cm_DTM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18937659,
+      "tile": "NR9549"
+    },
+    {
+      "name": "nr9550_50cm_dtm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dtm/27700/gridded/NR9550_50cm_DTM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18334830,
+      "tile": "NR9550"
+    },
+    {
+      "name": "nr9551_50cm_dtm_scotlandnationallidar",
+      "url": "https://srsp-open-data.s3-eu-west-2.amazonaws.com/lidar/national-lidar-programme/dtm/27700/gridded/NR9551_50cm_DTM_ScotlandNationalLiDAR.tif",
+      "native_file_bytes": 18296184,
+      "tile": "NR9551"
+    }
+  ],
+  "paired_valid_pixel_percent_context": 95.03191904083937,
+  "files": [
+    {
+      "file": "NLP_2025_dtm_1m_context.tif",
+      "bytes": 10073709,
+      "sha256": "b270d1c8fc21f86f16d3020e742487e6d7ecc1c13e6bc87ebff5945175dc0152"
+    },
+    {
+      "file": "NLP_2025_dsm_1m_context.tif",
+      "bytes": 10496718,
+      "sha256": "116f4858435c564c65c12258b52c5026634e68f56a40b50f520aa4517a6a9899"
+    },
+    {
+      "file": "NLP_2025_surface_minus_terrain_1m.tif",
+      "bytes": 10487072,
+      "sha256": "f942380f5c8bbf15c5c863ea4ccb6d3bc22a510bcb79b33d67f87dc015e0ec9c"
+    }
+  ],
+  "api_reference": "https://github.com/jncc/scottish-lidar"
+}

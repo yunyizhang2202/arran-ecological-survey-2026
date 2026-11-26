@@ -34,18 +34,13 @@ and the older South tab are not added as extra observations.
   otherwise retained. Colours indicate broad groups; they are not a complete
   JNCC polygon symbology or a surveyed habitat area estimate.
 
-The source has point coordinates and classification records but no supplied
-habitat polygons. Add the verified mapped boundaries when available. Do not
-interpolate habitat polygons or calculate their areas from these points alone.
-
-Xiuh's message supplied on 25 November describes Digimap aerial imagery as her
-background and colour, texture and vegetation structure as the basis for
-provisional habitat boundaries, intended for field verification/refinement.
-She also describes a labelled map of georeferenced field-observation points
-and says she will send the files. No polygon dataset or imagery has yet been
-received in this repository snapshot. When received, compare the actual map
-and its evidence with these positions before adding any habitat polygons;
-retain provisional/field-verified status and image date/source attribution.
+The source has point coordinates and classification records but no field-mapped
+habitat polygons. Independent desk interpretation continues in
+`mapping/phase1_working/` using shared raw records, supplied survey outlines
+and independently acquired imagery. No Xiuh map, boundaries, imagery or
+personal cartographic products are requested or awaited. Keep source dates,
+evidence and uncertainty with each unit; do not interpolate habitat areas
+from points.
 
 ## Bird and bat data, 24 November 2026 at 19:00
 
@@ -65,10 +60,7 @@ only NA in the latest source:
 | SS-BBS-AUBI-E159-2 | NA taxon and status | Previously confirmed omission remains unresolved in this download |
 | SS-BBS-AUBI-M169-1 | NA taxon and status | Previously confirmed omission remains unresolved in this download |
 
-Three other acoustic bird events also contain only NA. Their presence alone
-does not establish an entry omission: failed recordings were explicitly coded
-NA by the group. Do not turn NA into absence or assume it was caused by software
-misidentification.
+Three other acoustic bird events contain only NA. The preserved workbook README row 31 explicitly defines these periods as failed recordings or no WAV data. They are recording-data unavailable; the two specific prior entry omissions retain their separate history. None becomes a successful non-detection or zero. The accepted 26-Nov coordinate package version 1 now links 65 defined events to 18 address locations in the continued Phase 1 project; field GPS accuracy remains unknown.
 
 One bat occurrence row, `SS-BBS-AUBA-E139-1`, has no matching Sampling Events
 identifier. It reports Nyctalus leisleri with occurrenceStatus 1. The observation
@@ -102,8 +94,8 @@ CRS: British National Grid (EPSG:27700); input point coordinates WGS84.
 解压整个文件夹后打开 `.qgz`，不要单独移动工程文件。现已做好植物生境调查点、
 target notes、南北地块边界和离线底图。73个位置显示在主图，另2个偏远坐标保留
 在核查图层，13条无可用坐标的物种记录保留在表中。这里只整理有来源的观测点，
-完整生境分区等待原图或边界记录。
+生境边界接续独立影像解译，不等待 Xiuh 的个人制图文件。
 
-鸟组今晚19:00更新了文件，但此前说会补的两项鸟类记录仍为NA，具体编号见上表。
+鸟组完整快照仍为11月24日19:00；11月26日独立取得在线单元格值，两项既有漏录仍为NA；11月25日总协调当时只见列表信息。没有取得新版完整工作簿。原件README第31行说明其余3场NA为录音数据不可用。最新18处地址坐标已接入65事件，未填GPS精度或推断设备数。
 另有一条蝙蝠记录没有对应Sampling Events编号，详见核查CSV。原始表、v4文档和
 共享文件均未修改。图中的TN编号为本次制图生成，可在属性表查到原始记录行。

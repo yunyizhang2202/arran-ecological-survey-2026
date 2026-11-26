@@ -1,0 +1,6 @@
+{
+  "url": "https://www.maps.north-ayrshire.gov.uk/arcgis/rest/services/AGOL/Open_Data_Portal4/FeatureServer/18/query?where=1%3D1&geometry=-5.31%2C55.68%2C-5.24%2C55.72&geometryType=esriGeometryEnvelope&inSR=4326&outSR=27700&spatialRel=esriSpatialRelIntersects&outFields=%2A&f=geojson",
+  "retrieved": "2026-11-25",
+  "credit": "Copyright North Ayrshire Council, contains Ordnance Survey data \u00a9 Crown copyright and database right (2017)",
+  "limitation": "Adopted core paths are not all paths and contain no visitor counts"
+}

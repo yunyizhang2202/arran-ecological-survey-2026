@@ -1,0 +1,21 @@
+{
+  "review_date": "2026-11-25",
+  "habitat_units": 7,
+  "scope": "This evidence-index update preserves its current input geometries/codes; separate delineation decisions may revise earlier generated drafts",
+  "all_existing_geometry_and_codes_unchanged": true,
+  "field_evidence_links": 78,
+  "imagery_quality_rows": 54,
+  "imagery_manifest_hashes_match": true,
+  "primary_quality_overlay_features": 7,
+  "field_verified_boundaries": 0,
+  "independent_mapping_no_Xiuh_files_required": true,
+  "geometry_sha256": {
+    "N-W01": "a2093ccc4cf159b3728aedcebaa8f10096e56aa69801cfb8e00d4992a6f47bca",
+    "S-W01": "ffe01279e2e84685dd605f19b9dc6b467956b3710780a64e1b2e98650c457ac4",
+    "N-B01": "a6e4eddaf66a4800873e656c2a1875a9beddb0ac9ff9c24d67e93e4f547fea22",
+    "N-M01": "eb8b837143cf5761289567e882d594cc0951cba92b61a8dae6f13f077c0c53ab",
+    "N-M02": "37b37c35587b0cdc3b5680faabb59036ef8463f17a67090749844b6aa07b9722",
+    "S-M01": "057bd565c8fa31363088c52619faa4af593d853bf4966f443e27ac558d86f0a8",
+    "S-BG01": "77756d6ebd833e6c4e35dbc75bbcebd61c627a16afb79270cab96c60e032810c"
+  }
+}

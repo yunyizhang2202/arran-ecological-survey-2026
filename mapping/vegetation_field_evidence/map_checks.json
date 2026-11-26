@@ -1,0 +1,24 @@
+{
+  "dispatch_key": "ARRAN-DISPATCH-FINAL-2026-11-26",
+  "afternoon_continuation": true,
+  "layouts": 17,
+  "changed_layouts": [
+    "Survey locations / vegetation",
+    "Management / South"
+  ],
+  "all_previous_layout_names_retained": true,
+  "formal_KML_geometries_unchanged": true,
+  "seven_provisional_habitat_geometries_unchanged": true,
+  "editable_features_by_kind": {
+    "transect_segment": 5,
+    "stream_reference": 6,
+    "field_entrance": 2,
+    "inaccessible_sketch": 1
+  },
+  "all_new_layers_valid": true,
+  "source_inset_in_both_updated_plates": true,
+  "source_geopdf_sha256": "10c87a25cbdb23e02f5692371b56834a220958914fb8fcd2d46b525cb51f8903",
+  "field_geometry_precision_unknown": true,
+  "no_area_coverage_or_channel_width_estimates": true,
+  "no_biological_result_or_habitat_assignment_changes": true
+}

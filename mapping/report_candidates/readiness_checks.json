@@ -1,0 +1,37 @@
+{
+  "dispatch_key": "ARRAN-DISPATCH-FINAL-2026-11-26",
+  "scope": "Evening readiness: shortlist, actual-size preview and number/unit/source index only",
+  "accepted_evidence_commit": "9c1c1078bf0929b60215b3403e7a391dd4622919",
+  "canonical_project_bytes_unchanged": true,
+  "canonical_layouts_unchanged": 17,
+  "derived_candidate_layouts": 19,
+  "two_core_candidates_and_one_optional": true,
+  "actual_figure_widths_mm": {
+    "C1": 170.0388888888889,
+    "C2": 170.0388888888889,
+    "C3": 169.99999999999028
+  },
+  "actual_size_preview_pages": 3,
+  "numbers_with_source_unit_denominator_and_limits": 20,
+  "source_versions_and_control_values_checked": true,
+  "new_candidate_PDF_fonts_embedded_Times_New_Roman": true,
+  "font_reports": {
+    "C1": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nTimesNewRomanPS-BoldMT               CID TrueType      Identity-H       yes no  yes      8  0\nTimesNewRomanPSMT                    CID TrueType      Identity-H       yes no  yes     14  0\n",
+    "C2": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nTimesNewRomanPS-BoldMT               CID TrueType      Identity-H       yes no  yes      8  0\nTimesNewRomanPSMT                    CID TrueType      Identity-H       yes no  yes     13  0\n",
+    "C3": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nDFKAVT+TimesNewRomanPSMT             CID TrueType      Identity-H       yes yes yes     15  0\nDFKAVT+TimesNewRomanPS-BoldMT        CID TrueType      Identity-H       yes yes yes     22  0\n"
+  },
+  "new_minimum_layout_text_pt": 7.5,
+  "source_data_results_and_address_joins_unchanged": true,
+  "logical_GPKGs_unchanged": [
+    "mapping/management_and_coverage/data/management_and_coverage.gpkg",
+    "mapping/phase1_working/data/phase1_working.gpkg",
+    "mapping/vegetation/data/arran_vegetation.gpkg"
+  ],
+  "relative_project_paths_and_paired_scale_verified": true,
+  "no_full_analysis_rerun": true,
+  "no_body_draft_or_final_recommendation": true,
+  "seven_provisional_habitat_confidence_not_upgraded": true,
+  "buffer2_archive_only": true,
+  "visual_review": "All three A4 pages rendered at 96 dpi / actual 170 mm figure width; labels, legend and density reviewed.",
+  "passed": true
+}

@@ -1,0 +1,1281 @@
+{
+  "source": "source/Method_map_original.pdf",
+  "source_sha256": "10c87a25cbdb23e02f5692371b56834a220958914fb8fcd2d46b525cb51f8903",
+  "page_size_points": [
+    792.0,
+    612.0
+  ],
+  "viewport_bbox_pdf_bottom_left": [
+    36.0,
+    108.0,
+    756.0,
+    558.0
+  ],
+  "geographic_controls_lat_lon": [
+    55.70058,
+    -5.29145,
+    55.69234,
+    -5.29089,
+    55.69285,
+    -5.26751,
+    55.70108,
+    -5.26807
+  ],
+  "normalized_controls": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "source_crs_wkt": "PROJCS[\"WGS_1984_Web_Mercator\",GEOGCS[\"GCS_WGS_1984_Major_AuxSphere\",DATUM[\"D_WGS_1984_Major_AuxSphere\",SPHEROID[\"WGS_1984\",6378137.0,0.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Mercator\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",0.0],PARAMETER[\"Standard_Parallel_1\",0.0],UNIT[\"Meter\",1.0]]",
+  "paths": [
+    {
+      "source_drawing_index": 216,
+      "kind": "transect_segment",
+      "label": "T3",
+      "team": "Ross / Xiuh / Chloe",
+      "segments": [
+        [
+          [
+            253.37567138671875,
+            107.38484191894531
+          ],
+          [
+            326.66912841796875,
+            233.09774780273438
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 217,
+      "kind": "transect_segment",
+      "label": "T1",
+      "team": "Ross",
+      "segments": [
+        [
+          [
+            135.7955322265625,
+            188.32577514648438
+          ],
+          [
+            245.8758544921875,
+            312.2179260253906
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 218,
+      "kind": "transect_segment",
+      "label": "T2",
+      "team": "Xiuh / Chloe",
+      "segments": [
+        [
+          [
+            200.5252685546875,
+            187.22702026367188
+          ],
+          [
+            278.31500244140625,
+            282.3498229980469
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 219,
+      "kind": "transect_segment",
+      "label": "T3",
+      "team": "Ross / Xiuh / Chloe",
+      "segments": [
+        [
+          [
+            681.0479736328125,
+            325.7245178222656
+          ],
+          [
+            563.6326904296875,
+            297.531494140625
+          ]
+        ],
+        [
+          [
+            563.6326904296875,
+            297.531494140625
+          ],
+          [
+            565.6854248046875,
+            298.02056884765625
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 220,
+      "kind": "transect_segment",
+      "label": "T1",
+      "team": "Ross",
+      "segments": [
+        [
+          [
+            724.2655029296875,
+            393.90185546875
+          ],
+          [
+            607.4266357421875,
+            434.40142822265625
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 221,
+      "kind": "stream_reference",
+      "label": "Topographic-map stream reference",
+      "segments": [
+        [
+          [
+            294.4070739746094,
+            366.5788269042969
+          ],
+          [
+            311.09869384765625,
+            350.427001953125
+          ]
+        ],
+        [
+          [
+            311.09869384765625,
+            350.427001953125
+          ],
+          [
+            313.4070129394531,
+            337.7361755371094
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 222,
+      "kind": "stream_reference",
+      "label": "Topographic-map stream reference",
+      "segments": [
+        [
+          [
+            334.1205139160156,
+            376.37884521484375
+          ],
+          [
+            333.53887939453125,
+            401.1847839355469
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 223,
+      "kind": "stream_reference",
+      "label": "Topographic-map stream reference",
+      "segments": [
+        [
+          [
+            129.22930908203125,
+            376.392333984375
+          ],
+          [
+            150.53126525878906,
+            363.7098083496094
+          ]
+        ],
+        [
+          [
+            150.53126525878906,
+            363.7098083496094
+          ],
+          [
+            208.65463256835938,
+            352.740478515625
+          ]
+        ],
+        [
+          [
+            208.65463256835938,
+            352.740478515625
+          ],
+          [
+            253.5452117919922,
+            356.1943359375
+          ]
+        ],
+        [
+          [
+            253.5452117919922,
+            356.1943359375
+          ],
+          [
+            317.43206787109375,
+            337.16009521484375
+          ]
+        ],
+        [
+          [
+            317.43206787109375,
+            337.16009521484375
+          ],
+          [
+            328.3694763183594,
+            321.0075988769531
+          ]
+        ],
+        [
+          [
+            328.3694763183594,
+            321.0075988769531
+          ],
+          [
+            344.48468017578125,
+            314.660888671875
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 224,
+      "kind": "stream_reference",
+      "label": "Topographic-map stream reference",
+      "segments": [
+        [
+          [
+            566.53955078125,
+            490.655029296875
+          ],
+          [
+            557.9056396484375,
+            479.1154479980469
+          ]
+        ],
+        [
+          [
+            557.9056396484375,
+            479.1154479980469
+          ],
+          [
+            548.7036743164062,
+            445.08758544921875
+          ]
+        ],
+        [
+          [
+            548.7036743164062,
+            445.08758544921875
+          ],
+          [
+            533.1752319335938,
+            419.7135009765625
+          ]
+        ],
+        [
+          [
+            533.1752319335938,
+            419.7135009765625
+          ],
+          [
+            523.4065551757812,
+            357.423095703125
+          ]
+        ],
+        [
+          [
+            523.4065551757812,
+            357.423095703125
+          ],
+          [
+            458.9558410644531,
+            314.7403259277344
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 225,
+      "kind": "stream_reference",
+      "label": "Topographic-map stream reference",
+      "segments": [
+        [
+          [
+            332.389404296875,
+            384.4584045410156
+          ],
+          [
+            326.636962890625,
+            386.759521484375
+          ]
+        ]
+      ]
+    },
+    {
+      "source_drawing_index": 226,
+      "kind": "stream_reference",
+      "label": "Topographic-map stream reference",
+      "segments": [
+        [
+          [
+            301.9327087402344,
+            406.47674560546875
+          ],
+          [
+            312.7924499511719,
+            389.7408447265625
+          ]
+        ],
+        [
+          [
+            312.7924499511719,
+            389.7408447265625
+          ],
+          [
+            318.9642639160156,
+            387.9862365722656
+          ]
+        ],
+        [
+          [
+            318.9642639160156,
+            387.9862365722656
+          ],
+          [
+            332.7522888183594,
+            372.1332702636719
+          ]
+        ],
+        [
+          [
+            332.7522888183594,
+            372.1332702636719
+          ],
+          [
+            338.9246826171875,
+            368.01690673828125
+          ]
+        ],
+        [
+          [
+            338.9246826171875,
+            368.01690673828125
+          ],
+          [
+            353.60205078125,
+            352.4582824707031
+          ]
+        ],
+        [
+          [
+            353.60205078125,
+            352.4582824707031
+          ],
+          [
+            363.8758850097656,
+            350.99114990234375
+          ]
+        ],
+        [
+          [
+            363.8758850097656,
+            350.99114990234375
+          ],
+          [
+            371.20904541015625,
+            335.14068603515625
+          ]
+        ],
+        [
+          [
+            371.20904541015625,
+            335.14068603515625
+          ],
+          [
+            371.2113037109375,
+            334.5603332519531
+          ]
+        ]
+      ]
+    }
+  ],
+  "access": [
+    {
+      "label": "A1",
+      "source_drawing_index": 227,
+      "pdf_point": [
+        275.83538818359375,
+        94.61949157714844
+      ],
+      "anchor": "tip of the original smaller source pin; enlarged overlay is not a second entrance"
+    },
+    {
+      "label": "A2",
+      "source_drawing_index": 229,
+      "pdf_point": [
+        561.4102783203125,
+        215.4754638671875
+      ],
+      "anchor": "tip of the original smaller source pin; enlarged overlay is not a second entrance"
+    }
+  ],
+  "numbered_pins": [
+    {
+      "image_number": 4,
+      "pdf_bbox": [
+        209.6539306640625,
+        188.45989990234375,
+        231.37806701660156,
+        218.45989990234375
+      ],
+      "pdf_point": [
+        220.51599884033203,
+        203.45989990234375
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 5,
+      "pdf_bbox": [
+        238.27059936523438,
+        242.3892822265625,
+        259.9947509765625,
+        272.3892822265625
+      ],
+      "pdf_point": [
+        249.13267517089844,
+        257.3892822265625
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 6,
+      "pdf_bbox": [
+        234.15541076660156,
+        271.79925537109375,
+        255.87954711914062,
+        301.79925537109375
+      ],
+      "pdf_point": [
+        245.0174789428711,
+        286.79925537109375
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 7,
+      "pdf_bbox": [
+        146.1458282470703,
+        184.0675048828125,
+        167.86996459960938,
+        214.0675048828125
+      ],
+      "pdf_point": [
+        157.00789642333984,
+        199.0675048828125
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 8,
+      "pdf_bbox": [
+        122.47937774658203,
+        186.4741973876953,
+        144.20352172851562,
+        216.4741973876953
+      ],
+      "pdf_point": [
+        133.34144973754883,
+        201.4741973876953
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 9,
+      "pdf_bbox": [
+        161.34503173828125,
+        249.40731811523438,
+        183.0691680908203,
+        279.4073181152344
+      ],
+      "pdf_point": [
+        172.20709991455078,
+        264.4073181152344
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 10,
+      "pdf_bbox": [
+        152.6226806640625,
+        244.34954833984375,
+        174.34681701660156,
+        274.34954833984375
+      ],
+      "pdf_point": [
+        163.48474884033203,
+        259.34954833984375
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 11,
+      "pdf_bbox": [
+        147.74244689941406,
+        255.19210815429688,
+        169.46658325195312,
+        285.1921081542969
+      ],
+      "pdf_point": [
+        158.6045150756836,
+        270.1921081542969
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 12,
+      "pdf_bbox": [
+        170.85389709472656,
+        232.44967651367188,
+        192.57803344726562,
+        262.4496765136719
+      ],
+      "pdf_point": [
+        181.7159652709961,
+        247.44967651367188
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 13,
+      "pdf_bbox": [
+        229.4776153564453,
+        278.797119140625,
+        251.20175170898438,
+        308.797119140625
+      ],
+      "pdf_point": [
+        240.33968353271484,
+        293.797119140625
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 14,
+      "pdf_bbox": [
+        658.3031005859375,
+        317.20086669921875,
+        680.0272216796875,
+        347.20086669921875
+      ],
+      "pdf_point": [
+        669.1651611328125,
+        332.20086669921875
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 15,
+      "pdf_bbox": [
+        598.8057250976562,
+        260.5028991699219,
+        620.5298461914062,
+        290.5028991699219
+      ],
+      "pdf_point": [
+        609.6677856445312,
+        275.5028991699219
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 16,
+      "pdf_bbox": [
+        698.24560546875,
+        383.9629821777344,
+        719.9697265625,
+        413.9629821777344
+      ],
+      "pdf_point": [
+        709.107666015625,
+        398.9629821777344
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 17,
+      "pdf_bbox": [
+        658.9747924804688,
+        415.7773742675781,
+        680.6989135742188,
+        445.7773742675781
+      ],
+      "pdf_point": [
+        669.8368530273438,
+        430.7773742675781
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 18,
+      "pdf_bbox": [
+        573.0430908203125,
+        274.36785888671875,
+        594.7672119140625,
+        304.36785888671875
+      ],
+      "pdf_point": [
+        583.9051513671875,
+        289.36785888671875
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 19,
+      "pdf_bbox": [
+        616.54248046875,
+        409.67486572265625,
+        638.2666015625,
+        439.67486572265625
+      ],
+      "pdf_point": [
+        627.404541015625,
+        424.67486572265625
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 20,
+      "pdf_bbox": [
+        215.8781280517578,
+        172.29330444335938,
+        237.60226440429688,
+        202.29330444335938
+      ],
+      "pdf_point": [
+        226.74019622802734,
+        187.29330444335938
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 21,
+      "pdf_bbox": [
+        215.71768188476562,
+        176.44139099121094,
+        237.4418182373047,
+        206.44139099121094
+      ],
+      "pdf_point": [
+        226.57975006103516,
+        191.44139099121094
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 22,
+      "pdf_bbox": [
+        248.5480499267578,
+        243.99227905273438,
+        270.2721862792969,
+        273.9922790527344
+      ],
+      "pdf_point": [
+        259.41011810302734,
+        258.9922790527344
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 23,
+      "pdf_bbox": [
+        233.36935424804688,
+        213.233154296875,
+        255.09349060058594,
+        243.233154296875
+      ],
+      "pdf_point": [
+        244.2314224243164,
+        228.233154296875
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 24,
+      "pdf_bbox": [
+        219.74169921875,
+        187.124755859375,
+        241.46583557128906,
+        217.124755859375
+      ],
+      "pdf_point": [
+        230.60376739501953,
+        202.124755859375
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 25,
+      "pdf_bbox": [
+        247.7866973876953,
+        261.8711242675781,
+        269.5108337402344,
+        291.8711242675781
+      ],
+      "pdf_point": [
+        258.64876556396484,
+        276.8711242675781
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 26,
+      "pdf_bbox": [
+        200.94618225097656,
+        180.23858642578125,
+        222.67031860351562,
+        210.23858642578125
+      ],
+      "pdf_point": [
+        211.8082504272461,
+        195.23858642578125
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 27,
+      "pdf_bbox": [
+        195.63246154785156,
+        199.43768310546875,
+        217.35659790039062,
+        229.43768310546875
+      ],
+      "pdf_point": [
+        206.4945297241211,
+        214.43768310546875
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 28,
+      "pdf_bbox": [
+        185.6300811767578,
+        193.13157653808594,
+        207.35421752929688,
+        223.13157653808594
+      ],
+      "pdf_point": [
+        196.49214935302734,
+        208.13157653808594
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 29,
+      "pdf_bbox": [
+        233.8488006591797,
+        203.22116088867188,
+        255.57293701171875,
+        233.22116088867188
+      ],
+      "pdf_point": [
+        244.71086883544922,
+        218.22116088867188
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 30,
+      "pdf_bbox": [
+        212.97598266601562,
+        248.68359375,
+        234.7001190185547,
+        278.68359375
+      ],
+      "pdf_point": [
+        223.83805084228516,
+        263.68359375
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 31,
+      "pdf_bbox": [
+        215.64300537109375,
+        254.87484741210938,
+        237.3671417236328,
+        284.8748474121094
+      ],
+      "pdf_point": [
+        226.50507354736328,
+        269.8748474121094
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 32,
+      "pdf_bbox": [
+        229.74072265625,
+        272.9955749511719,
+        251.46485900878906,
+        302.9955749511719
+      ],
+      "pdf_point": [
+        240.60279083251953,
+        287.9955749511719
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 33,
+      "pdf_bbox": [
+        224.78765869140625,
+        286.20556640625,
+        246.5117950439453,
+        316.20556640625
+      ],
+      "pdf_point": [
+        235.64972686767578,
+        301.20556640625
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 34,
+      "pdf_bbox": [
+        214.89112854003906,
+        276.9766845703125,
+        236.61526489257812,
+        306.9766845703125
+      ],
+      "pdf_point": [
+        225.7531967163086,
+        291.9766845703125
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 35,
+      "pdf_bbox": [
+        251.03697204589844,
+        99.32841491699219,
+        272.7611083984375,
+        129.3284149169922
+      ],
+      "pdf_point": [
+        261.89904022216797,
+        114.32841491699219
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 36,
+      "pdf_bbox": [
+        240.5468292236328,
+        108.18475341796875,
+        262.2709655761719,
+        138.18475341796875
+      ],
+      "pdf_point": [
+        251.40889739990234,
+        123.18475341796875
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 37,
+      "pdf_bbox": [
+        242.80191040039062,
+        123.39524841308594,
+        264.52606201171875,
+        153.39524841308594
+      ],
+      "pdf_point": [
+        253.6639862060547,
+        138.39524841308594
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 38,
+      "pdf_bbox": [
+        264.03265380859375,
+        146.3074188232422,
+        285.7568054199219,
+        176.3074188232422
+      ],
+      "pdf_point": [
+        274.8947296142578,
+        161.3074188232422
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 39,
+      "pdf_bbox": [
+        268.4366760253906,
+        152.25035095214844,
+        290.16082763671875,
+        182.25035095214844
+      ],
+      "pdf_point": [
+        279.2987518310547,
+        167.25035095214844
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 40,
+      "pdf_bbox": [
+        291.0429992675781,
+        172.343994140625,
+        312.76715087890625,
+        202.343994140625
+      ],
+      "pdf_point": [
+        301.9050750732422,
+        187.343994140625
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 41,
+      "pdf_bbox": [
+        264.5098876953125,
+        172.79454040527344,
+        286.2340393066406,
+        202.79454040527344
+      ],
+      "pdf_point": [
+        275.37196350097656,
+        187.79454040527344
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 42,
+      "pdf_bbox": [
+        252.77027893066406,
+        170.91122436523438,
+        274.4944152832031,
+        200.91122436523438
+      ],
+      "pdf_point": [
+        263.6323471069336,
+        185.91122436523438
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 43,
+      "pdf_bbox": [
+        259.47979736328125,
+        190.20242309570312,
+        281.2039489746094,
+        220.20242309570312
+      ],
+      "pdf_point": [
+        270.3418731689453,
+        205.20242309570312
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 44,
+      "pdf_bbox": [
+        282.0523986816406,
+        176.2875213623047,
+        303.77655029296875,
+        206.2875213623047
+      ],
+      "pdf_point": [
+        292.9144744873047,
+        191.2875213623047
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 45,
+      "pdf_bbox": [
+        289.2249755859375,
+        181.17294311523438,
+        310.9491271972656,
+        211.17294311523438
+      ],
+      "pdf_point": [
+        300.08705139160156,
+        196.17294311523438
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 46,
+      "pdf_bbox": [
+        206.41412353515625,
+        183.60531616210938,
+        222.7072296142578,
+        206.10531616210938
+      ],
+      "pdf_point": [
+        214.56067657470703,
+        194.85531616210938
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 47,
+      "pdf_bbox": [
+        206.4181671142578,
+        183.6118927001953,
+        222.71127319335938,
+        206.1118927001953
+      ],
+      "pdf_point": [
+        214.5647201538086,
+        194.8618927001953
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 48,
+      "pdf_bbox": [
+        260.66827392578125,
+        83.27679443359375,
+        282.3924255371094,
+        113.27679443359375
+      ],
+      "pdf_point": [
+        271.5303497314453,
+        98.27679443359375
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 49,
+      "pdf_bbox": [
+        267.8724060058594,
+        89.54630279541016,
+        284.1654968261719,
+        112.04630279541016
+      ],
+      "pdf_point": [
+        276.0189514160156,
+        100.79630279541016
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 50,
+      "pdf_bbox": [
+        239.01092529296875,
+        219.53329467773438,
+        255.3040313720703,
+        242.03329467773438
+      ],
+      "pdf_point": [
+        247.15747833251953,
+        230.78329467773438
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 51,
+      "pdf_bbox": [
+        300.0435485839844,
+        206.6140899658203,
+        321.7677001953125,
+        236.6140899658203
+      ],
+      "pdf_point": [
+        310.90562438964844,
+        221.6140899658203
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 52,
+      "pdf_bbox": [
+        319.467529296875,
+        198.12713623046875,
+        341.1916809082031,
+        228.12713623046875
+      ],
+      "pdf_point": [
+        330.32960510253906,
+        213.12713623046875
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 53,
+      "pdf_bbox": [
+        596.980712890625,
+        262.00457763671875,
+        618.704833984375,
+        292.00457763671875
+      ],
+      "pdf_point": [
+        607.8427734375,
+        277.00457763671875
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    },
+    {
+      "image_number": 54,
+      "pdf_bbox": [
+        573.41259765625,
+        302.3532409667969,
+        595.13671875,
+        332.3532409667969
+      ],
+      "pdf_point": [
+        584.274658203125,
+        317.3532409667969
+      ],
+      "interpretation": "Source marker image centre (coordinate anchor checked against source rows); visual comparison only until checked against original featurePoint/event rows."
+    }
+  ],
+  "inaccessible_visible_contour": {
+    "source_drawing_index": 215,
+    "segments": [
+      [
+        [
+          358.96746826171875,
+          201.68313598632812
+        ],
+        [
+          514.4241943359375,
+          286.1162109375
+        ]
+      ],
+      [
+        [
+          514.4241943359375,
+          286.1162109375
+        ],
+        [
+          540.3286743164062,
+          279.1944274902344
+        ]
+      ],
+      [
+        [
+          540.3286743164062,
+          279.1944274902344
+        ],
+        [
+          607.0368041992188,
+          481.07080078125
+        ]
+      ],
+      [
+        [
+          607.0368041992188,
+          481.07080078125
+        ],
+        [
+          503.1533508300781,
+          504.20440673828125
+        ]
+      ],
+      [
+        [
+          224.22840881347656,
+          504.19903564453125
+        ],
+        [
+          129.37786865234375,
+          387.64630126953125
+        ]
+      ],
+      [
+        [
+          129.37786865234375,
+          387.64630126953125
+        ],
+        [
+          58.00933837890625,
+          168.4784698486328
+        ]
+      ],
+      [
+        [
+          58.00933837890625,
+          168.4784698486328
+        ],
+        [
+          95.85513305664062,
+          145.3226318359375
+        ]
+      ],
+      [
+        [
+          95.85513305664062,
+          145.3226318359375
+        ],
+        [
+          236.3177947998047,
+          53.80134582519531
+        ]
+      ],
+      [
+        [
+          252.53964233398438,
+          53.80339050292969
+        ],
+        [
+          267.88909912109375,
+          84.36444091796875
+        ]
+      ],
+      [
+        [
+          267.88909912109375,
+          84.36444091796875
+        ],
+        [
+          124.91647338867188,
+          190.96055603027344
+        ]
+      ],
+      [
+        [
+          124.91647338867188,
+          190.96055603027344
+        ],
+        [
+          149.95260620117188,
+          278.1246643066406
+        ]
+      ],
+      [
+        [
+          149.95260620117188,
+          278.1246643066406
+        ],
+        [
+          238.659912109375,
+          323.9698791503906
+        ]
+      ],
+      [
+        [
+          238.659912109375,
+          323.9698791503906
+        ],
+        [
+          358.96746826171875,
+          201.68313598632812
+        ]
+      ]
+    ],
+    "closure_rule": "Connect consecutive subpaths along the viewport frame only; visible clipped part of group sketch, not a surveyed area."
+  }
+}

@@ -1,4 +1,4 @@
-"""Rebuild descriptive field-survey tables from the selected 24-Nov workbooks.
+"""Rebuild descriptive tables from dated XLSX and online insect value snapshots.
 
 Run: python scripts/analyse_current.py --out results/current
 Source values remain in raw workbooks and explicit *_source fields. Missing
@@ -12,6 +12,7 @@ import openpyxl
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from insect_source import load_table as insect_table, input_hashes as insect_input_hashes
 
 ROOT=Path(__file__).resolve().parents[1]
 ap=argparse.ArgumentParser();ap.add_argument('--out',type=Path,default=ROOT/'results/current')
@@ -66,22 +67,38 @@ def canonical_bog(k):
     return re.sub(r'-(?:BG|Bog)1$','-BO1',k)
 
 def insects():
-    main=sheet(book('insects'),'Sampling Events');extra=sheet(book('insect_habitats'),'Sampling Events')
+    main=insect_table('Sampling Events');extra=sheet(book('insect_habitats'),'Sampling Events')
     events=[];idx={}
     for origin,rows in [('insects.xlsx',main),('insect_habitats.xlsx',extra)]:
         for r in rows:
             key=txt(r.get('eventID'))
             if not re.match(r'^[NS]S-INS-',key):continue
-            assert key not in idx,('duplicate insect event definition',key)
+            if key in idx:
+                # The new combined table supplies 13 definitions already in the
+                # habitat-only source. Keep one event and both source references.
+                e=idx[key]
+                for field, raw_field in [('eventDate','eventDate'), ('latitude','decimalLatitude'),
+                                          ('longitude','decimalLongitude'), ('declared_size','sampleSizeValue')]:
+                    value=date(r.get(raw_field)) if field=='eventDate' else coord(r.get(raw_field))
+                    if field in {'latitude','longitude'} and value!=e[field]:
+                        assert in_region(e['latitude'],e['longitude']) and abs(abs(value)-abs(e[field]))<0.00002, ('unexplained coordinate conflict',key,field)
+                        change('insect',key,field,value,e[field],
+                               'Updated combined online event table explicitly supplies west longitude / extra coordinate precision; retain older habitat-only source unchanged',r['source_row'])
+                    else:
+                        assert value==e[field], ('overlapping event definition conflict',key,field,value,e[field])
+                e['secondary_source_file']=origin;e['secondary_source_row']=r['source_row']
+                continue
             m=re.search(r'-SN-\d+-([A-Za-z]+)\d+$',key)
             habitat=m.group(1).upper() if m else 'MT'
             e={'eventID':key,'site':key[:2],'method':'moth_trap' if '-MT-' in key else 'sweep_net',
                'habitat_code':habitat,'eventDate':date(r.get('eventDate')),'declared_size':number(r.get('sampleSizeValue')),
                'size_unit':txt(r.get('sampleSizeUnit')),'latitude':coord(r.get('decimalLatitude')),
-               'longitude':coord(r.get('decimalLongitude')),'source_file':origin,'source_row':r['source_row']}
+               'longitude':coord(r.get('decimalLongitude')),'source_file':r.get('source_file',origin),'source_row':r['source_row'],
+               'sampling_protocol_source':txt(r.get('samplingProtocol')),'effort_source':txt(r.get('samplingEffort')),
+               'secondary_source_file':'','secondary_source_row':''}
             e['coordinate_status']='in_study_region' if in_region(e['latitude'],e['longitude']) else 'review_source_coordinate'
             idx[key]=e;events.append(e)
-    obs=sheet(book('insects'),'Associated Occurrences');review=[]
+    obs=insect_table('Associated Occurrences');review=[]
     for r in obs:
         key0=txt(r.get('eventID'));from_oid=re.sub(r'-\d+$','',txt(r.get('occurrenceID')));k=key0 or from_oid
         proposed=canonical_bog(k);conflict=bool(key0 and canonical_bog(key0)!=canonical_bog(from_oid))
@@ -94,7 +111,7 @@ def insects():
             'site':key[:2],'habitat_code':idx.get(key,{}).get('habitat_code',''),
             'source_date':date(r.get('eventDate')),'event_date':idx.get(key,{}).get('eventDate','')}
         d['date_conflict']=bool(d['event_date'] and d['source_date']!=d['event_date'])
-        d['eligible_exact']=match=='exact' and not conflict and not d['date_conflict'] and q is not None and q>=0
+        d['eligible_exact']=match=='exact' and not conflict and not d['date_conflict'] and q is not None and q>=0 and (d['status_analysis']=='present' or (d['status_analysis']=='recorded_zero' and q==0))
         if not key0:change('insect',key,'eventID_analysis','',key,'Recover from occurrenceID suffix; unique event definition required',r['source_row'])
         if match=='provisional_bog_alias':change('insect',key,'eventID_analysis',k,key,'Provisional BG/Bog/BO alias for the sole North bog event on this date; retain exact-match sensitivity',r['source_row'])
         review.append(d)
@@ -104,6 +121,17 @@ def insects():
         if r['duplicate_occurrenceID']:r['eligible_exact']=False
     for e in events:
         rr=[r for r in review if r['eventID_analysis']==e['eventID']]
+        e['latitude_source']=e['latitude'];e['longitude_source']=e['longitude']
+        e['coordinate_basis']='Event definition at cited source row'
+        candidates={(coord(r.get('decimalLatitude')),coord(r.get('decimalLongitude'))) for r in rr
+                    if in_region(coord(r.get('decimalLatitude')),coord(r.get('decimalLongitude')))}
+        if e['coordinate_status']!='in_study_region' and len(candidates)==1:
+            lat,lon=next(iter(candidates))
+            change('insect',e['eventID'],'map_coordinates',f"{e['latitude']}, {e['longitude']}",f'{lat}, {lon}',
+                   'All available in-region occurrence coordinates for this exact event agree; use explicit occurrence coordinates, not an arithmetic or sign guess',
+                   ' | '.join(str(r['source_row']) for r in rr))
+            e['latitude']=lat;e['longitude']=lon;e['coordinate_status']='occurrence_coordinates_corroborated'
+            e['coordinate_basis']='Unique agreeing in-region occurrence coordinates; original event coordinates retained'
         valid=[r for r in rr if r['eligible_exact']]
         e.update({'source_occurrence_rows':len(rr),'exact_eligible_rows':len(valid),
             'recorded_quantity_exact':sum(r['quantity_numeric'] for r in valid) if valid else '',
@@ -116,8 +144,14 @@ def insects():
     strata=[]
     for side,hab in sorted({(e['site'],e['habitat_code']) for e in events}):
         ee=[e for e in events if (e['site'],e['habitat_code'])==(side,hab)]
+        eligible=[e for e in ee if e['exact_eligible_rows']>0]
         strata.append({'site':side,'habitat_code':hab,'defined_events':len(ee),'events_with_occurrence_rows':sum(e['source_occurrence_rows']>0 for e in ee),
-            'source_occurrence_rows':sum(e['source_occurrence_rows'] for e in ee),'quantity_exact_link_rows':sum(e['recorded_quantity_exact'] for e in ee if e['recorded_quantity_exact']!='')})
+            'source_occurrence_rows':sum(e['source_occurrence_rows'] for e in ee),
+            'events_with_exact_eligible_rows':len(eligible),
+            'exact_eligible_rows':sum(e['exact_eligible_rows'] for e in ee),
+            'quantity_exact_link_rows':sum(e['recorded_quantity_exact'] for e in eligible) if eligible else '',
+            'quantity_coverage':'exact_eligible_records' if eligible else 'source_rows_excluded_by_strict_screen' if any(e['source_occurrence_rows'] for e in ee) else 'missing_occurrence_rows_not_zero',
+            'quantity_scope':'Strict raw-date/exact-link screen; moth totals use moth_event_summary.csv'})
     save('insect','habitat_sampling_inventory',strata)
     br=[]
     for e in events:
@@ -146,9 +180,25 @@ def insects():
     CHECKS['insect']={'event_definitions':len(events),'sweep_events_by_site':dict(totals),'moth_events':sum(e['method']=='moth_trap' for e in events),
         'occurrence_rows':len(review),'exact_link_rows':sum(r['event_join']=='exact' for r in review),'provisional_alias_rows':len(aliases),
         'unmatched_rows':sum(r['event_join']=='unmatched' for r in review),'events_without_observation_rows':len(missing),'bracken':summ}
-    assert len(review)==239 and len(events)==77 and totals=={'NS':36,'SS':39}
+    assert len(review)==258 and len(events)==77 and totals=={'NS':36,'SS':39}
     assert {s['site']:s['recorded_quantity'] for s in summ}=={'NS':145,'SS':85}
     assert len({r['source_row'] for r in review})==len(review)
+    assert all(r['quantity_exact_link_rows']=='' for r in strata if r['exact_eligible_rows']==0)
+    south_woodland=next(r for r in strata if r['site']=='SS' and r['habitat_code']=='W')
+    assert south_woodland['events_with_exact_eligible_rows']==10 and south_woodland['source_occurrence_rows']==19
+    assert south_woodland['quantity_exact_link_rows']==24
+    woodland=[]
+    for e in events:
+        if e['site']!='SS' or e['habitat_code']!='W':continue
+        rr=[r for r in review if r['eventID_analysis']==e['eventID'] and r['eligible_exact']]
+        woodland.append(dict(e)|{'result_state':'explicit_nondetection' if rr and all(r['status_analysis']=='recorded_zero' for r in rr) else 'reported_detection' if any(r['status_analysis']=='present' for r in rr) else 'unknown'})
+    save('insect','south_woodland_event_results',woodland)
+    ordered=sorted(woodland,key=lambda r:int(r['eventID'].rsplit('W',1)[1]))
+    fig,ax=plt.subplots(figsize=(8,3.8))
+    ax.bar([r['eventID'].rsplit('-',1)[1] for r in ordered], [r['recorded_quantity_exact'] for r in ordered],color='#467b61')
+    ax.set_ylabel('Reported quantity per source event');ax.set_title('South woodland: ten recorded sampling events')
+    fig.text(.5,.01,'15 September 2026. W6 is an explicit absent / zero record. Mixed taxonomic ranks.',ha='center',fontsize=9)
+    fig.tight_layout(rect=[0,.06,1,1]);svg(fig,'insect_south_woodland')
 
 def moths(events, observations):
     """Separate trap-night description using the confirmed collection date.
@@ -282,9 +332,9 @@ def bog():
     assert next(e for e in events if e['eventID_source']=='NS-INV-KS-149-1')['site']=='SS'
 
 def birds_bats():
-    w=book('birds_bats');valid=lambda k:bool(re.match(r'^(?:BBS-PC-|[NS]S-BBS-AU)',k))
-    events=[dict(r)|{'eventID':txt(r.get('eventID'))} for r in sheet(w,'Sampling Events') if valid(txt(r.get('eventID')))]
-    occ=[dict(r)|{'eventID':txt(r.get('eventID'))} for r in sheet(w,'Associated Occurrences') if valid(txt(r.get('eventID')))]
+    valid=lambda k:bool(re.match(r'^(?:BBS-PC-|[NS]S-BBS-AU)',k))
+    events=[dict(r)|{'eventID':txt(r.get('eventID'))} for r in insect_table('Sampling Events','bird_bat') if valid(txt(r.get('eventID')))]
+    occ=[dict(r)|{'eventID':txt(r.get('eventID'))} for r in insect_table('Associated Occurrences','bird_bat') if valid(txt(r.get('eventID')))]
     kind=lambda k:'point_count' if '-PC-' in k else 'audio_bird' if '-AUBI-' in k else 'audio_bat'
     idx={e['eventID']:e for e in events};assert len(idx)==len(events)
     pcmap={'BBS-PC-149-1':('NS','N1','morning'),'BBS-PC-149-2':('NS','N2','morning'),
@@ -377,6 +427,8 @@ save('audit','issues',ISSUES);save('audit','derived_changes',CHANGES)
 after={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(RAW.glob('*.xlsx'))}
 assert before==after,'Raw source workbook bytes changed'
 CHECKS['source_workbooks_unchanged']=True;CHECKS['input_sha256']=before
-CHECKS['source_snapshot']='Selected data/raw workbooks downloaded 24 November 2026; no network refresh'
+CHECKS['online_insect_table_sha256']=insect_input_hashes()
+CHECKS['online_bird_bat_table_sha256']=insect_input_hashes('bird_bat')
+CHECKS['source_snapshot']='Preserved 24-Nov XLSX snapshots. Insect and bird/bat analyses use online value tables read 26-Nov; workbooks listed modified 25-Nov 15:23 and 20:04 respectively. No complete replacement XLSX downloaded.'
 (OUT/'validation.json').write_text(json.dumps(CHECKS,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(CHECKS,ensure_ascii=False,indent=2))

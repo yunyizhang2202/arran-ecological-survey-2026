@@ -3,11 +3,13 @@
   "field_note_positions": 48,
   "bog_phase1_sites": 7,
   "bog_context_sites_without_phase1_plant_lists": 2,
-  "habitat_polygons_digitised": 6,
-  "layouts": 4,
+  "habitat_polygons_digitised": 7,
+  "layouts": 6,
   "network_access": false,
   "imagery_status": "Sentinel-2 2026-09-11 - RGB 10 m; Sentinel-2 2026-10-01 - RGB 10 m; Sentinel-2 2026-09-28 - RGB 10 m; Sentinel-2 2025-08-17 - RGB 10 m",
   "complete_phase1_habitat_map": false,
+  "summer_high_resolution_layouts": true,
+  "lidar_2025_structural_layers": true,
   "field_verified_boundaries": 0,
   "units_with_provisional_source_code": 3
 }

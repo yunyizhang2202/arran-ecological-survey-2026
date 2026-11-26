@@ -1,0 +1,585 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "transect_segment_216",
+        "kind": "transect_segment",
+        "label": "T3",
+        "source_drawing_index": 216,
+        "team": "Ross / Xiuh / Chloe",
+        "interpretation": "Sketch segment only; no continuous route or complete sampled strip inferred"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.284324883655095,
+            55.699753121248605
+          ],
+          [
+            -5.281788439501948,
+            55.697504092482085
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "transect_segment_217",
+        "kind": "transect_segment",
+        "label": "T1",
+        "source_drawing_index": 217,
+        "team": "Ross",
+        "interpretation": "Sketch segment only; no continuous route or complete sampled strip inferred"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.28804224557193,
+            55.69818952321095
+          ],
+          [
+            -5.284313515983392,
+            55.69599952728529
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "transect_segment_218",
+        "kind": "transect_segment",
+        "label": "T2",
+        "source_drawing_index": 218,
+        "team": "Xiuh / Chloe",
+        "interpretation": "Sketch segment only; no continuous route or complete sampled strip inferred"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.285941694526991,
+            55.69825502856613
+          ],
+          [
+            -5.2832973139562895,
+            55.696568872244285
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "transect_segment_219",
+        "kind": "transect_segment",
+        "label": "T3",
+        "source_drawing_index": 219,
+        "team": "Ross / Xiuh / Chloe",
+        "interpretation": "Sketch segment only; no continuous route or complete sampled strip inferred"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.270165702009825,
+            55.6960575822448
+          ],
+          [
+            -5.274013521833327,
+            55.6964911657487
+          ],
+          [
+            -5.273946256360181,
+            55.69648365540191
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "transect_segment_220",
+        "kind": "transect_segment",
+        "label": "T1",
+        "source_drawing_index": 220,
+        "team": "Ross",
+        "interpretation": "Sketch segment only; no continuous route or complete sampled strip inferred"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.268677489884525,
+            55.694840209876176
+          ],
+          [
+            -5.272421108079325,
+            55.69401707020507
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "stream_reference_221",
+        "kind": "stream_reference",
+        "label": "Topographic-map stream reference",
+        "source_drawing_index": 221,
+        "team": "",
+        "interpretation": "Drawn from topographic basemap; not a field-surveyed channel and line width is symbolic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.282669950317334,
+            55.695038732689284
+          ],
+          [
+            -5.282148036375842,
+            55.69534603034074
+          ],
+          [
+            -5.282088873153641,
+            55.69557989896781
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "stream_reference_222",
+        "kind": "stream_reference",
+        "label": "Topographic-map stream reference",
+        "source_drawing_index": 222,
+        "team": "",
+        "interpretation": "Drawn from topographic basemap; not a field-surveyed channel and line width is symbolic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.281368171090872,
+            55.694887240110724
+          ],
+          [
+            -5.281356188443791,
+            55.69443285962333
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "stream_reference_223",
+        "kind": "stream_reference",
+        "label": "Topographic-map stream reference",
+        "source_drawing_index": 223,
+        "team": "",
+        "interpretation": "Drawn from topographic basemap; not a field-surveyed channel and line width is symbolic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.2880214270456465,
+            55.69474327801315
+          ],
+          [
+            -5.287345487888799,
+            55.694990320836666
+          ],
+          [
+            -5.285471743709025,
+            55.695231836508874
+          ],
+          [
+            -5.284009748709798,
+            55.69520011542455
+          ],
+          [
+            -5.281958887575279,
+            55.69559326474859
+          ],
+          [
+            -5.281623826501587,
+            55.695896534307714
+          ],
+          [
+            -5.281108428148525,
+            55.6960239845705
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "stream_reference_224",
+        "kind": "stream_reference",
+        "label": "Topographic-map stream reference",
+        "source_drawing_index": 224,
+        "team": "",
+        "interpretation": "Drawn from topographic basemap; not a field-surveyed channel and line width is symbolic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.2736787981082855,
+            55.69295886430229
+          ],
+          [
+            -5.273973520757287,
+            55.69316400207564
+          ],
+          [
+            -5.274314674805071,
+            55.69378030889582
+          ],
+          [
+            -5.274850494475703,
+            55.69423379456066
+          ],
+          [
+            -5.275245222067025,
+            55.69536691277052
+          ],
+          [
+            -5.2773911963154845,
+            55.696102820895284
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "stream_reference_225",
+        "kind": "stream_reference",
+        "label": "Topographic-map stream reference",
+        "source_drawing_index": 225,
+        "team": "",
+        "interpretation": "Drawn from topographic basemap; not a field-surveyed channel and line width is symbolic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.28141432950448,
+            55.69473816275004
+          ],
+          [
+            -5.2815982604481295,
+            55.69469201525768
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "stream_reference_226",
+        "kind": "stream_reference",
+        "label": "Topographic-map stream reference",
+        "source_drawing_index": 226,
+        "team": "",
+        "interpretation": "Drawn from topographic basemap; not a field-surveyed channel and line width is symbolic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.282375925489527,
+            55.69431384140893
+          ],
+          [
+            -5.2820441124581325,
+            55.694627743289956
+          ],
+          [
+            -5.281845883455731,
+            55.69466418338287
+          ],
+          [
+            -5.281417883782479,
+            55.69496397798328
+          ],
+          [
+            -5.281222575024923,
+            55.69504364016194
+          ],
+          [
+            -5.2807653301072985,
+            55.6953386690007
+          ],
+          [
+            -5.28043354164382,
+            55.6953727246545
+          ],
+          [
+            -5.280215142651134,
+            55.695667940538996
+          ],
+          [
+            -5.280215791535879,
+            55.69567856286131
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "field_entrance_227",
+        "kind": "field_entrance",
+        "label": "A1",
+        "source_drawing_index": 227,
+        "anchor": "tip of the original smaller source pin; enlarged overlay is not a second entrance",
+        "interpretation": "Group-reported field entry; no inference of public right of access, adopted route or visitor intensity"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.283611452508816,
+          55.70000245994738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "field_entrance_229",
+        "kind": "field_entrance",
+        "label": "A2",
+        "source_drawing_index": 229,
+        "anchor": "tip of the original smaller source pin; enlarged overlay is not a second entrance",
+        "interpretation": "Group-reported field entry; no inference of public right of access, adopted route or visitor intensity"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.27418780266396,
+          55.69799121204283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source_file": "mapping/vegetation_field_evidence/source/Method_map_original.pdf",
+        "source_date": "2026-11-26",
+        "source_evidence": "Vegetation Group method map and reported field explanation",
+        "registration_basis": "Embedded GeoPDF geographic viewport; affine fit in source Web Mercator, transformed to EPSG:27700",
+        "field_position_uncertainty_m": "",
+        "verification_status": "group-reported schematic; field geometry not independently surveyed",
+        "not_a_sampling_footprint": true,
+        "not_a_habitat_boundary": true,
+        "confidence": "source registration checked; field sketch precision unknown",
+        "feature_id": "inaccessible_sketch_215",
+        "kind": "inaccessible_sketch",
+        "label": "Reported inaccessible - visible sketch",
+        "source_drawing_index": 215,
+        "interpretation": "Visible clipped grey-hatched sketch of access constraints; not a verified complete boundary or habitat class. No area or coverage calculation.",
+        "frame_edge_closures": "[[[503.1533508300781, 504.20440673828125], [224.22840881347656, 504.19903564453125]], [[236.3177947998047, 53.80134582519531], [252.53964233398438, 53.80339050292969]]]"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -5.280778734371205,
+              55.69810161688475
+            ],
+            [
+              -5.275625636740877,
+              55.696665551773336
+            ],
+            [
+              -5.274793074484565,
+              55.696810389411944
+            ],
+            [
+              -5.272375689334606,
+              55.69316267901687
+            ],
+            [
+              -5.275720227433364,
+              55.69266642319164
+            ],
+            [
+              -5.284777546826114,
+              55.692470866101175
+            ],
+            [
+              -5.288002598049241,
+              55.69453742369765
+            ],
+            [
+              -5.290592835015409,
+              55.69849815770169
+            ],
+            [
+              -5.289392714113218,
+              55.69894843096653
+            ],
+            [
+              -5.284945472498579,
+              55.70072164768931
+            ],
+            [
+              -5.28441871051563,
+              55.70073298691883
+            ],
+            [
+              -5.283882248014111,
+              55.700184538191294
+            ],
+            [
+              -5.288392233949983,
+              55.698133678347936
+            ],
+            [
+              -5.287470784191017,
+              55.696556160734154
+            ],
+            [
+              -5.284533209015475,
+              55.695779400731475
+            ],
+            [
+              -5.280778734371205,
+              55.69810161688475
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
