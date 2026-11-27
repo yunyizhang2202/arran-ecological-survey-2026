@@ -1,0 +1,60 @@
+{
+  "stage": "PACKAGE-AND-QA",
+  "results": [
+    {
+      "local_path": "/workspace/scratch/a1c3340a2aaa/pkg_work/release/Arran_Literature_Evidence/Arran_Evidence_Table_2026-11-25.xlsx",
+      "purpose": "replace_library_file",
+      "status": "succeeded",
+      "file_id": "file_00000000674881fb9a466ef71d25f222",
+      "library_file_id": "libfile_7b0a6dc2b0588191834a3436a52a7a05",
+      "file_name": "Arran_Evidence_Table_2026-11-25.xlsx",
+      "local_metadata_applied": true,
+      "path": "/Arran_Evidence_Table_2026-11-25.xlsx",
+      "current_version_number": 5
+    },
+    {
+      "local_path": "/workspace/scratch/a1c3340a2aaa/pkg_work/release/Arran_Literature_Evidence/Arran_Evidence_Review_ZH_2026-11-25.md",
+      "purpose": "replace_library_file",
+      "status": "succeeded",
+      "file_id": "file_000000004adc81fb85eafe46ff0bc90a",
+      "library_file_id": "libfile_1898e978aae08191a20757a24ab6e96b",
+      "file_name": "Arran_Evidence_Review_ZH_2026-11-25.md",
+      "local_metadata_applied": true,
+      "path": "/Arran_Evidence_Review_ZH_2026-11-25.md",
+      "current_version_number": 6
+    },
+    {
+      "local_path": "/workspace/scratch/a1c3340a2aaa/pkg_work/release/Arran_Literature_Evidence/Arran_Handoff_2026-11-25.md",
+      "purpose": "replace_library_file",
+      "status": "succeeded",
+      "file_id": "file_000000005da881fbae748eccda3823b0",
+      "library_file_id": "libfile_0ef49edf3764819185e57383074488ff",
+      "file_name": "Arran_Handoff_2026-11-25.md",
+      "local_metadata_applied": true,
+      "path": "/Arran_Handoff_2026-11-25.md",
+      "current_version_number": 6
+    },
+    {
+      "local_path": "/workspace/scratch/a1c3340a2aaa/pkg_work/release/Arran_Literature_Evidence/Arran_Working_Outline_2026-11-27_ZH.pdf",
+      "purpose": "replace_library_file",
+      "status": "succeeded",
+      "file_id": "file_00000000ba0c81fbab0d58a3ec78a524",
+      "library_file_id": "libfile_1c8e662406848191a01d77b46e8ee2df",
+      "file_name": "Arran_Working_Outline_2026-11-27_ZH.pdf",
+      "local_metadata_applied": true,
+      "path": "/Arran_Working_Outline_2026-11-27_ZH.pdf",
+      "current_version_number": 1
+    },
+    {
+      "local_path": "/workspace/scratch/a1c3340a2aaa/pkg_work/Arran_Literature_Evidence_Pack_2026-11-25.zip",
+      "purpose": "replace_library_file",
+      "status": "succeeded",
+      "file_id": "file_00000000e23881fdbc07179f21004c64",
+      "library_file_id": "libfile_4fa31f0f236c819184a5a9f4c664f2e6",
+      "file_name": "Arran_Literature_Evidence_Pack_2026-11-25.zip",
+      "local_metadata_applied": true,
+      "path": "/Arran_Literature_Evidence_Pack_2026-11-25.zip",
+      "current_version_number": 7
+    }
+  ]
+}

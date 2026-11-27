@@ -4,9 +4,9 @@
 
 ## 建议阅读顺序
 
-1. [三页实际尺寸候选图](../mapping/report_candidates/exports/Arran_Candidate_Figures_Actual_Size.pdf)：先看C1生境证据、C2管理/通行，再决定可选C3蕨地描述图是否必要。
-2. [中文论证提纲](../report/preparation/outline_2026-11-26_ZH.md)：每节要回答什么、证据在哪里、哪些判断尚不能推出。
-3. [六项条件性行动](../report/references/snapshot_2026-11-26/decision_sheet.csv)：不是最终恢复处方。
+1. [四页联合审阅PDF](../report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf)：原尺寸C1/C2、动物事实表及六主情景建议简表。
+2. [两页中文工作提纲](../report/references/snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf)：当前Results/Discussion准备，与L27A冻结内容对齐。
+3. [当前建议工作页](../report/references/snapshot_2026-11-27/recommendation_brief_2026-11-27_ZH.md)：South局部小试暂定优先，整地首选仍未区分；[唯一当前文献入口](../report/references/README.md)。
 4. [28条数字与来源](../mapping/report_candidates/core_numbers_and_sources.csv)：保留原20条，新增8条焦点动物条目；核对单位、分母和来源。
 5. [27日动物与六情景事实包](../results/report_preparation/README.md)：一页英文事实表、8条焦点登记、34条动物源链接、六主情景及植物源行；Camera1在两地块外的限制明确保留。
 
@@ -23,8 +23,8 @@
 | 数据整理 | 6份完整原表、26日有界在线值、源行导出、字段字典、显式纠正/缺失审计 | [源清单](../metadata/sources.csv) / [字段字典](../metadata/field_dictionary.csv) |
 | 鸟蝠定位与状态 | 65事件/18地址、5场NA分类、界外位置原位保留及3条集中跟进 | [连接输出](../results/bird_bat_integration/) |
 | 植物组新图 | 原始GeoPDF和9图、配准及14个可编辑示意要素、点号冲突记录 | [新图证据](../mapping/vegetation_field_evidence/README.md) |
-| 文献与论证 | 42来源、29论点、12策略情景、4访问路径、6行动、BibTeX/RIS | [文献资料索引](../report/references/README.md) |
-| 提纲与准备度 | 简短中文工作提纲、6行动证据边界、3类决定性缺口 | [提纲](../report/preparation/outline_2026-11-26_ZH.md) |
+| 文献与论证 | 50来源、29论点、12旧情景、4路径、10链、18评价、6焦点；9表Excel及BibTeX/RIS同步 | [当前文献资料索引](../report/references/README.md) |
+| 提纲与准备度 | 两页中文提纲、六主情景建议、3类改判信息；历史26日版本保留 | [当前提纲](../report/references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md) |
 | 可复现性 | 数据分析脚本、原始/派生分离、环境要求及分阶段验收记录 | [验收索引](../results/verification/README.md) |
 | 完整图件目录 | 23项详细图表，加3个独立候选，不等于全部放正文 | [23项目录](../results/report_evidence/figure_inventory_2026-11-26.csv) / [3候选目录](../mapping/report_candidates/candidate_index.csv) |
 

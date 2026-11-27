@@ -1,3 +1,7 @@
+# 历史提纲｜26日版本
+
+当前对齐提纲见 [27日工作提纲](../references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md)。下方仅保留当时输入与判断。
+
 # Arran report preparation outline
 
 Working outline and evidence-readiness review, 26 November 2026. This is preparation, not the assessed report text. Survey evidence: `9c1c1078`; figure preparation: `cc0ffd9b`. The later figure preview is now available; any pending-preview wording below records the outline's earlier handoff time. See [candidate preview](../../mapping/report_candidates/exports/Arran_Candidate_Figures_Actual_Size.pdf).

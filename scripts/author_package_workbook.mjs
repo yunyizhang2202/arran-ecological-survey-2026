@@ -1,0 +1,17 @@
+import fs from 'node:fs/promises';
+import {FileBlob,SpreadsheetFile} from '@oai/artifact-tool';
+const root=process.argv[2];
+if(!root)throw Error('Pass the absolute PACKAGE-AND-QA work directory');
+const wb=await SpreadsheetFile.importXlsx(await FileBlob.load(root+'/originals/Arran_Evidence_Table_2026-11-25.xlsx'));
+const before=await wb.render({sheetName:'焦点动物用途',range:'A1:C3',scale:1.2,format:'png'});
+await fs.writeFile(root+'/workbook_before.png',new Uint8Array(await before.arrayBuffer()));
+const values=JSON.parse(await fs.readFile(root+'/workbook_values.json','utf8'));
+for(const [name,rows] of Object.entries(values))wb.worksheets.getItem(name).getRangeByIndexes(0,0,rows.length,rows[0].length).values=rows;
+const heights=JSON.parse(await fs.readFile(root+'/row_heights.json','utf8'));
+for(const [name,rows] of Object.entries(heights))for(const [row,height]of Object.entries(rows))wb.worksheets.getItem(name).getRangeByIndexes(Number(row)-1,0,1,values[name][0].length).format.rowHeight=height;
+wb.recalculate();
+console.log((await wb.inspect({kind:'table',range:'焦点动物用途!A1:C3',include:'values',tableMaxRows:3,tableMaxCols:3,maxChars:1200})).ndjson);
+console.log((await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?',options:{useRegex:true,maxResults:20},maxChars:600})).ndjson);
+const after=await wb.render({sheetName:'焦点动物用途',range:'A1:C3',scale:1.2,format:'png'});
+await fs.writeFile(root+'/workbook_after.png',new Uint8Array(await after.arrayBuffer()));
+const out=await SpreadsheetFile.exportXlsx(wb);await out.save(root+'/artifact_authored_values.xlsx');

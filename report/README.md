@@ -3,7 +3,8 @@
 This directory contains evidence organisation and a working outline. It is not
 the assessed report body and does not choose a final restoration site.
 
-- [Chinese working outline](preparation/outline_2026-11-26_ZH.md).
+- [Current Chinese working outline](references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md).
+- [Four-page joint review](references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf).
 - [References, claims, strategies and conditional actions](references/README.md).
 - [Current deliverables guide](../docs/DELIVERABLES.md).
 - [Reviewed versions](../docs/REVIEWED_VERSIONS.md).

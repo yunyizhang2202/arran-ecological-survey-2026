@@ -14,7 +14,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
 parser.add_argument('--date',default='2026-11-27',help='Execution delivery date, not the field-survey or raw-workbook date')
-parser.add_argument('--base-commit',default='0694eb5d952fe156e74fa96885dffcc8448000db')
+parser.add_argument('--base-commit',default='2afd1f199191fc9917d6cec2f67debc5ed73043e')
 parser.add_argument('--dispatch-key',default='ARRAN-DISPATCH-2026-11-27-EVIDENCE-TO-DECISION')
 parser.add_argument('--out', type=Path)
 args = parser.parse_args()
@@ -32,6 +32,9 @@ manifest = {'base_commit': args.base_commit,
             'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT).decode().strip(),
             'execution_date':args.date,
             'dispatch_key':args.dispatch_key,
+            'stage':'PACKAGE-AND-QA',
+            'aligned_literature_release':'report/references/snapshot_2026-11-27/promotion_manifest.json; same-identity actual saves recorded there',
+            'joint_review':'report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf; four pages',
             'bird_bat_coordinate_package_version':1,
             'afternoon_vegetation_field_evidence':'Original GeoPDF and nine rasters; 14 schematic features; two existing maps updated; field precision unknown',
             'evening_readiness':'Two compact core figure candidates, one optional descriptive plot and three-page actual-size preview; no report body',
@@ -55,6 +58,7 @@ with zipfile.ZipFile(args.out, 'w', compression=zipfile.ZIP_DEFLATED, compressle
                      'New management/access and nine-method survey maps: mapping/management_and_coverage/exports/.\n'
                      'Descriptive evidence PDF: results/report_evidence/.\n'
                      'Current deliverables navigation: docs/DELIVERABLES.md.\n'
+                     'Current aligned evidence and four-page joint review: report/references/README.md.\n'
                      '27-Nov focal animal/scenario facts and Chinese handoff: results/report_preparation/.\n'
                      'Earlier 26-Nov execution handoff: results/verification/execution_handoff_2026-11-26.md.\n'
                      'Insect and bird/bat analyses use online values read 26 November; original 24-Nov XLSX files remain unchanged.\n'

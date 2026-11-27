@@ -1,0 +1,262 @@
+[
+  {
+    "evidence_id": "L-N08",
+    "site": "North",
+    "point_id": "N08",
+    "source": "candidate_boundary_units.csv; vegetation_position_index.csv",
+    "source_rows": "N-B01 → N08；原行链接见现有空间证据表",
+    "observation": "N08记录C1及蕨类优势；N-B01边界仍暂定",
+    "kind": "现场点与执行端解释分开",
+    "status": "类型点证据；非已验证面"
+  },
+  {
+    "evidence_id": "L-N09",
+    "site": "North",
+    "point_id": "N09",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurrences - North :36",
+    "observation": "Rhododendron present (R-less than before)",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-N13",
+    "site": "North",
+    "point_id": "N13",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurrences - North :40 | Associated Occurrences - North :41 | Associated Occurrences - North :42 | Associated Occurrences - North :43 | Associated Occurrences - North :44",
+    "observation": "beech present | blur.shop.nudge: common frog present | gosh.sweetly.toads : beech grove",
+    "kind": "2026现场备注；点级",
+    "status": "D27源坐标位于North正式KML内，木本点级证据；与两地块外Camera1所拍周边资源未证同一，不能由松鼠记录赋其已用木本身份"
+  },
+  {
+    "evidence_id": "L-N17",
+    "site": "North",
+    "point_id": "N17",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurrences - North :20 | Associated Occurrences - North :21 | Associated Occurrences - North :22 | Associated Occurrences - North :23 | Associated Occurrences - North :24 | Associated Occurrences - North :25 | Associated Occurrences - North :26 | Associated Occurrences - North :28 | Associated Occurrences - North :29",
+    "observation": "episodes.gems.dugouts: wool chunks | spreading.deciding.comically: muddy patch, heavy deer disturbance, scat, tracks | unrated.deep.valid: bare peat, scat, evidence of grazing (flattened grass) | young rhododendron (R)",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-N20",
+    "site": "North",
+    "point_id": "N20",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurrences - North :11 | Associated Occurrences - North :12 | Associated Occurrences - North :13 | Associated Occurrences - North :14",
+    "observation": "deer scat every 10m",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-S05",
+    "site": "South",
+    "point_id": "S05",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurances - South ^:44 | Associated Occurances - South ^:45 | Associated Occurances - South ^:46 | Associated Occurances - South ^:47 | Associated Occurances - South ^:48 | Associated Occurances - South ^:49",
+    "observation": "Certain areas are heavily inundated, with small puddles | Rhododendron present Frequent",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-S12",
+    "site": "South",
+    "point_id": "S12",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurances - South ^:14 | Associated Occurances - South ^:15",
+    "observation": "Hawthorns heavily grazed",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-S13",
+    "site": "South",
+    "point_id": "S13",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurances - South ^:38",
+    "observation": "Heavily grazed smaller individuals",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-S29",
+    "site": "South",
+    "point_id": "S29",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurances - South ^:263 | Associated Occurances - South ^:264 | Associated Occurances - South ^:265 | Associated Occurances - South ^:266 | Associated Occurances - South ^:267 | Associated Occurances - South ^:268 | Associated Occurances - South ^:269 | Associated Occurances - South ^:270 | Associated Occurances - South ^:271 | Associated Occurances - South ^:272 | Associated Occurances - South ^:273",
+    "observation": "Molinia caerulea predominates over Sphagnum spp., Rhododendron frequent, Juncus squarrosus frequent, Galium saxatile occasional, Juncus effesus occasional, Erica tetralix occasional",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-S33",
+    "site": "South",
+    "point_id": "S33",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurances - South ^:24 | Associated Occurances - South ^:25 | Associated Occurances - South ^:26",
+    "observation": "Dominates Understory | Rhododendron occasional | Supports asterisk lichen and plait moss, more populous in West",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-S36",
+    "site": "South",
+    "point_id": "S36",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurances - South ^:16 | Associated Occurances - South ^:17 | Associated Occurances - South ^:18 | Associated Occurances - South ^:19 | Associated Occurances - South ^:20 | Associated Occurances - South ^:21 | Associated Occurances - South ^:22 | Associated Occurances - South ^:23",
+    "observation": "Can indicate poor drainage | Clustered by exposed stone | Heavily grazed, smaller individuals more affected | Rhododendron Present",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-S39",
+    "site": "South",
+    "point_id": "S39",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurances - South ^:2 | Associated Occurances - South ^:3 | Associated Occurances - South ^:4 | Associated Occurances - South ^:5 | Associated Occurances - South ^:6",
+    "observation": "Hawthorns heavily grazed at the base",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-S44",
+    "site": "South",
+    "point_id": "S44",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurances - South ^:79 | Associated Occurances - South ^:80 | Associated Occurances - South ^:81 | Associated Occurances - South ^:82",
+    "observation": "Heavily grazed Hawthorne",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-S53",
+    "site": "South",
+    "point_id": "S53",
+    "source": "mapping/phase1_working/tables/target_note_index.csv",
+    "source_rows": "Associated Occurances - South ^:53 | Associated Occurances - South ^:54 | Associated Occurances - South ^:55 | Associated Occurances - South ^:56",
+    "observation": "Appear ungrazed | Area next to local back garden, may be influenced by gardening activities | Invasive Rhododendron present with Frequent abundance",
+    "kind": "2026现场备注；点级",
+    "status": "对照执行端来源行；非标准化压力测量"
+  },
+  {
+    "evidence_id": "L-ROUTES",
+    "site": "Both",
+    "point_id": "AR12;AR13",
+    "source": "2544c0cc mapping/management_and_coverage/tables/route_plot_relationships.csv；D1地图",
+    "source_rows": "North AR12/AR13行；South各路线行",
+    "observation": "按11月25日研究区边界，北侧与AR12/AR13相交；南侧与该次取得核心路径未相交。AR13为道路。",
+    "kind": "官方数据+总协调已有空间衍生",
+    "status": "2544c0cc已验收；路线存在不是压力强度"
+  },
+  {
+    "evidence_id": "L-BOG",
+    "site": "Both",
+    "point_id": "Bog Phase1",
+    "source": "results/verification/execution_handoff_2026-11-25.md；candidate_boundary_units.csv",
+    "source_rows": "S-BG01及已记录bog地点",
+    "observation": "9个水生bog地点与7个Phase1地点不同；S-BG01为暂定湿bog单元，其他地块有湿地/镶嵌点。",
+    "kind": "执行端已核方法/描述；边界暂定",
+    "status": "不引用面积；水文退化机制未确证"
+  },
+  {
+    "evidence_id": "L-ACOUSTIC",
+    "site": "Both",
+    "point_id": "AUBI/AUBA",
+    "source": "2544c0cc；26日16:15协调端源表核查；24日完整XLSX README B31",
+    "source_rows": "SS-BBS-AUBI-E159-2；SS-BBS-AUBI-M169-1；SS-BBS-AUBA-E139-1",
+    "observation": "NA通用规则为录音失败/无WAV、该时段无数据；两场有先前漏录依据的事件另列。孤立蝙蝠仍occurrence-only，有效努力未知。",
+    "kind": "当前数据状态",
+    "status": "18位置/65事件已连接并完成地图；两鸟NA与孤立蝙蝠未修好；完整有效努力未知"
+  },
+  {
+    "evidence_id": "L-INSECT-26",
+    "site": "Both",
+    "point_id": "77 insect events",
+    "source": "2544c0cc results/verification/insect_source_diff_2026-11-26.json；south_woodland_event_results.csv",
+    "source_rows": "新增13个Sampling Events（北3、南10）及南侧19观察；W6明确absent/0",
+    "observation": "北侧林地观察原已存在；26日值快照补齐合并表事件及南侧观察，77事件全部有结果，林地缺录关闭。",
+    "kind": "数据端已验收值快照/diff，不是新版完整XLSX",
+    "status": "已接入；不再待补/重算"
+  },
+  {
+    "evidence_id": "L-NA-README",
+    "site": "Both",
+    "point_id": "README B31",
+    "source": "data/raw/birds_bats.xlsx，11月24日完整快照README第31行",
+    "source_rows": "B31",
+    "observation": "If a recording failed or didn't produce any wav files we listed N/As since we had no data from that period.",
+    "kind": "源表直接说明；非软件行为或事件级故障日志",
+    "status": "通用语义已解决；两场先前漏录证据保留具体例外"
+  },
+  {
+    "evidence_id": "L-BOUNDARY",
+    "site": "Both",
+    "point_id": "proposed sites.kml",
+    "source": "定稿派单；2544c0cc Phase1 README及工程",
+    "source_rows": "North/South调查区外界；7个内部单元",
+    "observation": "既有KML提供两地外边界；内部7个生境单元为影像/LiDAR/现场辅助的暂定判读，二者分开。",
+    "kind": "研究区范围与生境解释分别记录",
+    "status": "无需重查Learn；内部不报告实地验证面积"
+  },
+  {
+    "evidence_id": "L-M01",
+    "site": "South",
+    "point_id": "M01",
+    "source": "Method map.pdf，第1页预览；组员公告见26日16:15核查笔记",
+    "source_rows": "Method map.pdf，第1页预览；组员公告见26日16:15核查笔记",
+    "observation": "T1由Ross负责，T2由Xiuh与Chloe负责，T3三人共同；南坡工作沿此安排分配。",
+    "kind": "本地原图/协议与协调核查；非外部研究",
+    "status": "本端已看第1页预览；分工依据协调端原公告核查，不冒称本端直读聊天；公告提供人名分工，图提供位置示意；不把线或每组成员当独立样本。"
+  },
+  {
+    "evidence_id": "L-M02",
+    "site": "South",
+    "point_id": "M02",
+    "source": "Method map.pdf，第1页灰斜线；26日16:15核查说明",
+    "source_rows": "Method map.pdf，第1页灰斜线；26日16:15核查说明",
+    "observation": "图中标示因溪流及高大植被等无法到达的部分。",
+    "kind": "本地原图/协议与协调核查；非外部研究",
+    "status": "本端已看第1页预览；含义按协调核查说明；灰区是现场调查可达性记录，不是物种缺席、退化或精确未调查面积；未计算覆盖率。"
+  },
+  {
+    "evidence_id": "L-M03",
+    "site": "South",
+    "point_id": "M03",
+    "source": "Method map.pdf，第1页A1/A2；26日16:15核查说明",
+    "source_rows": "Method map.pdf，第1页A1/A2；26日16:15核查说明",
+    "observation": "图中有两个现场进入点A1/A2。",
+    "kind": "本地原图/协议与协调核查；非外部研究",
+    "status": "本端已看第1页预览；现场入口与官方core paths分层；不等同公众通行权、路线连续性、游客人数或损伤。南坡未与所选核心路径相交也不能说无人进入。"
+  },
+  {
+    "evidence_id": "L-M04",
+    "site": "South",
+    "point_id": "M04",
+    "source": "Method map.pdf，第1页青色线；组员绘制来源的协调核查说明",
+    "source_rows": "Method map.pdf，第1页青色线；组员绘制来源的协调核查说明",
+    "observation": "青色溪流线参考地形底图绘制，用于理解湿地背景和绕行。",
+    "kind": "本地原图/协议与协调核查；非外部研究",
+    "status": "本端已看第1页预览；底图来源据协调核查；不是逐段GPS/现场水文验证；不按图上线宽量河宽或据此确定排水工程。"
+  },
+  {
+    "evidence_id": "L-M05",
+    "site": "South",
+    "point_id": "M05",
+    "source": "Full map with/without feature points.jpg；featurepoints1–7.png；16:15核查笔记",
+    "source_rows": "Full map with/without feature points.jpg；featurepoints1–7.png；16:15核查笔记",
+    "observation": "七张局部图是同一南坡编号点的重叠放大图；现有图不提供完整分类图例和连续生境面。",
+    "kind": "本地原图/协议与协调核查；非外部研究",
+    "status": "本端读原包说明、清单及方法预览；九原图完整视觉验收引用协调端记录，非本端独立九图验收；七张图不是七次调查或七种生境；点颜色不能自动赋生境。KML外界继续沿用；不从图片制造新面积/精确几何。Buffer B仍只归档，不引用其试验距离作正文证据。"
+  },
+  {
+    "evidence_id": "L-M06",
+    "site": "Both",
+    "point_id": "M06",
+    "source": "鸟蝠24日完整XLSX README B31；26日16:15协调端学校源表/Protocol第1、5页复核；2544c0cc",
+    "source_rows": "鸟蝠24日完整XLSX README B31；26日16:15协调端学校源表/Protocol第1、5页复核；2544c0cc",
+    "observation": "已有18位置/65事件图连接；两鸟事件仍NA，孤立蝙蝠缺事件定义；protocol列计划与部分故障，但尚无完整有效WAV小时。",
+    "kind": "本地原图/协议与协调核查；非外部研究",
+    "status": "本端沿用已读B31与执行端2544c0cc；26日16:15源单元格/Protocol状态引用协调核查；不把协议时窗/文件数直接转为有效小时；两先前漏录与另外三场录音不可用分开。NA不填0，孤立记录不强配地点，不比较小时率/密度/occupancy。"
+  }
+]

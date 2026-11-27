@@ -1,5 +1,9 @@
 # D27A readiness | L27A current text checkpoint
 
+**Historical D27A handoff.** The later PACKAGE-AND-QA instruction supersedes
+the dependency below and assigns packaging to D27B. See the [current release](../../../report/references/README.md).
+Original checkpoint and preflight bytes retain their historical meaning.
+
 **Status: preparation complete; final release awaits the aligned L27A package.**
 This directory preserves the latest L27A text delivery and directed checks.
 It is neither the older v6 analysis nor a completed aligned package.

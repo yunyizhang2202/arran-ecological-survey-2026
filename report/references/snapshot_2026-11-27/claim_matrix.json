@@ -1,0 +1,292 @@
+[
+  {
+    "claim_id": "C01",
+    "section": "Introduction",
+    "topic": "恢复目标与过程",
+    "references": "R01",
+    "local_evidence_needed": "Brief确认比较两候选地；具体目标由总协调定。",
+    "supportable_argument": "把生境与过程作为备选策略的评价对象。",
+    "unsupported_shortcut": "Rewilding必然等于全面造林。",
+    "status": "可准备"
+  },
+  {
+    "claim_id": "C02",
+    "section": "Results桌面；Discussion(i)",
+    "topic": "区域保护要素与地块受体",
+    "references": "R02,R04,R50",
+    "local_evidence_needed": "最终保护地关系、边界版本及有功能连接的要素。",
+    "supportable_argument": "指定文件提供区域重要性；本地出现由记录另证。",
+    "unsupported_shortcut": "SSSI列出的每种鸟和植物均在地块出现。",
+    "status": "区域指定对象与本地记录分开；SPA citation非两坡最新叠加/状况证明"
+  },
+  {
+    "claim_id": "C03",
+    "section": "Methods；Results Phase 1",
+    "topic": "分类、边界与target notes",
+    "references": "R03",
+    "local_evidence_needed": "已验收2544c0cc外边界/七暂定单元；M01–M05植物新图现场证据，尚未验收新增GIS表达。",
+    "supportable_argument": "说明实际调查覆盖与暂定分类。",
+    "unsupported_shortcut": "用点数代表面积；把暂定边界写成实地已验证。",
+    "status": "外边界有原KML；新植物点/示意布局不等同完整Phase 1分区或已验证面积"
+  },
+  {
+    "claim_id": "C04",
+    "section": "Discussion(i)",
+    "topic": "林地建立与土壤/开放生境权衡",
+    "references": "R05,R06,R27",
+    "local_evidence_needed": "现有草地/石南/湿地价值、土壤证据及拟影响范围。",
+    "supportable_argument": "列明机会与潜在损失；净碳收益尚未本地证实。",
+    "unsupported_shortcut": "种本地树必定净增碳；所有开放地都低价值。",
+    "status": "条件性"
+  },
+  {
+    "claim_id": "C05",
+    "section": "Discussion(i)(iii)",
+    "topic": "自然更新可行性",
+    "references": "R07,R12,R41,R42",
+    "local_evidence_needed": "已有幼树、种源、地表、取食损伤及目标树种。",
+    "supportable_argument": "将自然更新列作有证据条件的策略。",
+    "unsupported_shortcut": "所有地方撤除放牧后都会迅速成为林地。",
+    "status": "条件性；新增历史Lochranza及同岛Glen Rosa多重约束，不能替代样地诊断"
+  },
+  {
+    "claim_id": "C06",
+    "section": "Discussion(ii)(iii)",
+    "topic": "鹿记录与影响测量",
+    "references": "R07,R11,R23,R38,R39",
+    "local_evidence_needed": "已记录鹿及受食备注；需幼树/损伤/种源配合。2024 DMG计数不是2026样地密度。",
+    "supportable_argument": "源表支持相机位置及周边出现；地块内食草影响判断由场内结构/损伤证据支持，不能从界外相机推场内使用或损伤归因",
+    "unsupported_shortcut": "照片多证明过牧严重或可计算控鹿数量。",
+    "status": "D27 A27-01及边界核查已接；Camera1源North标签保留；源坐标在两正式KML地块外，距North347.06m、South89.34m；不按距离改归South；Camera2名义距North边界3.55m界外，现场定位误差未知，不能据此排除动物使用North；Camera3未定位"
+  },
+  {
+    "claim_id": "C07",
+    "section": "Discussion(i)",
+    "topic": "开放生境食物网",
+    "references": "R08,R29,R30,R44,R45",
+    "local_evidence_needed": "经确认植被结构与目标类群，区分扫网记录与鸟类食物供给。",
+    "supportable_argument": "讨论放牧、猎物和可达性的可能权衡。",
+    "unsupported_shortcut": "一次扫网已证明停牧会增加当地鸟类。",
+    "status": "ME03/ME04及18行影响表已落实；共享平台、指标差异与非显著结果明列"
+  },
+  {
+    "claim_id": "C08",
+    "section": "Discussion(i)(iii)",
+    "topic": "蕨地选择性管理",
+    "references": "R09",
+    "local_evidence_needed": "底层植物、蕨冠密度、扩张边缘、目标生境与可靠受益者记录。",
+    "supportable_argument": "局部控制可列作备选，并配套监测与恢复。",
+    "unsupported_shortcut": "蕨地没有保育价值；蜱多证明应全部清除。",
+    "status": "条件性"
+  },
+  {
+    "claim_id": "C09",
+    "section": "Discussion(i)(iii)",
+    "topic": "入侵杜鹃核实与恢复",
+    "references": "R10,R41,R43",
+    "local_evidence_needed": "Rhododendron的鉴定、范围、邻接敏感生境和再生情况。",
+    "supportable_argument": "核实后比较防扩散、控制与清除后恢复。",
+    "unsupported_shortcut": "未核实即断言R.ponticum；清除后自然完全恢复。",
+    "status": "ME07接入清除后建立反证；R43仅摘要、seed mix成分未核"
+  },
+  {
+    "claim_id": "C10",
+    "section": "Discussion(i)(iii)",
+    "topic": "湿地保护与水文工程",
+    "references": "R13,R14,R15",
+    "local_evidence_needed": "泥炭/水文和人为排水或侵蚀证据；最终生境判定。",
+    "supportable_argument": "湿地保护可先列；工程设计应有退化机制支持。",
+    "unsupported_shortcut": "有bog记录即需堵沟复湿；池样已证明退化。",
+    "status": "保护方向可准备；工程暂不定"
+  },
+  {
+    "claim_id": "C11",
+    "section": "Methods；Discussion(ii)",
+    "topic": "自动鸟类标签",
+    "references": "R16,R28,R32",
+    "local_evidence_needed": "2544c0cc已验收鸟蝠在线值；0/1、阈值及未逐种核验已有说明。README B31定义NA；两场先前漏录另列。",
+    "supportable_argument": "列为经阈值筛选的自动预测。",
+    "unsupported_shortcut": "置信度0.3为当地30%正确率；累加声段为个体数。",
+    "status": "2544c0cc已验收，26日16:15复核两场仍NA；18位置/65事件地图连接已完成"
+  },
+  {
+    "claim_id": "C12",
+    "section": "Methods；Discussion(ii)",
+    "topic": "蝙蝠预测与努力",
+    "references": "R17,R18,R24",
+    "local_evidence_needed": "孤立SS-BBS-AUBA-E139-1仅occurrence；位置查找已有协调包，地图接入待数据端。实际有效WAV时长未知。",
+    "supportable_argument": "保留标签及来源，不猜事件归属；未知有效努力时只作基线记录，不比较每小时检出率、密度或占域率。",
+    "unsupported_shortcut": "计划时窗就是有效时长；缺事件可补造努力。",
+    "status": "2544c0cc位置图已完成；孤立蝙蝠连接与有效WAV努力限制仍保留；计划窗口不作有效小时"
+  },
+  {
+    "claim_id": "C13",
+    "section": "Discussion(ii)",
+    "topic": "9月鸟类调查代表性",
+    "references": "R19,R24",
+    "local_evidence_needed": "点计数实际访问、天气及被保留的观察证据。",
+    "supportable_argument": "是秋季短期记录；繁殖/越冬价值须相应季节证据。",
+    "unsupported_shortcut": "9月两次计数代表繁殖鸟类完整清单。",
+    "status": "可准备"
+  },
+  {
+    "claim_id": "C14",
+    "section": "Methods；Discussion(ii)",
+    "topic": "扫网与蛾灯",
+    "references": "R20,R21",
+    "local_evidence_needed": "2544c0cc：77个昆虫事件均有结果，林地13事件定义已补齐；南侧W1-W10有19行、数量24，W6明确零检出。日期/可达性/有效努力限制另列。",
+    "supportable_argument": "按方法报告捕获快照及局限，保留混合鉴定等级。",
+    "unsupported_shortcut": "枝拍与扫网直接合并估密度；一灯夜代表坡地长期丰富度。",
+    "status": "林地缺口关闭；使用26日验收结果，不再待补"
+  },
+  {
+    "claim_id": "C15",
+    "section": "Methods；Discussion(ii)",
+    "topic": "相机使用与检出",
+    "references": "R22,R23,R24",
+    "local_evidence_needed": "部署/移动/故障日志、有效工作期与原照片复核范围。",
+    "supportable_argument": "检出支持已核定位范围内的出现；Camera1/2为界外源坐标，源North标签不等于North地块内使用；无记录须分未运行、缺录和未检出",
+    "unsupported_shortcut": "19张照片等于19只动物；未记录事件就是无动物。",
+    "status": "main bb4a40f D27 A27-01/02、边界表及source links已接；Camera2名义距North边界3.55m界外，现场定位误差未知，不能据此排除动物使用North；Camera3/有效努力限制保留"
+  },
+  {
+    "claim_id": "C16",
+    "section": "Methods；Discussion(ii)",
+    "topic": "水生采样的范围",
+    "references": "R25,R26",
+    "local_evidence_needed": "dips/kicks实际协议、可确认努力、分类精度及环境变量。",
+    "supportable_argument": "提供水体无脊椎记录；解释次数与时间标准的差别。",
+    "unsupported_shortcut": "本次已执行PSYM/RIVPACS或足以给出水质等级。",
+    "status": "可准备"
+  },
+  {
+    "claim_id": "C17",
+    "section": "Discussion(i)(iii)",
+    "topic": "生态显著性与地理尺度",
+    "references": "R04",
+    "local_evidence_needed": "受体重要性、策略作用范围、强度、持续性、可逆性和证据置信。",
+    "supportable_argument": "按保护目标及功能判断有无重要影响；结论可限定为地块/局地。",
+    "unsupported_shortcut": "没有p<0.05就无显著生态影响；保护物种出现自动全国显著。",
+    "status": "需策略与受体确定"
+  },
+  {
+    "claim_id": "C18",
+    "section": "Discussion(iii)",
+    "topic": "监测反馈",
+    "references": "R01,R07,R11,R13,R18,R23,R24",
+    "local_evidence_needed": "总协调接受的管理目标及可执行监测安排。",
+    "supportable_argument": "让监测回答是否达到目标、何时调整管理。",
+    "unsupported_shortcut": "泛列所有调查、固定统一年限或凭空承诺恢复收益。",
+    "status": "已形成6行优先行动审阅表；按目标收束后续监测"
+  },
+  {
+    "claim_id": "C19",
+    "section": "Discussion(i)(iii)",
+    "topic": "放牧变化按受体与时间评价",
+    "references": "R08,R29,R30,R44,R45",
+    "local_evidence_needed": "两地植被镶嵌、管理目标与取食损伤",
+    "supportable_argument": "植物、猎物、鸟类密度及繁殖指标可响应不同；按目标与生境比较管理",
+    "unsupported_shortcut": "多篇同试验论文等于多地独立验证；停止放牧对所有类群最好",
+    "status": "ME03/ME04及18行影响表已落实；共享平台、指标差异与非显著结果明列"
+  },
+  {
+    "claim_id": "C20",
+    "section": "Methods；Discussion(ii)",
+    "topic": "BirdNET分数与核验",
+    "references": "R16,R28,R32",
+    "local_evidence_needed": "BirdNET版本、阈值及未逐种核验已有记录；README B31明确NA通用含义；不重问。",
+    "supportable_argument": "说明经阈值筛选预测的证据等级，并对关键判断安排有目的核验",
+    "unsupported_shortcut": "外地准确率就是本项目准确率；高分即确认物种",
+    "status": "可准备；重要标签核验按实际用途处理"
+  },
+  {
+    "claim_id": "C21",
+    "section": "Discussion(ii)",
+    "topic": "NDVI的尺度与用途",
+    "references": "R31",
+    "local_evidence_needed": "总协调已完成可行性诊断，未列核心正文图",
+    "supportable_argument": "NDVI作为结构背景需地面及季节验证，不单独排序生态价值",
+    "unsupported_shortcut": "7cm无人机能力直接套用10m卫星；两日期差异等于恢复成效",
+    "status": "已有用途判断；不新增制图"
+  },
+  {
+    "claim_id": "C22",
+    "section": "Results桌面；Discussion(i)(iii)",
+    "topic": "路线与访问的本地联系",
+    "references": "R35,R36,R37",
+    "local_evidence_needed": "L-ROUTES及M03南坡现场入口A1/A2；两者来源和含义分开。",
+    "supportable_argument": "交代既有访问背景，将恢复与访问安排共同规划",
+    "unsupported_shortcut": "路线穿过说明高强度旅游；南侧未相交说明无人使用",
+    "status": "C1/C2和D27事实底表已交付；A1/A2为现场入口；路线几何不代表通行权或访问强度"
+  },
+  {
+    "claim_id": "C23",
+    "section": "Discussion(i)(ii)",
+    "topic": "游憩影响的作用路径",
+    "references": "R33,R34",
+    "local_evidence_needed": "受体位置、活动类型/时段、路径及本地行为监测",
+    "supportable_argument": "赤鹿位移及脆弱生境踩踏列为待检验路径，分别设计指标",
+    "unsupported_shortcut": "九月记录证明繁殖季干扰；营地叙述等于核实死亡统计",
+    "status": "条件性；待最终验收"
+  },
+  {
+    "claim_id": "C24",
+    "section": "Discussion(iii)",
+    "topic": "访问管理的条件与复核",
+    "references": "R34,R35,R37,R40",
+    "local_evidence_needed": "敏感点、替代路线可行性及实际使用",
+    "supportable_argument": "优先路线/沟通，必要措施按地点和季节定，并同时监测人类活动与受体",
+    "unsupported_shortcut": "统一禁入缓冲或凭当前图封闭全区",
+    "status": "现有路线/沟通优先；新增限制仅在受体和活动证据支持时考虑"
+  },
+  {
+    "claim_id": "C25",
+    "section": "Discussion(ii)(iii)",
+    "topic": "HIA方法的适当用途",
+    "references": "R07,R11,R29",
+    "local_evidence_needed": "幼树种源、损伤、鹿羊活动、目标及合适评估季节",
+    "supportable_argument": "把食草影响与更新表现连接；对管理变化重复观察，测量性监测另设计",
+    "unsupported_shortcut": "将既有零散备注追认为正式HIA；分级变化可直接做显著性检验",
+    "status": "条件性；待最终验收"
+  },
+  {
+    "claim_id": "C26",
+    "section": "Discussion(i)(iii)",
+    "topic": "两地比较与条件式推荐",
+    "references": "R01,R04,R05,R10,R11,R13,R34,R41,R42",
+    "local_evidence_needed": "D27六情景、8动物登记/34源链接/边界核查；C1/C2、完整昆虫结果；KML外界与暂定内部面分列",
+    "supportable_argument": "共同工作目标下支持保留两地现有开放/湿地/木本，South仅作局部试点优先候选；整地暂不授予一地首选；用一项兼容更新机会核查改变选址",
+    "unsupported_shortcut": "凭记录总数、暂定面积或一个综合分数选优",
+    "status": "L27A内容已对齐main bb4a40f；18行受体表、建议页及提纲一致；同一文件包封装尚未完成"
+  },
+  {
+    "claim_id": "C27",
+    "section": "Methods；Discussion(ii)",
+    "topic": "可达性与调查覆盖",
+    "references": "R03,R20,R24",
+    "local_evidence_needed": "M01–M05；Method map第1页、植物现场公告核查笔记、点号原图。",
+    "supportable_argument": "T1–T3安排了南坡工作分配，溪流和高大植被限制可达性；取样结果代表已访问位置，应显式保留未覆盖部分。",
+    "unsupported_shortcut": "示意样线覆盖整片面积；灰区等于无生物；由栅格计算精确覆盖率；最近点自动赋跨组生境。",
+    "status": "本地原图/协调说明及已验收C1/C2表达已接；D27事实底表已交，不再列等待新增地图；可达性不是覆盖率"
+  },
+  {
+    "claim_id": "C28",
+    "section": "Introduction；Results桌面；Discussion(i)(iii)",
+    "topic": "常驻鹿、区域计数和观鹿活动的尺度",
+    "references": "R38,R39,R40",
+    "local_evidence_needed": "本项目相机/备注；R38村落范围；R39官方表头、2024年/18,985ha。",
+    "supportable_argument": "Lochranza有常驻鹿和观鹿背景；区域计数可作有明确年份范围的背景，不能给两地块赋密度或判断过量。",
+    "unsupported_shortcut": "1,537头是2026全岛总量；8.1是两样地密度/过牧阈值；相机照片可推鹿密度；Big Five全部样地常见。",
+    "status": "官方/原组织相关正文已核；原XLSX未取得，无本地游客强度数据"
+  },
+  {
+    "claim_id": "C29",
+    "section": "Discussion(i)(iii)",
+    "topic": "取食、杜鹃与种源的共同约束",
+    "references": "R07,R10,R11,R12,R41,R42",
+    "local_evidence_needed": "当前受食小木本与Rhododendron记录；幼树更新、物种身份/范围、种源与目标群落尚需一起核。",
+    "supportable_argument": "历史Lochranza林地判断与同岛Glen Rosa案例强化多重约束诊断；先核限制因素，再比较局部排除、入侵控制或种源措施。",
+    "unsupported_shortcut": "2016约100ha就是现研究区；历史杜鹃优先级仍适用；Glen Rosa证明两样地必须围鹿/种树；控鹿单项足够。",
+    "status": "R41封面和p30已读；R42官方检索相关正文已核、直达403；非本地干预效果试验"
+  }
+]

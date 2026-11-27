@@ -1,30 +1,21 @@
-# Evidence and references
+# Current aligned evidence and review
 
-Imported from the reviewed literature evidence pack completed on 26 November
-2026: **42 sources, 29 claims, 12 site/strategy scenarios, four access pathways,
-six conditional actions and six field-coverage evidence entries**.
+**PACKAGE-AND-QA, 27 November 2026.** This is the single current entry for L27A content and D27B generated files. Inputs are main 2afd1f1, exact historical literature v6 and checkpoint L27A-ALIGN-TEXT-2026-11-27-1. The new dispatch assigns packaging to D27B; the old waiting gate is historical. No formal report body or new biological analysis is included.
 
-These are UTF-8 source snapshots, copied without changing scientific claims or
-reference IDs. They support report planning, not a completed report or verified
-intervention effect. Publication/read status and limitations remain in the
-evidence table; not every source has been read in full.
-
-| File | Contents |
+| Current file | Contents |
 | --- | --- |
-| [evidence.csv](snapshot_2026-11-26/evidence.csv) | R01-R42, bibliographic metadata, read scope, claims and limitations |
-| [Claim-citation matrix](snapshot_2026-11-26/Arran_Claim_Citation_Matrix.csv) | C01-C29 and local evidence still required |
-| [Site/strategy matrix](snapshot_2026-11-26/Arran_Site_Strategy_Matrix.csv) | 12 conditional scenarios |
-| [Six-action table](snapshot_2026-11-26/decision_sheet.csv) | Action, basis, risk, condition changing the recommendation and minimum survey |
-| [Access pathways](snapshot_2026-11-26/access_pathways.csv) | Four conditional activity-receptor-management pathways |
-| [Field-coverage evidence](snapshot_2026-11-26/plant_coverage_evidence.csv) | M01-M06 and source/interpretation boundaries |
-| [BibTeX](snapshot_2026-11-26/Arran_References.bib) / [RIS](snapshot_2026-11-26/Arran_References.ris) | Citation-manager imports |
+| [Four-page joint review](snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf) | Original-size C1, C2, animal facts and six-scenario comparison |
+| [Two-page Chinese outline](snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf) / [text](snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md) | Current Results/Discussion preparation and three strong arguments |
+| [Recommendation working page](snapshot_2026-11-27/recommendation_brief_2026-11-27_ZH.md) | Supported actions, conditional trials and the smallest choice-changing check |
+| [Nine-sheet workbook](snapshot_2026-11-27/Arran_Evidence_Table_2026-11-25.xlsx) / [complete values](snapshot_2026-11-27/aligned_evidence_workbook_content_2026-11-27.json) | 234 aligned cell values; headers/native formatting retained |
+| [50 references](snapshot_2026-11-27/evidence.csv) / [29 claims](snapshot_2026-11-27/claim_matrix.csv) | Read scope, design and limits; R43 remains abstract-only |
+| [10 mechanism chains](snapshot_2026-11-27/mechanism_response_matrix_2026-11-27.csv) | Conditions, counterevidence and indicators |
+| [18 receptor evaluations](snapshot_2026-11-27/site_receptor_impact_matrix_2026-11-27.csv) | Six main scenarios, three receptors each; success/stop conditions |
+| [Six focal-animal uses](snapshot_2026-11-27/focal_animal_ecology_status_2026-11-27.csv) | Source labels, surrounding/in-plot evidence and functional limits |
+| [12 original scenarios](snapshot_2026-11-27/strategy_matrix.csv) / [four access pathways](snapshot_2026-11-27/access_pathways.csv) | Original scope retained |
+| [BibTeX](snapshot_2026-11-27/Arran_References.bib) / [RIS](snapshot_2026-11-27/Arran_References.ris) | 50 entries each; unchanged citation originals |
+| [Current release manifest](snapshot_2026-11-27/promotion_manifest.json) / [save receipts](snapshot_2026-11-27/library_save_receipts.json) | Source hashes, checks, actual five-file versions and ZIP hash |
 
-Some snapshot wording predates delivery of the final map candidates. The current
-map entry is [report candidates](../../mapping/report_candidates/README_ZH.md),
-and the current argument structure is [the working outline](../preparation/outline_2026-11-26_ZH.md).
-This metadata note does not imply that local unmeasured browsing pressure,
-seed limitation, rhododendron identity or stream degradation has been resolved.
+Both plots support retention of existing open/wet and woody features and access. South S12/S13 is a provisional **local trial** entry, not a whole-plot winner; whole-plot choice remains unresolved. Camera1 is outside both plots and retains its North source label. Camera2 is nominally 3.55 m outside North with unknown field error, which does not exclude plot use. N13 functional links remain unproven. Bird stations are observer positions.
 
-For deer context, regional counts, a 2016 historical Lochranza woodland account
-and the external Glen Rosa case retain their distinct dates, areas and roles.
-None is a 2026 deer-density estimate for the two survey plots.
+The [26-Nov snapshot](snapshot_2026-11-26/) and [original L27A staging](../../results/report_preparation/L27A_staging_2026-11-27/README.md) are history. Complete v6 history remains in the same-identity literature ZIP, now version7. Original checkpoint/preflight false values are retained; the promotion manifest records the new authorization and checks. Saving files and data-side QA do not claim L27B content sign-off.

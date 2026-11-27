@@ -3,19 +3,20 @@
 Survey data, descriptive analyses, QGIS maps and report-preparation evidence for
 the two candidate rewilding plots near Lochranza, Isle of Arran.
 
-**Current stage: evidence review and outline preparation.** The report body and
-final site/strategy recommendation have not been written. Figure candidates are
-for review, not frozen submission figures.
+**Current stage: PACKAGE-AND-QA review delivery.** The aligned evidence,
+conditional recommendations and working outline are available together. The
+formal report body has not been started; figures remain review candidates.
 
 ## Start here
 
 | What you need | Entry point |
 | --- | --- |
 | Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
+| Current joint review and aligned references | [Four-page PDF](report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf) / [current entry](report/references/README.md) |
 | 27-Nov focal animals and six scenario fact rows | [One-page animal review](results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf) / [source-linked package](results/report_preparation/README.md) |
-| Three-page, actual-size candidate preview | [Open PDF](mapping/report_candidates/exports/Arran_Candidate_Figures_Actual_Size.pdf) |
+| Earlier candidate preview, including optional C3 | [Historical preview](mapping/report_candidates/exports/Arran_Candidate_Figures_Actual_Size.pdf) |
 | Candidate figures and source-number index (20 baseline + 8 focal entries) | [Read the guide](mapping/report_candidates/README_ZH.md) |
-| Chinese argument outline and readiness review | [Open outline](report/preparation/outline_2026-11-26_ZH.md) |
+| Current two-page Chinese working outline | [PDF](report/references/snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf) / [editable text](report/references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md) |
 | References, claims and six conditional actions | [Evidence library](report/references/README.md) |
 | Current biological results and interpretation | [Read results](results/current/README.md) |
 | Five-page descriptive evidence review | [Open PDF](results/report_evidence/Arran_Descriptive_Evidence_2026-11-26.pdf) |

@@ -1,0 +1,112 @@
+[
+  {
+    "argument_id": "W01",
+    "report_section": "Introduction",
+    "main_argument": "用两地生境及过程比较恢复选择",
+    "local_evidence": "正式brief；2026现场类型",
+    "external_basis": "R01,R02,R27",
+    "inference_boundary": "区域指定要素不等于每地块出现",
+    "planned_figure_table": "简短背景；不另加旅游自然史长段",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W02",
+    "report_section": "Methods/Results",
+    "main_argument": "方法、地点、访问、子样和有效努力分开",
+    "local_evidence": "v4；2544c0cc D2/D5；README B31；L-INSECT-26；M01–M06",
+    "external_basis": "R03,R19,R20,R22,R25,R26",
+    "inference_boundary": "不将点、设备夜和照片相加为总样本量",
+    "planned_figure_table": "T1方法/完整性表；现main内9方法地点图附录；植物T1–T3/入口/溪流已交付，C1/C2及18行影响表衔接",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W03",
+    "report_section": "Results桌面",
+    "main_argument": "路线和当地活动构成管理背景",
+    "local_evidence": "L-ROUTES；经营者活动与提示；M03南坡两个现场入口",
+    "external_basis": "R35,R36,R37",
+    "inference_boundary": "无游客强度或因果损伤结论",
+    "planned_figure_table": "C2候选管理/通行；原South_Management_and_Access.pdf已含新增植物入口/参考线，main内可读",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W04",
+    "report_section": "Discussion(i)",
+    "main_argument": "自然更新同时检查取食、杜鹃与种源，并保留开放/湿地受体",
+    "local_evidence": "D27 N-1/S-1；L-N13、L-S12/S13/S36/S39/S44/S33；A27-01/02及相机边界核查",
+    "external_basis": "R05,R06,R07,R11,R12,R38,R39,R41,R42",
+    "inference_boundary": "受食备注触发局部试验，不定鹿密度/全坡造林。Camera1源North标签保留；源坐标在两正式KML地块外，距North347.06m、South89.34m；不按距离改归South；N13功能联系未知；Camera2名义距North边界3.55m界外，现场定位误差未知，不能据此排除动物使用North；历史/外部案例不替代当前诊断",
+    "planned_figure_table": "两地×策略表；D1候选管理重点",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W05",
+    "report_section": "Discussion(i)",
+    "main_argument": "湿地保护先于未诊断的工程或木本扩展",
+    "local_evidence": "L-N17；L-S05/S29；L-BOG",
+    "external_basis": "R05,R06,R13,R14,R15",
+    "inference_boundary": "池塘/湿地记录不证明需堵沟，保护与复湿工程分开",
+    "planned_figure_table": "现Phase1证据图；未报告最终面积",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W06",
+    "report_section": "Discussion(i)(iii)",
+    "main_argument": "入侵控制需接续群落恢复，蕨地需选择性判断",
+    "local_evidence": "L-N09/N17；L-S29/S33/S36/S53；蕨地记录；林地完整结果已接入，不因低计数推断低价值；M02可达性需与清除/后续监测可实施性一起核",
+    "external_basis": "R09,R10,R20,R29,R41",
+    "inference_boundary": "不因蜱多全面清蕨；未核身份不定杜鹃清除量",
+    "planned_figure_table": "D1管理重点及逐点源行表",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W07",
+    "report_section": "Discussion(i)",
+    "main_argument": "放牧选择依目标指标，跨类群权衡不可省略",
+    "local_evidence": "两地草地/石南/湿地镶嵌，非长期实验",
+    "external_basis": "R08,R29,R30",
+    "inference_boundary": "同一GlenFinglas平台非多地独立验证；本地未测繁殖成效",
+    "planned_figure_table": "策略矩阵收益/风险列",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W08",
+    "report_section": "Discussion(ii)",
+    "main_argument": "声学可用性取决于核验和努力，缺失单列",
+    "local_evidence": "L-ACOUSTIC、L-NA-README、M06；2544c0cc；26日16:15协调端学校源表复核",
+    "external_basis": "R16,R17,R18,R24,R28,R32",
+    "inference_boundary": "5场NA不补0；通用失败/无WAV规则已知，两场漏录另列。孤立蝙蝠不猜归属；未知有效努力不做公平检出率、密度或占域比较。",
+    "planned_figure_table": "T1结果状态/努力单位；A1鸟蝠位置页已交付，18位置/65事件不回退",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W09",
+    "report_section": "Discussion(i)(iii)",
+    "main_argument": "访问是与恢复共同规划的条件性路径",
+    "local_evidence": "D27六情景通行事实；North AR12/AR13相交，South A1/A2现场入口、所取核心路线无相交；M03；观鹿背景",
+    "external_basis": "R33,R34,R35,R36,R37,R38,R40",
+    "inference_boundary": "入口与路线不证明维护许可/通行权或旅游损伤；局部措施若阻路/压力转移必须改位/调整",
+    "planned_figure_table": "4条访问—生态路径表；D1",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W10",
+    "report_section": "Discussion(ii)(iii)",
+    "main_argument": "把改判信息收束为兼容更新机会、候选点限制机制、实际功能联系三类",
+    "local_evidence": "两地各一处可比候选斑块的场内天然更新机会与开放/湿地/维护兼容性；候选点取食/种源；拟改变资源的动物功能联系",
+    "external_basis": "R04,R11,R13,R24,R34",
+    "inference_boundary": "第一类是改变整地首选的最小同目标核查；后两类只在会改变措施或避让时补查；HIA分级不自动提供差异显著性",
+    "planned_figure_table": "一页行动表的改判条件与最少补充调查列",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  },
+  {
+    "argument_id": "W11",
+    "report_section": "Discussion(iii)",
+    "main_argument": "按已定共同工作目标优先保留两地受体，South为首轮局部更新小试候选；整地暂不授予一地首选",
+    "local_evidence": "main bb4a40f D27三类场内/周边/未证联系；6情景、C1/C2；S12/S13受食与S53园艺混杂",
+    "external_basis": "R01,R04,R05,R34",
+    "inference_boundary": "South试点优先源于可定位取食问题，非备注多/整坡更好；若同目标核查显示North兼容机会更好，或South无兼容选位，试点优先反转。目标改为纯开放维持时取消木本试点优先。",
+    "planned_figure_table": "recommendation_brief_2026-11-27_ZH.md；18行精简表；C1/C2核心，Buffer图2归档",
+    "readiness": "L27A内容对齐main bb4a40f；D27事实/C1/C2已交；正式正文未起草；二进制同一文件替换尚未完成"
+  }
+]

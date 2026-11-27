@@ -1,0 +1,134 @@
+{
+  "checkpoint_id": "L27A-ALIGN-TEXT-2026-11-27-1",
+  "date": "2026-11-27",
+  "input_commit": "bb4a40f770afce79ac2821f43d7406124000f95c",
+  "stage": "ALIGN-AND-RECOMMEND",
+  "state": "aligned_content_checkpoint_only; original_binary_replacements_not_completed",
+  "common_working_objective": "保留已有半自然开放/湿地及木本受体，促进适位、可自我维持的本地恢复，并使维护与公众通行可实施（报告分析假设，非业主承诺）",
+  "goal_status": "report analysis assumption, not landowner commitment",
+  "old_package": {
+    "library_file_id": "libfile_4fa31f0f236c819184a5a9f4c664f2e6",
+    "version": 6,
+    "sha256": "667f545d7faaf4d44157e817c2a65e1c6ceb595ba0f54b71674a5117b056344c",
+    "changed": false
+  },
+  "source_workbook": {
+    "library_file_id": "libfile_7b0a6dc2b0588191834a3436a52a7a05",
+    "version": 4,
+    "read_scope": "all 9 sheets, no remaining pages; values reconstructed, formatting not reproduced"
+  },
+  "source_files": [
+    {
+      "url": "https://github.com/yunyizhang2202/arran-ecological-survey-2026/blob/bb4a40f770afce79ac2821f43d7406124000f95c/results/report_preparation/animal_evidence_register_2026-11-27.csv",
+      "git_blob_sha": "4bfa09875dc989d4bb1089928733ae6a760d8e14"
+    },
+    {
+      "url": "https://github.com/yunyizhang2202/arran-ecological-survey-2026/blob/bb4a40f770afce79ac2821f43d7406124000f95c/results/report_preparation/source_location_boundary_checks_2026-11-27.csv",
+      "git_blob_sha": "c6660ba35a32f2a1c301d5fbe7146a6ec94dd4d6"
+    },
+    {
+      "url": "https://github.com/yunyizhang2202/arran-ecological-survey-2026/blob/bb4a40f770afce79ac2821f43d7406124000f95c/results/report_preparation/site_strategy_factbase_2026-11-27.csv",
+      "git_blob_sha": "04a973a6ac4a01d2785088fb62e590feb32ea8be"
+    },
+    {
+      "url": "https://github.com/yunyizhang2202/arran-ecological-survey-2026/blob/bb4a40f770afce79ac2821f43d7406124000f95c/results/report_preparation/animal_source_links_2026-11-27.csv",
+      "git_blob_sha": "3fa60baa2200d28926aa2a931fc3e7652206b7fc"
+    },
+    {
+      "url": "https://github.com/yunyizhang2202/arran-ecological-survey-2026/blob/bb4a40f770afce79ac2821f43d7406124000f95c/results/report_preparation/handoff_2026-11-27.md",
+      "git_blob_sha": "e2ee189997abd82dd8b3b5cdc3714ea6cc0da29e"
+    }
+  ],
+  "camera_context": {
+    "Camera1": "Camera1源North标签保留；源坐标在两正式KML地块外，距North347.06m、South89.34m；不按距离改归South",
+    "Camera2": "Camera2名义距North边界3.55m界外，现场定位误差未知，不能据此排除动物使用North",
+    "Camera3": "未定位；相机位置/视野不定义受体范围"
+  },
+  "last_direct_school_acoustic_check": "2026-11-26 16:15 Europe/London; carried forward, not rechecked",
+  "bibliography_policy": "50 sources and citation semantics unchanged; existing v6 RIS/BibTeX retained, no new RIS/BibTeX generated",
+  "formal_report_body_written": false,
+  "repository_data_or_maps_modified": false,
+  "checks": {
+    "bibliography_rows_unchanged": 50,
+    "claims": 29,
+    "mechanisms": 10,
+    "impact_rows": 18,
+    "focus": 6,
+    "legacy_scenarios_retained": 12,
+    "sheet_count": 9,
+    "changed_cells": 234,
+    "source_register_rows": 8,
+    "source_links": 34,
+    "boundary_checks": 154,
+    "crosswalk_rows": 12,
+    "impact_rows_with_success_and_adjust_stop": 18,
+    "csv_parse_checks": "passed",
+    "unknown_reference_ids": 0,
+    "original_binary_files_replaced": false,
+    "PDF_layout_and_fonts_verified": false,
+    "new_package_version_or_hash_issued": false
+  },
+  "artifacts": [
+    {
+      "filename": "mechanism_counterevidence_2026-11-27.csv",
+      "utf8_bytes": 12396,
+      "sha256": "66d8adeb4af3b534d7a0cbc4cd36d9cc286e0c8d7b3fed773d1598af2581ca90"
+    },
+    {
+      "filename": "scenario_receptor_impacts_2026-11-27.csv",
+      "utf8_bytes": 29757,
+      "sha256": "0612ae96e947adce733f84f5452b4f9d3cd5c6dde09d1f455b21679eb49c1337"
+    },
+    {
+      "filename": "focal_animal_roles_2026-11-27.csv",
+      "utf8_bytes": 3231,
+      "sha256": "8dcccbfa4106d723c6cc99769e96840d268684cc2dd6b6ae1ab96cf3edcc2298"
+    },
+    {
+      "filename": "aligned_evidence_workbook_content_2026-11-27.json",
+      "utf8_bytes": 178732,
+      "sha256": "dcf2f2fb46b6e025a7908f0fa30ecd3ed48798f00181daf388c3d8de43c98203"
+    },
+    {
+      "filename": "alignment_delta_2026-11-27.csv",
+      "utf8_bytes": 86167,
+      "sha256": "aa06df9cb9da23def5f4b5b641964825ae9e0eaed0246f504c9f2489bdc4d999"
+    },
+    {
+      "filename": "D27_evidence_crosswalk_2026-11-27.csv",
+      "utf8_bytes": 2611,
+      "sha256": "8865a3d81b66f8c84cd423dea42966faf9bd8b843725cd5d8256a9c5939b9333"
+    },
+    {
+      "filename": "recommendation_brief_2026-11-27_ZH.md",
+      "utf8_bytes": 3765,
+      "sha256": "ebe3a659a991b5867c9fde826347481326016a73d1d102067755b3ea205097ec"
+    },
+    {
+      "filename": "working_outline_2026-11-27_ZH.md",
+      "utf8_bytes": 6204,
+      "sha256": "230b081c4fd16d36cebdd69e89054abc1320f60166da062190eb94c71491ddbb"
+    },
+    {
+      "filename": "evidence_review_alignment_2026-11-27_ZH.md",
+      "utf8_bytes": 4462,
+      "sha256": "63998ca75c3670d3a1f01d7f233f2411f80385eb97d16a02fcd87a51be71e1ff"
+    },
+    {
+      "filename": "handoff_ALIGN_AND_RECOMMEND_2026-11-27.md",
+      "utf8_bytes": 3429,
+      "sha256": "a0bb2fe512cca565427549cf7bc9dff82613ba085e161eb8028e43a01a2931e9"
+    }
+  ],
+  "artifact_count_including_manifest": 11,
+  "manifest_hash_policy": "manifest lists the other 10 artifacts; its own checksum is recorded in the Notion receipt",
+  "blocked_outputs": [
+    "replace same Library ZIP identity with aligned package and actual new version/hash",
+    "replace same Excel identity preserving styles",
+    "replace same review and handoff identities",
+    "replace same 2-page outline PDF and inspect layout/fonts",
+    "repackage unchanged v6 RIS/BibTeX with aligned tables"
+  ],
+  "notion_result_page": "https://app.notion.com/p/425eb78828a58195978acc55d682829c",
+  "D27A_final_publish_dependency_satisfied": false
+}
