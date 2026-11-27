@@ -1,0 +1,258 @@
+{
+  "status": "preflight_passed_final_release_waiting_for_L27A_aligned_package",
+  "checkpoint_id": "L27A-ALIGN-TEXT-2026-11-27-1",
+  "input_main": "bb4a40f770afce79ac2821f43d7406124000f95c",
+  "checkpoint_manifest_sha256": "170c2eaf8ca2ce6bec2d15bcf0ffb6999359c64e85237c12ef4fedcc58f1170b",
+  "notion_source": "https://app.notion.com/p/425eb78828a58195978acc55d682829c",
+  "attachment_hashes": [
+    {
+      "filename": "mechanism_counterevidence_2026-11-27.csv",
+      "bytes": 12396,
+      "sha256": "66d8adeb4af3b534d7a0cbc4cd36d9cc286e0c8d7b3fed773d1598af2581ca90"
+    },
+    {
+      "filename": "scenario_receptor_impacts_2026-11-27.csv",
+      "bytes": 29757,
+      "sha256": "0612ae96e947adce733f84f5452b4f9d3cd5c6dde09d1f455b21679eb49c1337"
+    },
+    {
+      "filename": "focal_animal_roles_2026-11-27.csv",
+      "bytes": 3231,
+      "sha256": "8dcccbfa4106d723c6cc99769e96840d268684cc2dd6b6ae1ab96cf3edcc2298"
+    },
+    {
+      "filename": "aligned_evidence_workbook_content_2026-11-27.json",
+      "bytes": 178732,
+      "sha256": "dcf2f2fb46b6e025a7908f0fa30ecd3ed48798f00181daf388c3d8de43c98203"
+    },
+    {
+      "filename": "alignment_delta_2026-11-27.csv",
+      "bytes": 86167,
+      "sha256": "aa06df9cb9da23def5f4b5b641964825ae9e0eaed0246f504c9f2489bdc4d999"
+    },
+    {
+      "filename": "D27_evidence_crosswalk_2026-11-27.csv",
+      "bytes": 2611,
+      "sha256": "8865a3d81b66f8c84cd423dea42966faf9bd8b843725cd5d8256a9c5939b9333"
+    },
+    {
+      "filename": "recommendation_brief_2026-11-27_ZH.md",
+      "bytes": 3765,
+      "sha256": "ebe3a659a991b5867c9fde826347481326016a73d1d102067755b3ea205097ec"
+    },
+    {
+      "filename": "working_outline_2026-11-27_ZH.md",
+      "bytes": 6204,
+      "sha256": "230b081c4fd16d36cebdd69e89054abc1320f60166da062190eb94c71491ddbb"
+    },
+    {
+      "filename": "evidence_review_alignment_2026-11-27_ZH.md",
+      "bytes": 4462,
+      "sha256": "63998ca75c3670d3a1f01d7f233f2411f80385eb97d16a02fcd87a51be71e1ff"
+    },
+    {
+      "filename": "handoff_ALIGN_AND_RECOMMEND_2026-11-27.md",
+      "bytes": 3429,
+      "sha256": "a0bb2fe512cca565427549cf7bc9dff82613ba085e161eb8028e43a01a2931e9"
+    },
+    {
+      "filename": "alignment_checkpoint_manifest_2026-11-27.json",
+      "bytes": 6091,
+      "sha256": "170c2eaf8ca2ce6bec2d15bcf0ffb6999359c64e85237c12ef4fedcc58f1170b"
+    }
+  ],
+  "sheet_rows": {
+    "文献证据": 50,
+    "论点对应": 29,
+    "两地策略": 12,
+    "访问作用路径": 4,
+    "写作准备": 11,
+    "本地证据入口": 26,
+    "机制与反证": 10,
+    "方案受体影响": 18,
+    "焦点动物用途": 6
+  },
+  "csv_and_workbook_values_identical": true,
+  "reference_ids_resolve": true,
+  "animal_ids_resolve": [
+    "A27-01",
+    "A27-02",
+    "A27-03",
+    "A27-04",
+    "A27-05",
+    "A27-06",
+    "A27-07"
+  ],
+  "point_ids_resolve": [
+    "N03",
+    "N08",
+    "N09",
+    "N13",
+    "N14",
+    "N17",
+    "N20",
+    "S05",
+    "S12",
+    "S13",
+    "S23",
+    "S29",
+    "S33",
+    "S36",
+    "S39",
+    "S43",
+    "S44",
+    "S53"
+  ],
+  "target_note_ids_resolve": [
+    "TN02",
+    "TN04",
+    "TN07",
+    "TN08",
+    "TN10",
+    "TN16",
+    "TN19",
+    "TN20",
+    "TN27",
+    "TN29",
+    "TN31",
+    "TN34",
+    "TN35",
+    "TN37",
+    "TN38",
+    "TN47"
+  ],
+  "camera_spatial_statements_match_D27": true,
+  "all18_impacts_have_success_and_adjust_stop": true,
+  "v6_historical_input": {
+    "version": 6,
+    "sha256": "667f545d7faaf4d44157e817c2a65e1c6ceb595ba0f54b71674a5117b056344c",
+    "zip_members": 181,
+    "verified_member_hashes": 177,
+    "bibliography_sha256": {
+      "Arran_References.bib": "67d86abbc113d8b275025acc1e90c6d8bd7e2a022c4a091a2d563c31292be3d2",
+      "Arran_References.ris": "8de8af5153dcb02a2b2c62d7dd89c0b71c8811ba503bd3dc1a543c5c44e13980"
+    }
+  },
+  "protected_current_file_hashes": {
+    "data/raw/mammals.xlsx": "7184a4d5044e8e8ef8c39d6cae498a3324d539705b2f3a363b06acd450adb3d4",
+    "data/raw/insects.xlsx": "c7677882704f1c75cd6d95f7360c6ae25640d7c318a032e5bc26a4870fd900fd",
+    "data/raw/insect_habitats.xlsx": "e51b730290b7e938540b6ec052b5377ccaa4a6873ac67f59fa1aa766c09efc1f",
+    "data/raw/bog.xlsx": "6c0d892c1218971f359be288cbf4ce5c614832ed92cfccf521727286e11d3ae9",
+    "data/raw/birds_bats.xlsx": "8c1644cf855ad6abe7d28c1c286cfda352df36089d083966ce6810d46e086b21",
+    "data/raw/vegetation.xlsx": "3ff8c0726c530d5c32198ae52731edee5ae57c4735bdcf24562e0ade8c232c8d",
+    "results/current/bird_point_count_records.svg": "9fa0bbd4c25e8c3d865b6e5a82c2ce9f275822062dd0887ada7c84d5d6291b07",
+    "results/current/README.md": "fe668f2ac3de173b80dce219696730114853e215f87af8bc4fd0cf025f6c5f73",
+    "results/current/insect_south_woodland.svg": "7ee1fbc7613371f96cbc2b20db916a64a197d80ea9b109f8c74abc44ee51c125",
+    "results/current/mammal_photo_records.svg": "4f12e20263c84bd8b5bb4ead54639964e842777cf514e1156362878f92301464",
+    "results/current/insect_bracken.svg": "25018e32416122ebb07ee372df8454f837b7de113e11b41727235898a32ca968",
+    "results/current/vegetation_dafor_records.svg": "a13c694d61fa65732c004f9149d6c97110c323b03685c201fd2f52c736b47173",
+    "results/current/bog_aquatic_records.svg": "ce7f143dd7da98ab29c74a461770c63b57a3a151c315fd12db0fd5a257dd4ee5",
+    "results/current/validation.json": "b981bb25f9b72a72db6fd3383828637a5f216e7205c6019442aa6c4ad7711246",
+    "results/current/audit/issues.csv": "15a08160ef9aca5058d44fd730bd9f71d49dfa88c4bfdbd68625f151bf08cdbd",
+    "results/current/audit/derived_changes.csv": "c455b3f5d1ec8528743950ad9fb0c4a95a613c434e1f3afad6cc8fc329abd768",
+    "results/current/birds_bats/point_count_visits.csv": "fd3041334a614d8e9a503d935d86d0e82bc337217fbd8b94c1e430ac9e1d450d",
+    "results/current/birds_bats/method_summary.csv": "55b0c83d768bee4edbdd6b4cfe2c3f2bc4468b6e3aec216f29498615502b101b",
+    "results/current/birds_bats/zero_status_positive_quantities.csv": "1352a64a6432f34184d530137034b4d6b6199b4e7fcc4940f6259e003987e8ad",
+    "results/current/birds_bats/event_inventory.csv": "613082d32f9199c6772ee73349ecb0f9336e4b683fd77be2d17df66597e0a71a",
+    "results/current/birds_bats/occurrences.csv": "eb60796ee963d92a0102e6b23e2c0f85bc68d45d2da30b3aba2f8f7ad164d9a7",
+    "results/current/birds_bats/event_taxon_detection_cells.csv": "53aa32a4802b5ff92f2b3f47817c62aa95c8be9f54262ebf5e2402f572930219",
+    "results/current/birds_bats/repeated_label_cells.csv": "c9e98a8f292ec5b1012b2e5d4c58f5bcae9da770ef77cec8c2ff81ba61082e0b",
+    "results/current/insect/moth_reported_taxon_summary.csv": "8c55e45cd5ed1a0a307df4d985e2260388012ce764b596112b52d3df74f55fbe",
+    "results/current/insect/south_woodland_event_results.csv": "5f320f05afb866f97e30631b1f40bf7ded63a2a15994669b6b46ea0316c7604f",
+    "results/current/insect/provisional_bog_alias_rows.csv": "93cde34f9a9e058cac9783b326a8c515c6f6f93a8b18cf73c88ff3963e98f931",
+    "results/current/insect/events_without_observation_rows.csv": "cd9b9ee0cac6bd649bb9d738cafac57b01b1d6d1e013b8948addff07ae835e20",
+    "results/current/insect/moth_occurrences.csv": "113eb3df0c6d8f1285494179dd5371d4ed0b7d72447c7237c4be4aa44257598d",
+    "results/current/insect/moth_event_summary.csv": "061e8e137563a4e639523dc226e0123328083dc4ca7f6bfb483e5e934c50ad05",
+    "results/current/insect/events.csv": "1c6d5adf1a8bce6787fcec368d3ed46862766b9a837000cdad3b6334ee0ed86e",
+    "results/current/insect/bracken_summary.csv": "aebef4bf37a7c7099a21228e61e6497eec489f236e3231f812b2d1c6a38b75c3",
+    "results/current/insect/occurrences.csv": "a3c804984c487f927521e3e70d8ab37673754d12c868bd4f655e38217524ef3c",
+    "results/current/insect/habitat_sampling_inventory.csv": "ab5086026a3d15aef033637100d564f08d0628c542695b368196efebff84e961",
+    "results/current/insect/bracken_event_counts.csv": "edda95a85c5c20260d15857076b1f8d65c4f88cd4542e7391c7dea28d6cf694e",
+    "results/current/vegetation/sampling_events.csv": "749813d1759a7074982c74a81e098c2fc22d1dc5f62b0f1890431ae5b55cdbcd",
+    "results/current/vegetation/event_link_inventory.csv": "a3ca9329649f55229d62ef6ff97fba8adf42d436bde34a9cb4534608ac691c3c",
+    "results/current/vegetation/site_recording_summary.csv": "19569d9650dbc6fd836fa3261721de3e6ffee1af916e7d0922c82ed34217a0c2",
+    "results/current/vegetation/dafor_category_counts.csv": "043d15de173144e38c19aa52f8f0fc72373cdbe788a537f37164d59b6aeb5109",
+    "results/current/vegetation/reported_taxon_summary.csv": "b4f993d23b402d1024138405198c348ee6fb9fc38380ad113fe768994569d046",
+    "results/current/vegetation/habitat_recording_summary.csv": "28d993db542c3e9739f65162b4f71f7a8f261cc774a6e59da3c783dd595a9cc9",
+    "results/current/vegetation/rows_without_coordinates.csv": "3dc905ae35fcca272af20db54881fe639fbef24124670b317d6ba78811a029c0",
+    "results/current/vegetation/occurrences.csv": "f4eeaca6af463b91d08ea2308474b4c7107e2ee17641285c093b58bfb044ed50",
+    "results/current/bog/phase1_site_summary.csv": "e3ef29f65acd7ee2dec2b77a02895d7bd425af9302c1ae2a1a25ab46f15d13cc",
+    "results/current/bog/aquatic_occurrences.csv": "b4b3a98092fc7542a36c9be61d45a3b8cdc9131de49581b8dbadbca886b9ecb4",
+    "results/current/bog/events.csv": "211ba2f62a7f8715622b15083206b57183a5dc8aa4449eccb7b7ca8e802f5bb6",
+    "results/current/bog/aquatic_event_summary.csv": "08971d9338ee18b53f1f436755120667c1b09a564f38180c49c212cfb1adde8f",
+    "results/current/bog/phase1_vegetation_occurrences.csv": "03abd8935b6f98ee3323319fd335c0adb3470c06f51a664715e89c0d02c148fc",
+    "results/current/mammal/event_taxon_photo_summary.csv": "53e2d8f093040a828948efb4cf7890821342ebb92d4427a512ab896b85df6392",
+    "results/current/mammal/photo_occurrence_records.csv": "1d8ccba29379d98c7ee412ec41c5911eaea674fcb8834ab1b36a2e05bf654a5f",
+    "results/current/mammal/events.csv": "4aeee198e64e44df11ab55f1db1ffa61717640d0cc57f063cbb5105d0a4bc203",
+    "mapping/phase1_working/Arran_Phase1_Working.qgz": "0955c6cd43c2f5e177ad63c6242350376998b0be65299692e3ee8f1f91063f2b",
+    "mapping/report_candidates/Arran_Report_Candidates.qgz": "78bf05cd647e296010ec0bffa28a179da9d3f2ac39a2f221c3b60b7db75fa054",
+    "mapping/report_candidates/exports/C1_Habitat_Evidence.pdf": "1a2b27f50c213280fb47fc34065d4d079e112ba0021ad76c82fed2192e6b2b97",
+    "mapping/report_candidates/exports/C2_Management_Access.pdf": "a2bd4d1fab5456a7c00ae19740414fe6c83972766c36311dca8e3f8f856ab50c",
+    "report/references/snapshot_2026-11-26/access_pathways.csv": "5146dad481357917e0672b02bc16969c5528ba70937f80043c95d5a8e0dc28cc",
+    "report/references/snapshot_2026-11-26/plant_coverage_evidence.csv": "3a3ea81577527fca8e35fb4ac251aee5b0911dacf5973761dfaeec0db84306bf",
+    "report/references/snapshot_2026-11-26/evidence.csv": "0d37f7dbfbe691860931b9279dbda44a27066a6864c5627b0242bc32fd7cbc24",
+    "report/references/snapshot_2026-11-26/Arran_References.bib": "744820f7061843cded855b3667753cfaec06f14e5f00b645021997c052bbfec4",
+    "report/references/snapshot_2026-11-26/Arran_Site_Strategy_Matrix.csv": "1da0d3ece30fa930200f296f4db56f5139d6bf8e8f8fbb27beac352102f66b18",
+    "report/references/snapshot_2026-11-26/decision_sheet.csv": "8b5a80c6de34c3d3c406717dfa198d8e018d63eee8487e09e4e065368e9e6d19",
+    "report/references/snapshot_2026-11-26/Arran_References.ris": "b1440ec8126e71e525b7e8dbc742a6004fb1a38bb709f7824b73607bc35791d7",
+    "report/references/snapshot_2026-11-26/Arran_Claim_Citation_Matrix.csv": "3c7ecae42671a657f030b14be77085c9104d30477d54156c4ec16b0594de3a0b",
+    "report/references/snapshot_2026-11-26/SNAPSHOT.json": "bac5a7b538dacf9d840d4765e34aec77dad0be6cf75cb27796b5d762a6239937",
+    "results/report_preparation/site_strategy_source_links_2026-11-27.csv": "0af108952829c080dd0e84c5931cfe7795f81ec51c830933b8e1919088016329",
+    "results/report_preparation/handoff_2026-11-27.md": "bdb1db2cfd0a491cc799d195bf830bdfea086b48c93e89f7f803018093480aac",
+    "results/report_preparation/site_strategy_factbase_2026-11-27.csv": "35b8ea354fb9af5eaa08d27ba8dfee0a41c1e9050f76371f3cf3abe7ad4fad5d",
+    "results/report_preparation/animal_source_links_2026-11-27.csv": "c93dd9bfa17ee08e324a124182eaddc3a3dbc0596c05499dc39fd28c3aeb3a2e",
+    "results/report_preparation/animal_method_facts_2026-11-27.csv": "67406d0b8b00c427b7c6f18162e88536f0e21bbe48fd647a790ad36d80ab27d2",
+    "results/report_preparation/source_location_boundary_checks_2026-11-27.csv": "581cc9cfa52bcf7b1257836d3726cf7f17f52540d2434494e68feb7e2dd07bad",
+    "results/report_preparation/animal_evidence_register_2026-11-27.csv": "83757497075ce0a4580f05b3ebce8b84b5fced739bea2d0d3cd26718d54707fb",
+    "results/report_preparation/checks_2026-11-27.json": "1a2980b7f20ea13c172fff4184988dbaf3e303a53a6f99aa64ac38ed5511e6c4",
+    "results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf": "2a9be0bc2ecd7ed7e24606cea2ca5d1404248bbb752db55cf48fa5f17753cb82",
+    "results/report_preparation/figure_evidence_crosswalk_2026-11-27.csv": "91dbfced27d2735dbe8983b9c294ae7c0241ba7b7d87d8d6fa01d01e8a0cc4c4",
+    "mapping/report_candidates/core_numbers_and_sources.csv": "95650fdc54bdad5ff3f152a5a9efd3609e725e59c60a6a8c1b756857f4ab2f5b",
+    "mapping/vegetation/data/arran_vegetation.gpkg": "d8a1b0617cf0917e47535973ee4c0f4554ab91d315f09cc3fde9ca089749cb29",
+    "mapping/phase1_working/data/phase1_working.gpkg": "4b8c09ef090b109d043a0610d14478ad5c517b7b5af7112268fcfd77510d9dfe",
+    "mapping/management_and_coverage/data/management_and_coverage.gpkg": "b6b20f50d96f39e70297529ff2e60d3e727d8a0f60ad4b696d213a0f3b6418d1"
+  },
+  "publication_gate": {
+    "satisfied": false,
+    "reason": "L27A explicitly delivers a content checkpoint; its manifest says D27A_final_publish_dependency_satisfied=false. No new complete aligned ZIP/version/hash or rendered aligned outline PDF is delivered.",
+    "required": "Actual aligned package delivery in L27A receipt, exact Library version and ZIP SHA256, matching updated XLSX/outline/review/bibliography files.",
+    "not_performed": [
+      "Final snapshot_2026-11-27 activation",
+      "Joint review PDF generation",
+      "Current GitHub entry switch",
+      "Execution package replacement"
+    ]
+  },
+  "ready_file_mapping": {
+    "mechanism_counterevidence_2026-11-27.csv": "mechanism_response_matrix_2026-11-27.csv",
+    "scenario_receptor_impacts_2026-11-27.csv": "site_receptor_impact_matrix_2026-11-27.csv",
+    "focal_animal_roles_2026-11-27.csv": "focal_animal_ecology_status_2026-11-27.csv",
+    "working_outline_2026-11-27_ZH.md": "outline_selected_2026-11-27_ZH.md",
+    "recommendation_brief_2026-11-27_ZH.md": "recommendation_brief_2026-11-27_ZH.md"
+  },
+  "joint_review_plan": [
+    {
+      "page": 1,
+      "source": "mapping/report_candidates/exports/C1_Habitat_Evidence.pdf",
+      "size": "Preserve original page dimensions"
+    },
+    {
+      "page": 2,
+      "source": "mapping/report_candidates/exports/C2_Management_Access.pdf",
+      "size": "Preserve original page dimensions"
+    },
+    {
+      "page": 3,
+      "source": "results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf",
+      "size": "Preserve original A4"
+    },
+    {
+      "page": 4,
+      "source": "Aligned L27A recommendation/18-row matrix",
+      "size": "Readable six-scenario summary; genuine embedded TNR; no dense18-row table or report prose"
+    }
+  ],
+  "navigation_plan": "Single report/references/snapshot_2026-11-27/ current entry after gate passes; preserve 26-Nov snapshot and mark old outline historical.",
+  "formal_report_body_written": false,
+  "maps_or_biological_results_changed": false
+}

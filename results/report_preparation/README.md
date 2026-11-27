@@ -1,5 +1,10 @@
 # Focal animal and scenario facts | 27 November 2026
 
+**Latest D27A preparation:** [L27A text-checkpoint staging and directed checks](L27A_staging_2026-11-27/README.md).
+The new aligned text has been read and checked. Final snapshot/joint-PDF/package
+publication remains dependent on the complete aligned L27A ZIP explicitly
+required by the current dispatch; the older v6 is not promoted as aligned.
+
 Dispatch: `ARRAN-DISPATCH-2026-11-27-EVIDENCE-TO-DECISION`.
 Main input baseline: `0694eb5d952fe156e74fa96885dffcc8448000db`.
 This is a source-linked preparation package. Ecological significance, impact
