@@ -1,0 +1,73 @@
+{
+  "dispatch_key": "ARRAN-DISPATCH-2026-11-27-EVIDENCE-TO-DECISION",
+  "baseline_main": "0694eb5d952fe156e74fa96885dffcc8448000db",
+  "external_source_refresh": false,
+  "source_label_reidentification": false,
+  "animal_register_entries": 8,
+  "animal_source_links": 34,
+  "site_strategy_rows": 6,
+  "site_strategy_source_links": 256,
+  "source_ids_verified_against_raw": true,
+  "meadow_pipit_positive_visits": 5,
+  "meadow_pipit_stations": 4,
+  "golden_eagle_manual_site": "North N3; source64",
+  "eagle_incidental_note": "South S23/TN27; source89; 13Sep",
+  "squirrel_photo_references": 3,
+  "squirrel_camera_date_events": 2,
+  "camera1_outside_both_plots": true,
+  "original_index_rows_preserved": 20,
+  "appended_index_rows": 8,
+  "pdf_pages": 1,
+  "pdf_minimum_font_pt": 9.5,
+  "page_mm": [
+    210,
+    297
+  ],
+  "font_identity": [
+    {
+      "postscript_name": "TimesNewRomanPSMT",
+      "sha256": "4e98adeff8ccc8ef4e3ece8d4547e288ff85fdc9c7ca711a4599c234874bbe86"
+    },
+    {
+      "postscript_name": "TimesNewRomanPS-BoldMT",
+      "sha256": "4357b63cef20c01661a53c5dae70ffd20cb4765503aaed6d38b17a57c5a90bff"
+    }
+  ],
+  "pdf_text_fonts": [
+    "/AAAAAA+TimesNewRomanPS-BoldMT",
+    "/AAAAAA+TimesNewRomanPSMT"
+  ],
+  "protected_hashes_unchanged": {
+    "data/raw/mammals.xlsx": "7184a4d5044e8e8ef8c39d6cae498a3324d539705b2f3a363b06acd450adb3d4",
+    "data/raw/insects.xlsx": "c7677882704f1c75cd6d95f7360c6ae25640d7c318a032e5bc26a4870fd900fd",
+    "data/raw/insect_habitats.xlsx": "e51b730290b7e938540b6ec052b5377ccaa4a6873ac67f59fa1aa766c09efc1f",
+    "data/raw/bog.xlsx": "6c0d892c1218971f359be288cbf4ce5c614832ed92cfccf521727286e11d3ae9",
+    "data/raw/birds_bats.xlsx": "8c1644cf855ad6abe7d28c1c286cfda352df36089d083966ce6810d46e086b21",
+    "data/raw/vegetation.xlsx": "3ff8c0726c530d5c32198ae52731edee5ae57c4735bdcf24562e0ade8c232c8d",
+    "mapping/phase1_working/Arran_Phase1_Working.qgz": "0955c6cd43c2f5e177ad63c6242350376998b0be65299692e3ee8f1f91063f2b",
+    "mapping/report_candidates/Arran_Report_Candidates.qgz": "78bf05cd647e296010ec0bffa28a179da9d3f2ac39a2f221c3b60b7db75fa054",
+    "mapping/report_candidates/exports/C1_Habitat_Evidence.pdf": "1a2b27f50c213280fb47fc34065d4d079e112ba0021ad76c82fed2192e6b2b97",
+    "mapping/report_candidates/exports/C2_Management_Access.pdf": "a2bd4d1fab5456a7c00ae19740414fe6c83972766c36311dca8e3f8f856ab50c",
+    "mapping/vegetation/data/arran_vegetation.gpkg": "d8a1b0617cf0917e47535973ee4c0f4554ab91d315f09cc3fde9ca089749cb29",
+    "mapping/phase1_working/data/phase1_working.gpkg": "4b8c09ef090b109d043a0610d14478ad5c517b7b5af7112268fcfd77510d9dfe",
+    "mapping/management_and_coverage/data/management_and_coverage.gpkg": "b6b20f50d96f39e70297529ff2e60d3e727d8a0f60ad4b696d213a0f3b6418d1"
+  },
+  "source_hashes": {
+    "results/current/birds_bats/occurrences.csv": "eb60796ee963d92a0102e6b23e2c0f85bc68d45d2da30b3aba2f8f7ad164d9a7",
+    "results/current/birds_bats/event_inventory.csv": "613082d32f9199c6772ee73349ecb0f9336e4b683fd77be2d17df66597e0a71a",
+    "results/current/mammal/photo_occurrence_records.csv": "1d8ccba29379d98c7ee412ec41c5911eaea674fcb8834ab1b36a2e05bf654a5f",
+    "results/current/mammal/events.csv": "4aeee198e64e44df11ab55f1db1ffa61717640d0cc57f063cbb5105d0a4bc203",
+    "mapping/vegetation/tables/vegetation_occurrences_prepared.csv": "9f98955a1818abc1cb84153453686f720f984f58db4fd5a8eef4f63224687959",
+    "mapping/phase1_working/tables/target_note_index.csv": "a00993b52836d36e8539ac159b3da41df830b08e7affec92e5feab01a1a04f08",
+    "mapping/vegetation/tables/vegetation_positions_spatial_checked.csv": "d1abd076c8ab013cfa09a97c9fcad80f8192fea308fd771b6118a5642d1e237d",
+    "report/references/snapshot_2026-11-26/Arran_Site_Strategy_Matrix.csv": "1da0d3ece30fa930200f296f4db56f5139d6bf8e8f8fbb27beac352102f66b18",
+    "mapping/management_and_coverage/tables/survey_event_location_inventory.csv": "c58db6dc06bb4afa5d2f196c5fd53eea4da14935401fe2d3c8c6e9dac42b7c7e",
+    "mapping/management_and_coverage/tables/route_plot_relationships.csv": "a18c966efa4fe1f221630feec99bc4e4cfc7c7d46964c796f6c8a3739a525a64",
+    "data/raw_snapshots/bird_bat_online_2026-11-26/Associated_Occurrences.tsv": "017180871b6134d011b93780230a6596ece9ffb207ffa26f7a6155d034e0924c",
+    "data/raw_snapshots/bird_bat_online_2026-11-26/Sampling_Events.tsv": "83b79fa65ab7bf4014f835336a78bee1752710f4a23cdb2f3f4d7c59b54d894d"
+  },
+  "maps_reexported": false,
+  "map_review": "C1/C2 existing selection and simplification explicit; crosswalk to detailed atlases; no actual map error found",
+  "independent_animal_counts": "Unknown",
+  "ecological_ranking": "Not performed"
+}

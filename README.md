@@ -12,8 +12,9 @@ for review, not frozen submission figures.
 | What you need | Entry point |
 | --- | --- |
 | Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
+| 27-Nov focal animals and six scenario fact rows | [One-page animal review](results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf) / [source-linked package](results/report_preparation/README.md) |
 | Three-page, actual-size candidate preview | [Open PDF](mapping/report_candidates/exports/Arran_Candidate_Figures_Actual_Size.pdf) |
-| Candidate figures and 20-number source index | [Read the guide](mapping/report_candidates/README_ZH.md) |
+| Candidate figures and source-number index (20 baseline + 8 focal entries) | [Read the guide](mapping/report_candidates/README_ZH.md) |
 | Chinese argument outline and readiness review | [Open outline](report/preparation/outline_2026-11-26_ZH.md) |
 | References, claims and six conditional actions | [Evidence library](report/references/README.md) |
 | Current biological results and interpretation | [Read results](results/current/README.md) |
@@ -63,7 +64,7 @@ November** at documented ranges; they are not full replacement XLSX downloads.
 Raw identifiers, missing values, corrections and source rows remain traceable.
 South woodland W1-W10 results are present, including explicit W6 absence/zero.
 
-See [20 numbers with units and denominators](mapping/report_candidates/core_numbers_and_sources.csv),
+See [28 source-number entries with units and denominators](mapping/report_candidates/core_numbers_and_sources.csv),
 [source manifest](metadata/sources.csv), [field dictionary](metadata/field_dictionary.csv)
 and [current results](results/current/README.md). Counts from different methods
 must not be added into a single biological sample size or used to rank plots.

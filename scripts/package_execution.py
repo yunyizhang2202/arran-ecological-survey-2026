@@ -13,7 +13,9 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
-parser.add_argument('--date',default='2026-11-26',help='Execution delivery date, not the field-survey or raw-workbook date')
+parser.add_argument('--date',default='2026-11-27',help='Execution delivery date, not the field-survey or raw-workbook date')
+parser.add_argument('--base-commit',default='0694eb5d952fe156e74fa96885dffcc8448000db')
+parser.add_argument('--dispatch-key',default='ARRAN-DISPATCH-2026-11-27-EVIDENCE-TO-DECISION')
 parser.add_argument('--out', type=Path)
 args = parser.parse_args()
 if args.out is None:args.out=ROOT.parent/f'Arran_Execution_Pack_{args.date}.zip'
@@ -26,15 +28,16 @@ for asset in assets:
     paths.append(asset['path'])
 paths = sorted(set(paths))
 prefix = f'Arran_Execution_{args.date}/'
-manifest = {'base_commit': '5c7e06048225e7dbfa0ea4972a531862744b7fd7',
+manifest = {'base_commit': args.base_commit,
             'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT).decode().strip(),
             'execution_date':args.date,
-            'dispatch_key':'ARRAN-DISPATCH-FINAL-2026-11-26',
+            'dispatch_key':args.dispatch_key,
             'bird_bat_coordinate_package_version':1,
             'afternoon_vegetation_field_evidence':'Original GeoPDF and nine rasters; 14 schematic features; two existing maps updated; field precision unknown',
-            'evening_readiness':'Two compact core figure candidates, one optional descriptive plot, three-page actual-size preview and 20-row number/unit/source index; no report body',
+            'evening_readiness':'Two compact core figure candidates, one optional descriptive plot and three-page actual-size preview; no report body',
+            'decision_facts':'27-Nov: eight focal entries, 34 animal source links, six main scenario fact rows, one-page embedded-TNR PDF; original 20 index entries plus eight focal entries. No new external source refresh.',
             'local_sqlite_byte_differences':'Three unchanged logical GPKGs may retain local SQLite header/cache bytes; per-file hashes describe the actual packaged bytes.',
-            'source_branch':'codex/arran-data-maps-20261125',
+            'source_branch':subprocess.check_output(['git','branch','--show-current'],cwd=ROOT).decode().strip(),
             'contents': 'Current source data, analysis outputs, scripts and complete offline QGIS assets',
             'files': []}
 with zipfile.ZipFile(args.out, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
@@ -51,7 +54,9 @@ with zipfile.ZipFile(args.out, 'w', compression=zipfile.ZIP_DEFLATED, compressle
                      'Maps and their dated structural references: mapping/phase1_working/exports/.\n'
                      'New management/access and nine-method survey maps: mapping/management_and_coverage/exports/.\n'
                      'Descriptive evidence PDF: results/report_evidence/.\n'
-                     f'Chinese execution handoff: results/verification/execution_handoff_{args.date}.md.\n'
+                     'Current deliverables navigation: docs/DELIVERABLES.md.\n'
+                     '27-Nov focal animal/scenario facts and Chinese handoff: results/report_preparation/.\n'
+                     'Earlier 26-Nov execution handoff: results/verification/execution_handoff_2026-11-26.md.\n'
                      'Insect and bird/bat analyses use online values read 26 November; original 24-Nov XLSX files remain unchanged.\n'
                      'Final dispatch: 18 accepted bird/bat address locations join 65 events; NA states are three recording-data unavailable and two prior entry omissions.\n'
                      'Online extraction is not a full XLSX download. Dates, ranges, row/cell comparisons and hashes are documented.\n'

@@ -1,19 +1,21 @@
 # 成果导航 / Deliverables
 
-更新于2026-11-26。当前仅完成准备、提纲与候选图；没有正式正文、最终选址或已证明的干预成效。
+更新于2026-11-27。当前完成证据准备、提纲与候选图；没有正式正文、最终选址或已证明的干预成效。
 
 ## 建议阅读顺序
 
 1. [三页实际尺寸候选图](../mapping/report_candidates/exports/Arran_Candidate_Figures_Actual_Size.pdf)：先看C1生境证据、C2管理/通行，再决定可选C3蕨地描述图是否必要。
 2. [中文论证提纲](../report/preparation/outline_2026-11-26_ZH.md)：每节要回答什么、证据在哪里、哪些判断尚不能推出。
 3. [六项条件性行动](../report/references/snapshot_2026-11-26/decision_sheet.csv)：不是最终恢复处方。
-4. [20条数字与来源](../mapping/report_candidates/core_numbers_and_sources.csv)：用来核对单位、分母和来源，不混合不同调查方法。
+4. [28条数字与来源](../mapping/report_candidates/core_numbers_and_sources.csv)：保留原20条，新增8条焦点动物条目；核对单位、分母和来源。
+5. [27日动物与六情景事实包](../results/report_preparation/README.md)：一页英文事实表、8条焦点登记、34条动物源链接、六主情景及植物源行；Camera1在两地块外的限制明确保留。
 
 ## 全部成果类别
 
 | 类别 | 现有成果 | 入口 |
 | --- | --- | --- |
 | 正文候选图 | 2组核心地图、1张可选统计图；真实Times New Roman；170 mm图宽预览 | [候选图说明](../mapping/report_candidates/README_ZH.md) |
+| 27日决定性动物/方案事实 | 8焦点条目、34动物源链接、6主情景事实、256情景—植物源行链接；不替代生态评价 | [一页英文PDF](../results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf) / [事实包](../results/report_preparation/README.md) |
 | 生境与影像 | 正式两地块边界、7暂定内部单元、target notes、季节/高分辨率影像对照 | [生境工程说明](../mapping/phase1_working/README.md) |
 | 管理与通行 | 56条管理线索/41源位置；官方路线与现场入口、溪流/不可达草图区分 | [管理图集](../mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf) |
 | 调查位置 | 植物、昆虫、蛾灯、鸟定点、声学、相机、pond-dip、kick、bog植物9类地图 | [九方法图集](../mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf) |

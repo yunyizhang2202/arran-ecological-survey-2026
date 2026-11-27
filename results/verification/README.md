@@ -11,8 +11,9 @@ effect. It is not assessment submission text.
 | Coordinate/NA integration | 65 defined events to 18 addresses; three outside positions retained; NA three-plus-two; orphan not assigned | [Integration checks](dispatch_final_integration_2026-11-26.json) |
 | Afternoon vegetation map | New GeoPDF provenance/registration, point-number conflicts, retained formal KML/seven units and affected PDF exports | [Afternoon checks](vegetation_afternoon_checks_2026-11-26.json) |
 | Evening candidates | 170 mm preview, same paired scale, genuine embedded TNR, 20 source-number controls and project relocation | [Candidate checks](../../mapping/report_candidates/readiness_checks.json) |
+| 27-Nov focal facts | Eight entries, 34 raw-source links, six main scenarios, read-only boundary checks and one-page embedded-TNR PDF; no biological rerun | [Focal checks](../report_preparation/checks_2026-11-27.json), [handoff](../report_preparation/handoff_2026-11-27.md) |
 
-Read the [latest execution handoff](execution_handoff_2026-11-26.md) and
+Read the [27-Nov facts handoff](../report_preparation/handoff_2026-11-27.md), [26-Nov execution handoff](execution_handoff_2026-11-26.md) and
 [deliverables guide](../../docs/DELIVERABLES.md) for the reviewed outputs.
 The later integration/presentation stages used targeted checks; they did not
 rerun unaffected full biological analyses.
