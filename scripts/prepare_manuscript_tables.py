@@ -161,5 +161,9 @@ F1/F2是稿件编号与现成C1/C2的对应，不创建新地图或更改图上�
 
 South S12/S13仅是局部小试暂定优先，未授予整坡首选；Camera1界外、Camera2误差未知、N13功能联系未证和鸟站非鸟位置维持。表中不写派单、版本或hash；本清单承担来源/取舍的工作索引。
 '''
-(OUT/'figure_table_manifest.md').write_text(manifest)
+manifest_path=OUT/'figure_table_manifest.md'
+marker='\n## L28骨架单次接入与本端对齐\n'
+existing=manifest_path.read_text()if manifest_path.exists()else''
+if marker in existing:manifest+=marker+existing.split(marker,1)[1]
+manifest_path.write_text(manifest)
 print(json.dumps({'T1_rows':len(t1),'T2_rows':len(t2),'fonts':fonts,'files':[p.name for p in OUT.iterdir()]},indent=2))

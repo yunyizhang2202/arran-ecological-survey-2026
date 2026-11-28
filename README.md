@@ -13,11 +13,12 @@ report body has not been started; figures remain review candidates.
 | --- | --- |
 | Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
 | Manuscript figures, editable tables and English captions | [Current selection](report/manuscript_setup/figure_table_manifest.md) |
+| Current manuscript writing plan: 15 sections, 7,430-word budget | [Chinese writing plan](report/manuscript_setup/writing_plan_2026-11-28_ZH.md) |
 | Current joint review and aligned references | [Four-page PDF](report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf) / [current entry](report/references/README.md) |
 | 27-Nov focal animals and six scenario fact rows | [One-page animal review](results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf) / [source-linked package](results/report_preparation/README.md) |
 | Earlier candidate preview, including optional C3 | [Historical preview](mapping/report_candidates/exports/Arran_Candidate_Figures_Actual_Size.pdf) |
 | Candidate figures and source-number index (20 baseline + 8 focal entries) | [Read the guide](mapping/report_candidates/README_ZH.md) |
-| Current two-page Chinese working outline | [PDF](report/references/snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf) / [editable text](report/references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md) |
+| Earlier two-page Chinese working outline, retained in the 27-Nov snapshot | [PDF](report/references/snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf) / [editable text](report/references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md) |
 | References, claims and six conditional actions | [Evidence library](report/references/README.md) |
 | Current biological results and interpretation | [Read results](results/current/README.md) |
 | Five-page descriptive evidence review | [Open PDF](results/report_evidence/Arran_Descriptive_Evidence_2026-11-26.pdf) |
