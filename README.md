@@ -3,15 +3,16 @@
 Survey data, descriptive analyses, QGIS maps and report-preparation evidence for
 the two candidate rewilding plots near Lochranza, Isle of Arran.
 
-**Current stage: MANUSCRIPT-SETUP.** The existing evidence and conditional
-recommendations now have a manuscript figure/table selection. The formal
-report body has not been started; figures remain review candidates.
+**Current stage: METHODS-RESULTS-SUPPORT.** Section-linked facts and sources
+support the author's own Methods/Results writing. The formal report body has
+not been started; existing figures and tables remain review candidates.
 
 ## Start here
 
 | What you need | Entry point |
 | --- | --- |
 | Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
+| Current Methods/Results facts, source locators and acoustic update scope | [Author writing support](report/writing_support/README.md) |
 | Manuscript figures, editable tables and English captions | [Current selection](report/manuscript_setup/figure_table_manifest.md) |
 | Current manuscript writing plan: 15 sections, 7,430-word budget | [Chinese writing plan](report/manuscript_setup/writing_plan_2026-11-28_ZH.md) |
 | Current joint review and aligned references | [Four-page PDF](report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf) / [current entry](report/references/README.md) |
