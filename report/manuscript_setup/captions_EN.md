@@ -1,0 +1,13 @@
+# Figure and table captions
+
+Figure 1. Habitat evidence for the two study plots near Lochranza, Arran. Solid outlines are the supplied KML plot boundaries. Seven internal units are provisional interpretations with low boundary confidence; mixed and unresolved units have no inferred dominant habitat code. Selected vegetation positions and Bog Phase 1 sites support local habitat interpretation, not the full polygon extent or survey completeness. Unfilled ground is undelineated. Both panels use 1:20,000. The background is Sentinel-2 imagery from 11 September 2026; interpretation also uses dated 2023 and 2025 references. Contains modified Copernicus Sentinel data.
+
+Figure 2. Management evidence and field access in the two study plots. Solid outlines are the supplied plot boundaries. Evidence points mark source record positions, not intervention areas or a ranking of pressure severity. Adopted core routes are from North Ayrshire Council; AR13 is a road. Triangles A1/A2 mark group-reported field entry, not public access rights or visitor intensity. Stream and access-constraint sketches are schematic, with unquantified field precision. Source coordinates and reported slope labels are retained, including disagreements. Both panels use 1:20,000 with a Sentinel-2 background from 11 September 2026. Route data: North Ayrshire Council/Ordnance Survey; field sketches: Vegetation Group; background contains modified Copernicus Sentinel data.
+
+Table 1. Survey methods and recording units.
+
+Effective effort is unknown or unverified for these methods; nominal protocols are not validated completed effort. Recording units differ and must not be pooled or used to infer comparable detection rates, density, occupancy or species richness. Automatic labels have not been independently re-identified. Camera1 source coordinates lie outside both plots; Camera2 is nominally near the North boundary with unknown field error; Camera3 remains unresolved. Bird stations locate observers, not birds.
+
+Table 2. Alternatives and receptor tradeoffs.
+
+Benefits and costs are conditional projections, not measured treatment effects or an assigned significance grade. South S12/S13 is a local trial entry point, not a whole-plot winner; whole-plot preference remains unresolved. One comparable, compatible in-plot regeneration opportunity at each site could reverse trial priority. Surrounding camera records do not establish in-plot use, but being outside a boundary does not rule out an effect pathway. Source codes link the rows to target notes and the full receptor matrix; O, W and H denote open, woody and wet/ground receptors.
