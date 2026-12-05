@@ -1,0 +1,72 @@
+{
+  "id": "b243da0bc2164849b80f9c8b347edd18",
+  "owner": "SNH_Maps",
+  "ownerId": "caf7e407ec9a54d8f546eae9dcf63fe6",
+  "orgId": "LM9GyVFsughzHdbO",
+  "created": 1676899196000,
+  "modified": 1795715827000,
+  "guid": null,
+  "name": "Sites_of_Special_Scientific_Interest",
+  "title": "Sites of Special Scientific Interest",
+  "type": "Feature Service",
+  "typeKeywords": [
+    "ArcGIS API for JavaScript",
+    "ArcGIS Server",
+    "Data",
+    "Feature Access",
+    "Feature Service",
+    "Metadata",
+    "Service",
+    "Singlelayer",
+    "Hosted Service"
+  ],
+  "description": "<div style='text-align:Left;'><div><div><p><span>Sites of Special Scientific Interest (SSSI) are those areas of land and water (to the seaward limits of local authority areas or MLWS) that Scottish Natural Heritage (SNH) considers to best represent our natural heritage - its diversity of plants, animals and habitats, rocks and landforms, or a combinations of such natural features. They are the essential building blocks of Scotland's protected areas for nature conservation. Many are also designated as Natura sites (Special Protection Areas or Special Areas of Conservation).<\/span><span /><span>The national network of SSSIs in Scotland forms part of the wider GB series. <\/span><\/p><p><span>SNH designates SSSIs under the Nature Conservation (Scotland) Act 2004. SSSIs are protected by law. It is an offence for any person to intentionally or recklessly damage the protected natural features of an SSSI. SSSIs were first designated under the National Parks and Access to the Countryside Act 1949. The majority of these were later re-notified under the Wildlife and Countryside Act 1981. All 1981 Act SSSI designations are carried forward, and all new SSSI designations are now made, under the Nature Conservation (Scotland) Act 2004.<\/span><\/p><\/div><\/div><\/div>",
+  "tags": ["Nature conservation"],
+  "snippet": "Sites of Special Scientific Interest (SSSI) are those areas of land and water (to the seaward limits of local authority areas or MLWS) that Scottish Natural Heritage (SNH) considers to best represent our natural heritage - its diversity of plants, animals and habitats, rocks and landforms, or a combinations of such natural features. They are the essential building blocks of Scotland's protected areas for nature conservation.",
+  "thumbnail": "thumbnail/thumbnail1795715825485.png",
+  "documentation": null,
+  "extent": [
+    [
+      -14.641315041456728,
+      54.19091805562916
+    ],
+    [
+      -0.7552281937689928,
+      60.86618693306489
+    ]
+  ],
+  "categories": ["/Categories/Protected sites"],
+  "spatialReference": "27700",
+  "accessInformation": "© SNH , Contains Ordnance Survey data © Crown copyright and database right (2023)",
+  "classification": null,
+  "licenseInfo": "<p>Available under the Open Government Licence <a href='https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/' target='_blank' rel='nofollow ugc noopener noreferrer'>https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/<\/a><\/p>\n<p>© NatureScot, Contains Ordnance Survey data © Crown copyright and database right (2023)<\/p>",
+  "culture": "en-gb",
+  "properties": {
+    "indexJobId": "",
+    "indexJobUrl": "",
+    "downloads": {"hosted": false}
+  },
+  "advancedSettings": null,
+  "url": "https://services1.arcgis.com/LM9GyVFsughzHdbO/arcgis/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer",
+  "proxyFilter": null,
+  "access": "public",
+  "size": 85696512,
+  "subInfo": 0,
+  "appCategories": [],
+  "industries": [],
+  "languages": [],
+  "largeThumbnail": null,
+  "banner": null,
+  "screenshots": [],
+  "listed": false,
+  "commentsEnabled": true,
+  "numComments": 0,
+  "numRatings": 0,
+  "avgRating": 0,
+  "numViews": 344469,
+  "scoreCompleteness": 83,
+  "groupDesignations": null,
+  "apiToken1ExpirationDate": -1,
+  "apiToken2ExpirationDate": -1,
+  "lastViewed": 1796504400000
+}

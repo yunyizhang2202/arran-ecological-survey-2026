@@ -1,0 +1,5 @@
+plot,plot_kml_name,plot_area_ha,designation,designation_name,pa_code,source_parts,intersection_area_ha,plot_overlap_percent,minimum_boundary_distance_m,calculation_crs,area_method,all_input_geometries_valid,geometry_repair
+North,northern plot,74.96602649001852,SPA,Arran Moors,8614,13,0.0,0.0,3841.8051491171605,EPSG:27700,planar; m2 / 10000,True,False
+South,southern plot,69.68049013719596,SPA,Arran Moors,8614,13,0.0,0.0,3836.4264977796333,EPSG:27700,planar; m2 / 10000,True,False
+North,northern plot,74.96602649001852,SSSI,Arran Northern Mountains,90,1,0.0,0.0,211.72022563315545,EPSG:27700,planar; m2 / 10000,True,False
+South,southern plot,69.68049013719596,SSSI,Arran Northern Mountains,90,1,63.93363637207076,91.75256409102454,0.0,EPSG:27700,planar; m2 / 10000,True,False

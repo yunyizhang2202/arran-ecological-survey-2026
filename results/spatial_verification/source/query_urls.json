@@ -1,0 +1,8 @@
+{
+  "sssi_arran_northern_mountains_27700.geojson": "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer/0/query?where=PA_CODE+%3D+90&outFields=%2A&returnGeometry=true&outSR=27700&f=geojson",
+  "sssi_arran_northern_mountains_count.json": "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer/0/query?where=PA_CODE+%3D+90&returnCountOnly=true&f=json",
+  "sssi_item_metadata.json": "https://www.arcgis.com/sharing/rest/content/items/b243da0bc2164849b80f9c8b347edd18?f=pjson",
+  "spa_layer_metadata.json": "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Special_Protection_Areas/FeatureServer/0?f=pjson",
+  "spa_arran_moors_27700.geojson": "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Special_Protection_Areas/FeatureServer/0/query?where=PA_CODE+%3D+8614&outFields=%2A&returnGeometry=true&outSR=27700&f=geojson",
+  "spa_arran_moors_count.json": "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Special_Protection_Areas/FeatureServer/0/query?where=PA_CODE+%3D+8614&returnCountOnly=true&f=json"
+}

@@ -1,0 +1,98 @@
+{
+  "check_date": "2026-12-05",
+  "input_commit": "b65ab6146228137d6683332008365d4749fa0d57",
+  "course_kml": "mapping/vegetation/source/proposed_sites.kml",
+  "plot_source_crs": "EPSG:4326",
+  "calculation_crs": "EPSG:27700",
+  "area_algorithm": "Cartesian polygon intersection and planar area; square metres divided by 10000",
+  "datum_operation": "Inverse OSGB36 to WGS84 (6); stated 2 m operation accuracy, not survey accuracy",
+  "proj_pipeline": "+proj=pipeline +step +proj=unitconvert +xy_in=deg +xy_out=rad +step +proj=push +v_3 +step +proj=cart +ellps=WGS84 +step +inv +proj=helmert +x=446.448 +y=-125.157 +z=542.06 +rx=0.15 +ry=0.247 +rz=0.842 +s=-20.489 +convention=position_vector +step +inv +proj=cart +ellps=airy +step +proj=pop +v_3 +step +proj=tmerc +lat_0=49 +lon_0=-2 +k=0.9996012717 +x_0=400000 +y_0=-100000 +ellps=airy",
+  "geometry_processing": "All input geometries valid; no repair, simplification, buffering or snapping; dissolve matching site parts before intersection",
+  "query_filters": {
+    "SSSI": "PA_CODE = 90; verify NAME and STATUS=Current",
+    "SPA": "PA_CODE = 8614; verify NAME and STATUS=Current"
+  },
+  "qgis_version": "3.40.6-Bratislava",
+  "gdal_version": "3100300",
+  "pyproj_version": "3.7.1",
+  "independent_crosscheck": "Original KML parsed with ElementTree; explicit pyproj pipeline; OGR/GEOS unions/intersections; agreement within 0.01 m2",
+  "crosscheck_results": [
+    {
+      "plot": "South",
+      "designation": "SSSI",
+      "plot_area_difference_m2": -7.82310962677002e-08,
+      "intersection_area_difference_m2": 1.6530975699424744e-08
+    },
+    {
+      "plot": "North",
+      "designation": "SSSI",
+      "plot_area_difference_m2": 8.009374141693115e-08,
+      "intersection_area_difference_m2": 0.0
+    },
+    {
+      "plot": "South",
+      "designation": "SPA",
+      "plot_area_difference_m2": -7.82310962677002e-08,
+      "intersection_area_difference_m2": 0.0
+    },
+    {
+      "plot": "North",
+      "designation": "SPA",
+      "plot_area_difference_m2": 8.009374141693115e-08,
+      "intersection_area_difference_m2": 0.0
+    }
+  ],
+  "files": {
+    "mapping/vegetation/source/proposed_sites.kml": {
+      "bytes": 4498,
+      "sha256": "eab71b8c0e2ed235fdd3c798abdd6d658449be2f3f2dde692e56fc502cdc1ef1"
+    },
+    "results/spatial_verification/source/query_urls.json": {
+      "bytes": 1184,
+      "sha256": "43d5f43aa3d81c73af7874cb2374b2839b43b669f85d759753b6ae9224a82366"
+    },
+    "results/spatial_verification/source/spa_arran_moors_27700.geojson": {
+      "bytes": 367666,
+      "sha256": "4fe8c9b33b84cf3f4d66553a003ba8a79ff055322c1aa4a1e7d1dc39c90c3f7a"
+    },
+    "results/spatial_verification/source/spa_arran_moors_count.json": {
+      "bytes": 14,
+      "sha256": "8d4bbb6621d4e37471088e54cb87cee94587aacf9f041a9fb26c951bd1305575"
+    },
+    "results/spatial_verification/source/spa_layer_metadata.json": {
+      "bytes": 14157,
+      "sha256": "8a92230fc29a774ebb8846eebe823f9002a7f51ba18f1d03e40f37954cbdeb30"
+    },
+    "results/spatial_verification/source/sssi_arran_northern_mountains_27700.geojson": {
+      "bytes": 149927,
+      "sha256": "9d8ab74fa1553e7e5192759fcdd1a71b3fa54d9a7a42a9be169f22776c324851"
+    },
+    "results/spatial_verification/source/sssi_arran_northern_mountains_count.json": {
+      "bytes": 13,
+      "sha256": "d69644a1a9ecbdcfd8118e1e521938e57f852c506462b7e1f0da1e3df0bf0e9d"
+    },
+    "results/spatial_verification/source/sssi_item_metadata.json": {
+      "bytes": 3939,
+      "sha256": "297ffe4777e525d727838e59f13a9274bcf6ca64198fc5544d42d5f51be33d4e"
+    },
+    "results/spatial_verification/source/sssi_layer_metadata.json": {
+      "bytes": 15529,
+      "sha256": "ffddac13122a247b246d52de38499e95a5f700ea1fafb82b8c512a41cacc0c69"
+    }
+  },
+  "attribution": "(Copyright Scottish Natural Heritage) Contains Ordnance Survey data © Crown copyright and database right (2023)",
+  "interpretation": "Boundary intersection only, not habitat/qualifying-feature coverage, condition, restoration benefit or impact significance. Source operation accuracy is not field-boundary accuracy.",
+  "sssi_metadata_revision_date": "2025-10-16 (published metadata); live service edit dates are recorded separately",
+  "script_sha256": "7e76b3f591c98e68c4e4065da642253893657391a658d444ab37f5fd68bd82a9",
+  "output_csv_sha256": "a6323bdcfb68334de448ccc35db1544314637aa21312409f58b710180b614c46",
+  "SSSI_service_editing_info": {
+    "lastEditDate": 1795189795073,
+    "schemaLastEditDate": 1795189795073,
+    "dataLastEditDate": 1795189795073
+  },
+  "SPA_service_editing_info": {
+    "lastEditDate": 1693297588832,
+    "schemaLastEditDate": 1693297588832,
+    "dataLastEditDate": 1693297588832
+  }
+}
