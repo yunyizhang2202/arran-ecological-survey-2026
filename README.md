@@ -6,13 +6,15 @@ the two candidate rewilding plots near Lochranza, Isle of Arran.
 **Current stage: METHODS-RESULTS-DRAFT, continued 5 December.** The existing
 facts and L28C workpages support a two-chapter English draft and source/format
 review. Missing acoustic results remain unknown; further searches are closed.
-Published draft files are distinguished from source working materials below.
+The two-chapter draft has been source-checked and published as Markdown,
+editable Word and PDF; it remains an AI-assisted draft for author review.
 
 ## Start here
 
 | What you need | Entry point |
 | --- | --- |
 | Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
+| Current English Methods/Results v0.1: 3,001 words, source-checked Word/PDF | [Read or edit the draft](report/draft/README.md) |
 | Methods/Results facts, original L28C workpages and current missing-data wording | [Writing sources](report/writing_support/README.md) |
 | Manuscript figures, editable tables and English captions | [Current selection](report/manuscript_setup/figure_table_manifest.md) |
 | Current manuscript writing plan: 15 sections, 7,430-word budget | [Chinese writing plan](report/manuscript_setup/writing_plan_2026-11-28_ZH.md) |
