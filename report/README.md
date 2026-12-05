@@ -11,12 +11,12 @@ It is not the assessed report body and does not choose a final restoration site.
 - [Current deliverables guide](../docs/DELIVERABLES.md).
 - [Reviewed versions](../docs/REVIEWED_VERSIONS.md).
 
-The current task is to support the author's own writing with facts, numbers,
-citations and paragraph tasks. The coordinator re-read the brief's GenAI clause:
-do not generate assessed submission content; permitted planning, coding and
-clarity improvements to the author's own text must be declared as required.
-Internal Chinese working notes use a readable Chinese fallback. Existing figure
-and table materials remain review inputs; the brief does not specify a typeface.
+The current task is an AI-assisted English Methods/Results draft, with source
+and format review, under the user's later report of permission from the teacher.
+This records the user's update rather than altering the original brief or
+claiming a new written rule was read. AI assistance is recorded and the author
+reviews the draft. The original Chinese workpages remain historical inputs;
+the current task does not require their blank writing fields to be filled first.
 
 The introduction should be concise and lead to the project aims. Prior chat
 advice about brevity and following the assignment brief was relayed by classmates;
