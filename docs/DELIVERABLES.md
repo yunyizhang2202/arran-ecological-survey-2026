@@ -1,14 +1,14 @@
 # 成果导航 / Deliverables
 
-更新于2026-12-05。当前英文v0.3完成协调指出的三项限定收尾与D31定向核对，同名可编辑Word及21页PDF已更新。正文含摘要6092词、35引用、两图两表；主线和South有条件局部试点建议保持，未宣称干预成效或正式提交。v0.2可由提交274a4258回溯，27日证据包及两章v0.1原件保留。
+更新于2026-12-05。当前英文v0.4完成MINIMAL-AUTHOR-REVISION精简版r2及D32定向核对，同名可编辑Word及21页PDF已更新。正文含摘要6141词、36引用、两图两表；仅简化NA文字、补独立保护地交集和明确South分阶段恢复首选/North现管理的后果。原主线与资源取舍保留，未宣称恢复成效或正式提交。v0.3可由提交b65ab614回溯，旧稿与证据包保留。
 
 ## 建议阅读顺序
 
-先读[完整英文稿唯一当前入口](../report/draft/README.md)：实际Word/PDF、MD、64段来源、35项BibTeX及D30审核。以下是保留的证据/准备材料：
+先读[完整英文稿唯一当前入口](../report/draft/README.md)：实际Word/PDF、MD、75条来源、36项BibTeX及D32定向审核。以下是保留的证据/准备材料：
 
 1. [四页联合审阅PDF](../report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf)：原尺寸C1/C2、动物事实表及六主情景建议简表。
 2. [两页中文工作提纲](../report/references/snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf)：当前Results/Discussion准备，与L27A冻结内容对齐。
-3. [当前建议工作页](../report/references/snapshot_2026-11-27/recommendation_brief_2026-11-27_ZH.md)：South局部小试暂定优先，整地首选仍未区分；[唯一当前文献入口](../report/references/README.md)。
+3. [27日建议工作页](../report/references/snapshot_2026-11-27/recommendation_brief_2026-11-27_ZH.md)：保留当时South小试暂定优先的推理；当前明确选址见v0.4，不把旧未区分状态当现稿结论；[文献入口](../report/references/README.md)。
 4. [28条数字与来源](../mapping/report_candidates/core_numbers_and_sources.csv)：保留原20条，新增8条焦点动物条目；核对单位、分母和来源。
 5. [27日动物与六情景事实包](../results/report_preparation/README.md)：一页英文事实表、8条焦点登记、34条动物源链接、六主情景及植物源行；Camera1在两地块外的限制明确保留。
 
@@ -16,7 +16,8 @@
 
 | 类别 | 现有成果 | 入口 |
 | --- | --- | --- |
-| 完整英文审阅稿 | 摘要179词，正文含摘要6092词；三部分Discussion；21页、两图两张可编辑表 | [当前稿与审核](../report/draft/README.md) |
+| 完整英文审阅稿 | 摘要188词，正文含摘要6141词；三部分Discussion；21页、两图两张可编辑表 | [当前稿与审核](../report/draft/README.md) |
+| 独立保护地空间核实 | 原课程KML与官方Current边界；North74.97ha、South69.68ha，South与SSSI交63.93ha/91.8%；两坡不交Arran Moors SPA | [四行CSV、原始来源与复算脚本](../results/spatial_verification/README.md) |
 | 正文候选图 | 2组核心地图、1张可选统计图；真实Times New Roman；170 mm图宽预览 | [候选图说明](../mapping/report_candidates/README_ZH.md) |
 | 27日决定性动物/方案事实 | 8焦点条目、34动物源链接、6主情景事实、256情景—植物源行链接；不替代生态评价 | [一页英文PDF](../results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf) / [事实包](../results/report_preparation/README.md) |
 | 生境与影像 | 正式两地块边界、7暂定内部单元、target notes、季节/高分辨率影像对照 | [生境工程说明](../mapping/phase1_working/README.md) |
@@ -35,6 +36,6 @@ Buffer图2继续只归档，不自动进入正文或论证；原两项试验在�
 
 ## 下一步：作者阅读实际全文
 
-- L30/D30完整初稿与L31/D31三项限定收尾均已完成，交作者读实际v0.3；停止增加准备轮次。
+- L32/D32精简版r2三项完成，交作者读实际v0.4；不执行已撤回的旧广版，不自动增加下一轮。
 - 保留原数据/结果/地图/QGIS和27日快照，不重做分析、制图或50来源查证，不替换旧大包。
 - 两鸟缺项、孤立蝠与未知有效WAV已接受，不再检索等待。将来收到实际源证据才按L30交接定向改声学段/表注。

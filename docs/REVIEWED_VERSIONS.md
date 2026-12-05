@@ -2,7 +2,9 @@
 
 | Evidence stage | Commit/source | Meaning |
 | --- | --- | --- |
-| Limited final edit v0.3, 5 December | [Current manuscript and D31 review](../report/draft/README.md); input `274a4258d7f3d07d28a0c95b73335cbcc5ce9279` | Seven prose paragraphs and T1/T2 edited; core recommendation/35 references unchanged; targeted review and 21-page Word/PDF |
+| Minimal author revision v0.4 r2, 5 December | [Current manuscript and D32 review](../report/draft/README.md); input `b65ab6146228137d6683332008365d4749fa0d57` | Three authorised changes only: NA wording, independent official-boundary overlap, explicit one-site recommendation; 36 references and same-text 21-page Word/PDF |
+| Independent designation overlap, 5 December | `55760b9a45e4e96f2d5b3c13b294e3f2e6e1d27e`; [reproducible check](../results/spatial_verification/README.md) | Original KML, official SSSI/SPA Current geometries, four-row CSV, explicit EPSG27700 operation and independent parse/intersection agreement |
+| Limited final edit v0.3, 5 December | `b65ab6146228137d6683332008365d4749fa0d57` | Historical L31/D31 three edits and 21-page Word/PDF; unchanged handoffs remain, same-name v0.3 files recoverable through Git |
 | Complete English draft v0.2, 5 December | `274a4258d7f3d07d28a0c95b73335cbcc5ce9279` | Historical L30/D30 full draft, 64 paragraphs/35 references and 20-page Word/PDF; recoverable through Git |
 | Methods/Results v0.1, 5 December | `33a472296a763db4d0bbd7ccdc68f33a12ea7216` | Preserved 3,001-word two-chapter draft, 40 paragraphs/15 references; its missing-chapter scope is historical |
 | Original main before integration | `5c7e06048225e7dbfa0ea4972a531862744b7fd7` | Recovery point before the reviewed working-branch series |

@@ -1,6 +1,6 @@
 # Aligned evidence library and historical review
 
-The current complete manuscript is [English v0.3 with Word/PDF and targeted D31 review](../draft/README.md), updated 5 December under COORDINATOR-REVIEW-AND-FINAL-EDIT. The 27-November materials below remain the evidence-library entry and historical preparation output; statements about no report body apply to that earlier package.
+The current complete manuscript is [English v0.4 with Word/PDF and targeted D32 review](../draft/README.md), updated 5 December under MINIMAL-AUTHOR-REVISION r2. Its original 35 references remain, with one official boundary-dataset entry added for the independently verified spatial result. The 27-November materials below remain the evidence-library entry and historical preparation output; statements about no report body apply to that earlier package.
 
 **PACKAGE-AND-QA, 27 November 2026.** This is the single current entry for L27A content and D27B generated files. Inputs are main 2afd1f1, exact historical literature v6 and checkpoint L27A-ALIGN-TEXT-2026-11-27-1. The new dispatch assigns packaging to D27B; the old waiting gate is historical. No formal report body or new biological analysis is included.
 

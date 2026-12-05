@@ -121,6 +121,7 @@ def main():
     base.LATIN_NAMES = sorted(set(base.LATIN_NAMES + args.latin_name), key=len, reverse=True)
     doc = Document()
     base.setup(doc)
+    doc.styles['Bibliography'].paragraph_format.keep_together = True
     header = doc.sections[0].header.paragraphs[0]
     header.clear()
     base.inline(header, 'Arran ecological survey — full report review draft', size=9)

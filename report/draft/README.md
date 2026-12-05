@@ -1,58 +1,57 @@
-# Current complete English review draft — v0.3
+# Current complete English review draft — v0.4
 
-Updated 5 December 2026, COORDINATOR-REVIEW-AND-FINAL-EDIT (L31/D31). AI-assisted draft for author review; not submitted. The lay summary, four chapters and three required Discussion parts remain complete. Only the coordinator's three limited edits were made; the core objective and restoration recommendations remain unchanged.
+Updated 5 December 2026, MINIMAL-AUTHOR-REVISION reduced r2 (L32/D32). Same-text Markdown, Word and PDF are ready for author review; not submitted. Only three authorised local changes were made. The original ecological argument, opening, focal mammals/birds, resource tradeoffs and establishment test remain.
 
 | Read or edit | File |
 | --- | --- |
 | Complete reading copy, 21 pages | [PDF](full_report_2026-12-05_EN.pdf) |
 | Same text, genuine TNR 12 pt body and two editable native tables | [Word](full_report_2026-12-05_EN.docx) |
 | Accepted text, references, captions and table wording | [Markdown](full_report_2026-12-05_EN.md) |
-| 64 prose/summary paragraphs plus 10 table-source locators | [74-entry source crosswalk](full_report_source_crosswalk_2026-12-05.csv) |
-| Same 35 actual references | [Unchanged BibTeX](full_report_references_2026-12-05.bib) |
-| Actual targeted checks and layout results | [D31 review](D31_review_2026-12-05_ZH.md) / [machine QA](full_report_QA_2026-12-05.json) |
-| Problem-to-edit record from the writing side | [Original L31 delivery](L31_final_edit_changes_2026-12-05_ZH.md) |
+| 64 prose/summary paragraphs plus 11 table-source locators | [75-entry source crosswalk](full_report_source_crosswalk_2026-12-05.csv) |
+| Original 35 references plus one official boundary-dataset source | [36-entry BibTeX](full_report_references_2026-12-05.bib) |
+| Actual targeted content and layout checks | [D32 review](D32_review_2026-12-05_ZH.md) / [machine QA](full_report_QA_2026-12-05.json) |
+| Original sentence-to-change record from the writing side | [L32 delivery](L32_minimal_revision_r2_2026-12-05_ZH.md) |
+| Independent original-KML/official-boundary check | [Four-row CSV, raw sources, algorithm and reproduction](../../results/spatial_verification/README.md) |
 
-## Three limited edits
+## Three minimal revisions
 
-Local ecological significance now follows the stated retention objective: loss of retained resources can justify rejecting an incompatible location, while native establishment benefits remain conditional on location and response. North and South have explicit local judgments; wider animal-use effects remain unresolved. No numerical score, national impact grade or new empirical claim was added.
+Bird results use 27 of 32 available classification results and the group's README rule that failed/no-WAV periods are coded NA. Unnecessary cutoff and cause-tracing narrative is removed locally. This does not confirm every missing event's individual cause, fill zeros or change raw records/audits. The unlinked bat record and unknown effective recording hours retain their analytical treatment.
 
-Seven prose paragraphs were changed. Internal coordination/search wording was removed from Results and Discussion, with the analysis cutoff and actual missing-data facts retained. An ambiguous resource-loss pronoun was clarified. T1 distinguishes recorded transect arrangements and reported actions/visits/subsamples from unverified completed effort or device operation. T2 retains six alternatives and five columns, replacing internal codes with direct field descriptions. Exact keys remain in the crosswalk.
+Independent original course KML/official Current boundary intersection gives North74.97ha and South69.68ha. South overlaps Arran Northern Mountains SSSI by63.93ha, 91.8%; North does not. Neither intersects Arran Moors SPA. The computation, source filters, datum operation, planar EPSG27700 area method and independent parsing/intersection check were published first in [55760b9](https://github.com/yunyizhang2202/arran-ecological-survey-2026/commit/55760b9a45e4e96f2d5b3c13b294e3f2e6e1d27e). Designated extent is not habitat-feature coverage or a restoration benefit estimate. No map was redrawn.
 
-D31 independently checked these edits against the recorded effort, target notes, original scenarios and CIEEM v1.3 §§5.24–5.29. No substantive correction was required. The other 57 prose paragraphs, summary, Introduction, Methods, Discussion (iii) and 35 reference entries are unchanged. This targeted check does not claim a repeat of all earlier empirical/source reviews.
+The actual assignment brief was read: it asks for one of two sites, including which(if any), without a separate rule that the other plot must retain its management. The original recommendations now explicitly prefer South for phased restoration beginning with the local regeneration trial, with North under current management; the consequences of choosing either plot and the trial's role in future expansion are stated. The existing retention objective and ability to reconsider North remain.
 
-## Actual counts
+Only12 of64 prose/summary paragraphs changed;52 remain exact. Introduction, figure captions and T2's six options are unchanged. T1's bird-acoustic result cell is synchronised. The original35 BibTeX entries remain byte-for-byte, with just one actually used official dataset entry appended; NatureScot n.d.-a/-b disambiguates squirrel guidance and boundary data. No broader withdrawn task, new figure, species/history review, analysis model or full-style rewrite was undertaken.
 
-Whitespace prose counts exclude headings, the AI note, references and exhibits, consistently with earlier drafts.
+## Actual counts and same version
+
+Whitespace prose counts exclude headings, AI note, references and exhibits, consistently with earlier drafts.
 
 | Section | Words |
 | --- | ---: |
-| Lay summary | 179 |
-| Introduction | 436 |
-| Methods | 1,192 |
-| Results | 1,054 |
-| Discussion (i): ecological impacts and geographical scale | 1,743 |
-| Discussion (ii): limitations and justified further work | 580 |
-| Discussion (iii): recommendations, including conclusion | 908 |
-| Four chapters excluding lay summary | 5,913 |
-| Prose including lay summary | 6,092 |
+| Lay summary |188|
+| Introduction |436|
+| Methods |1,225|
+| Results |1,053|
+| Discussion(i): impacts and scale |1,756|
+| Discussion(ii): limitations and justified work |567|
+| Discussion(iii): recommendations |916|
+| Four chapters excluding summary |5,953|
+| Prose including summary |6,141|
 
-References contain 961 words separately; figure captions 197; Table 1 with its title/header/note 433; Table 2 499. The displayed document contains **7,346 words excluding reference entries**, including title, AI note, all headings, captions and editable tables. Page headers/footers and labels inside raster maps are outside that count. The 8,000-word and 200-word summary limits are met.
+References contain988 words separately; captions197; T1 with title/note428 and T2 unchanged499. The8,000-word body and200-word summary limits are met. Accepted version: L32-MINIMAL-AUTHOR-REVISION-r2-2026-12-05-1; MD62,949bytes SHA256 `365bbe0fc8e158429979f155dc0c212a4dfc6277b75d94f12cd34c5363986d9f`, matched against the formal Notion delivery. Machine QA records all five source/output fingerprints.
 
-## Same version and format
+Word/PDF retains prose1–13, references14–16, two maps17–18, T1p19 and T2p20–21. Body12pt, references/captions/tables10.5pt, notes10pt; four genuine TNR fonts are embedded and their decoded hashes verified. Both native tables match every accepted MD cell;104 prose/reference/caption/note blocks are retained in order. Sixteen changed pages were viewed; five pixel-identical pages reuse D31 review. The new long boundary reference is kept together across pagination; final reference pages were checked again. No clipping, replacement glyph or map change.
 
-L31-COORDINATOR-REVIEW-AND-FINAL-EDIT-2026-12-05-1 is the accepted source. Its final Notion fingerprints match the files: Markdown 62,260 bytes, SHA256 `5cdfbc56db368afd54a5a2655226eb1007d66b4aad55324512e3c158d8587d9d`; crosswalk 105,149 bytes, SHA256 `88abab9358ea94410e73d4449e78c41de3c3f47790fb6ee6c4f85690f1911d66`. The original 35-entry BibTeX remains 14,331 bytes, SHA256 `0d128656a4339c255c640337acd3cea74ca9c4904211562cca98f85f76118c76`.
+Original biological inputs remain24-November complete workbooks and26-November bounded extracts, with later targeted checks kept at their actual scope. The new5-December spatial cache is independently retrieved official geometry, not a new biological workbook. All raw data/results/maps/QGIS and three pre-existing unstaged GPKG files are preserved. No missing-data wait or new external blocker; no school submission or automatic further revision round.
 
-Word/PDF has prose on pages 1–13, references on 14–16, reused Figures 1–2 on 17–18, Table 1 on 19 and the same editable Table 2 across 20–21 with repeating headers. Natural pagination retains 10.5 pt table text and 10 pt notes; body remains genuine Times New Roman 12 pt, references/captions 10.5 pt. Four genuine fonts are embedded and scientific names are italic. Source-map images and 170 mm width are unchanged.
+## Historical complete v0.3 — L31/D31
 
-All 103 prose/reference/caption/note blocks and every table cell are retained in order. Ten rendered pages are pixel-identical to v0.2 (2–6 and 14–18); the eleven changed/new pages were viewed. Bounds, replacement glyphs, native tables and fonts passed. No unchanged-map or new biological-analysis check is claimed. Original editable source tables remain historical layout inputs; the accepted wording is in the current manuscript. Unsupported U+2010 hyphens display as ordinary hyphens without changing Markdown/BibTeX.
-
-Input main is `274a4258d7f3d07d28a0c95b73335cbcc5ce9279`. Biological quantities retain the accepted 24-November workbooks/26-November bounded extracts; plant displayed values retain the coordinator's 28-November 20:42 check and acoustic missingness the 5-December check. Five bird events remain unknown, one bat combination remains unlinked/unplaced and effective WAV hours remain unknown. No new full workbook, field survey or audio/photo identification is claimed; no further missing-source search is scheduled.
-
-Source data, results, maps/QGIS, original tables, the 27-November snapshot and three pre-existing unstaged GPKG working files are preserved. No large archive was replaced. The current recommendation remains retention on both plots and a conditional first local regeneration trial near South's browsed woody plants, with North eligible if its compatible opportunity is better.
+The6,092-word complete draft (summary179),35 references and21-page Word/PDF remain recoverable from [b65ab614](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/b65ab6146228137d6683332008365d4749fa0d57/report/draft). Its [L31 handoff](L31_final_edit_changes_2026-12-05_ZH.md) and [D31 review](D31_review_2026-12-05_ZH.md) remain unchanged historical records; same-name current files are v0.4.
 
 ## Historical complete v0.2 — L30/D30
 
-The 6,015-word complete draft and 20-page Word/PDF remain recoverable from [commit 274a4258](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/274a4258d7f3d07d28a0c95b73335cbcc5ce9279/report/draft). Its [L30 handoff](L30_handoff_and_focus_2026-12-05_ZH.md) and [D30 review](D30_review_2026-12-05_ZH.md) are unchanged historical records; the current same-name files are v0.3.
+The 6,015-word complete draft and 20-page Word/PDF remain recoverable from [commit 274a4258](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/274a4258d7f3d07d28a0c95b73335cbcc5ce9279/report/draft). Its [L30 handoff](L30_handoff_and_focus_2026-12-05_ZH.md) and [D30 review](D30_review_2026-12-05_ZH.md) are unchanged historical records; the current same-name files are v0.4.
 
 ## Historical two-chapter v0.1 — L29/D29
 
