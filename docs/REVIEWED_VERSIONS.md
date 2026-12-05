@@ -2,7 +2,8 @@
 
 | Evidence stage | Commit/source | Meaning |
 | --- | --- | --- |
-| Complete English draft v0.2, 5 December | [Current manuscript and D30 review](../report/draft/README.md); input `33a472296a763db4d0bbd7ccdc68f33a12ea7216` | L30 full text, 64 paragraphs/35 references; D30 content and 20-page Word/PDF checks; biological evidence unchanged |
+| Limited final edit v0.3, 5 December | [Current manuscript and D31 review](../report/draft/README.md); input `274a4258d7f3d07d28a0c95b73335cbcc5ce9279` | Seven prose paragraphs and T1/T2 edited; core recommendation/35 references unchanged; targeted review and 21-page Word/PDF |
+| Complete English draft v0.2, 5 December | `274a4258d7f3d07d28a0c95b73335cbcc5ce9279` | Historical L30/D30 full draft, 64 paragraphs/35 references and 20-page Word/PDF; recoverable through Git |
 | Methods/Results v0.1, 5 December | `33a472296a763db4d0bbd7ccdc68f33a12ea7216` | Preserved 3,001-word two-chapter draft, 40 paragraphs/15 references; its missing-chapter scope is historical |
 | Original main before integration | `5c7e06048225e7dbfa0ea4972a531862744b7fd7` | Recovery point before the reviewed working-branch series |
 | Online insect/bird updates | `0d80ac77d6003138762111063af4ef9ab1ae5c3c` | Current-source comparisons and descriptive rebuild; earlier NA/coordinate follow-ups have later evidence |

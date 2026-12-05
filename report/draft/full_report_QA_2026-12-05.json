@@ -1,5 +1,5 @@
 {
-  "source_sha256": "ef3d2a2f66465944ba787f07aa3df31d1b37ac098a8b5b2651076d245f4ccb9e",
+  "source_sha256": "5cdfbc56db368afd54a5a2655226eb1007d66b4aad55324512e3c158d8587d9d",
   "source_prose_and_reference_blocks_retained_in_order": 103,
   "styles_pt": {
     "Normal": 12.0,
@@ -22,9 +22,9 @@
     "word/fonts/Timesbi.TTF.odttf"
   ],
   "pdf_fonts": {
-    "TimesNewRomanPSMT": 59718,
-    "TimesNewRomanPS-BoldMT": 1086,
-    "TimesNewRomanPS-ItalicMT": 367
+    "TimesNewRomanPSMT": 60999,
+    "TimesNewRomanPS-BoldMT": 1187,
+    "TimesNewRomanPS-ItalicMT": 394
   },
   "pages": [
     {
@@ -73,49 +73,49 @@
       "page": 7,
       "width_pt": 612.0,
       "height_pt": 792.0,
-      "characters": 3589,
+      "characters": 3505,
       "outside_page_text": []
     },
     {
       "page": 8,
       "width_pt": 612.0,
       "height_pt": 792.0,
-      "characters": 3756,
+      "characters": 3912,
       "outside_page_text": []
     },
     {
       "page": 9,
       "width_pt": 612.0,
       "height_pt": 792.0,
-      "characters": 3886,
+      "characters": 3704,
       "outside_page_text": []
     },
     {
       "page": 10,
       "width_pt": 612.0,
       "height_pt": 792.0,
-      "characters": 3616,
+      "characters": 3920,
       "outside_page_text": []
     },
     {
       "page": 11,
       "width_pt": 612.0,
       "height_pt": 792.0,
-      "characters": 3860,
+      "characters": 3843,
       "outside_page_text": []
     },
     {
       "page": 12,
       "width_pt": 612.0,
       "height_pt": 792.0,
-      "characters": 3982,
+      "characters": 4043,
       "outside_page_text": []
     },
     {
       "page": 13,
       "width_pt": 612.0,
       "height_pt": 792.0,
-      "characters": 1426,
+      "characters": 1755,
       "outside_page_text": []
     },
     {
@@ -157,62 +157,128 @@
       "page": 19,
       "width_pt": 792.0,
       "height_pt": 612.0,
-      "characters": 3049,
+      "characters": 3074,
       "outside_page_text": []
     },
     {
       "page": 20,
       "width_pt": 792.0,
       "height_pt": 612.0,
-      "characters": 3188,
+      "characters": 2833,
+      "outside_page_text": []
+    },
+    {
+      "page": 21,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "characters": 1222,
       "outside_page_text": []
     }
   ],
   "replacement_glyph_pages": [],
-  "version": "L30-FULL-DRAFT-AND-FOCUS-2026-12-05-1 / D30",
+  "version": "L31-COORDINATOR-REVIEW-AND-FINAL-EDIT-2026-12-05-1 / D31",
   "date": "2026-12-05",
-  "input_main": "33a472296a763db4d0bbd7ccdc68f33a12ea7216",
-  "content_review": "passed; no substantive correction to accepted text",
-  "count_method": "Whitespace tokens; prose excludes headings, AI note, references and exhibits. Displayed non-reference count includes title/note/all headings/exhibits; excludes page headers/footers and labels inside raster maps.",
+  "input_main": "274a4258d7f3d07d28a0c95b73335cbcc5ce9279",
+  "review_scope": "Only three coordinator edits, seven changed prose paragraphs and T1/T2; other empirical claims/references not re-reviewed.",
+  "content_review": "passed; no substantive correction",
+  "targeted_diff": {
+    "changed_prose_paragraph_ids": [
+      "R5.3",
+      "D1.1",
+      "D1.2",
+      "D1.9",
+      "D1.12",
+      "D1.15",
+      "D2.4"
+    ],
+    "unchanged_prose_paragraphs": 57,
+    "changed_source_rows": [
+      "R5.3",
+      "D1.1",
+      "D1.2",
+      "D1.9",
+      "D1.12",
+      "D1.15",
+      "D2.4"
+    ],
+    "added_table_source_rows": [
+      "T1.vegetation.effort",
+      "T1.invertebrates.records",
+      "T1.note",
+      "T2.N-0",
+      "T2.N-1",
+      "T2.N-2",
+      "T2.S-0",
+      "T2.S-1",
+      "T2.S-2",
+      "T2.note"
+    ],
+    "body_paragraphs": 64,
+    "source_rows": 74,
+    "references_unchanged": true,
+    "core_recommendation_and_lay_unchanged": true
+  },
   "word_counts": {
-    "body_prose_excluding_lay_headings_refs_exhibits": 5836,
-    "section_prose_words": {
-      "Executive lay summary": 179,
-      "Introduction": 436,
-      "Methods": 1192,
-      "Results": 1054,
-      "Discussion": 3154
+    "Executive lay summary": 179,
+    "Introduction": 436,
+    "Methods": 1192,
+    "Results": 1054,
+    "Discussion": 3231,
+    "References": 961,
+    "displayed_words_excluding_reference_entries": 7346,
+    "four_chapters_excluding_lay": 5913,
+    "prose_including_lay": 6092,
+    "discussion_parts": {
+      "i": 1743,
+      "ii": 580,
+      "iii": 908
     },
-    "lay_summary": 179,
-    "references": 961,
-    "figure_captions_including_labels": [
+    "figure_captions": [
       90,
       107
     ],
     "tables": [
       {
-        "number": 1,
-        "cell_words_including_header": 354,
-        "note_words": 71,
-        "rows_including_header": 11
+        "cells_and_headers": 368,
+        "note": 58,
+        "title": 7
       },
       {
-        "number": 2,
-        "cell_words_including_header": 326,
-        "note_words": 88,
-        "rows_including_header": 7
+        "cells_and_headers": 427,
+        "note": 66,
+        "title": 6
       }
-    ],
-    "body_paragraphs_including_lay": 64,
-    "references_count": 35,
-    "displayed_document_words_excluding_reference_entries": 7189,
-    "discussion_parts": {
-      "i": 1662,
-      "ii": 584,
-      "iii": 908
-    }
+    ]
   },
-  "visual_review": "All 20 rendered pages viewed; no clipping/overlap. Figures reused unchanged at 170 mm.",
+  "page_comparison": {
+    "identical_png_pages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "changed_or_new_pages": [
+      1,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      19,
+      20,
+      21
+    ],
+    "spreads": 6
+  },
+  "visual_review": "11 changed/new pages viewed; ten pixel-identical pages reuse D30 review; no clipping/overlap.",
   "font_identity": [
     {
       "postscript_name": "TimesNewRomanPSMT",
@@ -232,52 +298,52 @@
     }
   ],
   "artifacts": {
+    "full_report_2026-12-05_EN.md": {
+      "bytes": 62260,
+      "sha256": "5cdfbc56db368afd54a5a2655226eb1007d66b4aad55324512e3c158d8587d9d"
+    },
+    "full_report_2026-12-05_EN.docx": {
+      "bytes": 1475964,
+      "sha256": "dc06debcc4bdde2c8cc986ba2c14c742ff9a53e47a9e7aeceefcd56cd1955240"
+    },
     "full_report_2026-12-05_EN.pdf": {
-      "bytes": 751244,
-      "sha256": "c356639a854ca90e64d38896f3785e2cc9c2c9d2e94936ab9941a62420c164d3"
+      "bytes": 753799,
+      "sha256": "4b6bcaf25245bd14a39a9f468a9458951aee573b51868e331ec564fe0b921341"
     },
     "full_report_source_crosswalk_2026-12-05.csv": {
-      "bytes": 93350,
-      "sha256": "4dde159d37b9387a30889b01e3867d84cb94d03ad2e429cba81a038820de5bf4"
+      "bytes": 105149,
+      "sha256": "88abab9358ea94410e73d4449e78c41de3c3f47790fb6ee6c4f85690f1911d66"
     },
     "full_report_references_2026-12-05.bib": {
       "bytes": 14331,
       "sha256": "0d128656a4339c255c640337acd3cea74ca9c4904211562cca98f85f76118c76"
-    },
-    "full_report_2026-12-05_EN.md": {
-      "bytes": 60983,
-      "sha256": "ef3d2a2f66465944ba787f07aa3df31d1b37ac098a8b5b2651076d245f4ccb9e"
-    },
-    "full_report_2026-12-05_EN.docx": {
-      "bytes": 1475629,
-      "sha256": "48933dc9b7577949b89ea5798e4e1d2b3955aacb182d93fd31c92c9fa25f9784"
     }
   },
-  "source_crosswalk": {
-    "paragraphs": 64,
-    "inherited_L29_paragraphs": 40,
-    "paragraph_openings_checked": true,
-    "bibliography_entries_identical_to_frozen_library": 35
-  },
-  "table_source_changes": {
-    "T1": "Bird acoustics current missing-data wording only (manuscript copy)",
-    "T2": "No word changes; original line breaks retained where words agree"
-  },
+  "bibliography_entries": 35,
+  "reference_text_and_bib_bytes_unchanged": true,
+  "all_table_cells_match_markdown_after_markup_and_whitespace_normalisation": true,
+  "CIEEM_targeted_read_scope": "Existing R04, v1.3 September2024, printed pp40–41 §§5.24–5.29 only; no 83-page or law audit",
+  "formatting_command": "PRIMARY_PYTHON scripts/format_full_report_draft.py report/draft/full_report_2026-12-05_EN.md --body-start '# Executive lay summary' --title 'Ecological baseline and restoration options for two plots near Lochranza, Arran' --latin-name 'Rhododendron ponticum' --latin-name 'Pteridium aquilinum' --output NEW_OUTPUT.docx",
+  "embedded_font_roundtrip_sha256_verified": true,
   "protection": {
-    "existing_materialised_tracked_files": 523,
-    "intentional_changed_existing_navigation_files": [
+    "existing_materialised_tracked_files": 532,
+    "intentionally_changed_existing_files": [
       "README.md",
       "docs/DELIVERABLES.md",
       "docs/REVIEWED_VERSIONS.md",
       "report/README.md",
       "report/draft/README.md",
+      "report/draft/full_report_2026-12-05_EN.docx",
+      "report/draft/full_report_2026-12-05_EN.md",
+      "report/draft/full_report_2026-12-05_EN.pdf",
+      "report/draft/full_report_QA_2026-12-05.json",
+      "report/draft/full_report_source_crosswalk_2026-12-05.csv",
       "report/references/README.md",
       "report/writing_support/README.md"
     ],
     "all_other_existing_file_bytes_unchanged": true,
-    "three_preexisting_gpkg_working_files_preserved_unstaged": true,
-    "large_archives_not_replaced": true
-  },
-  "formatting_command": "PRIMARY_PYTHON scripts/format_full_report_draft.py report/draft/full_report_2026-12-05_EN.md --body-start '# Executive lay summary' --title 'Ecological baseline and restoration options for two plots near Lochranza, Arran' --latin-name 'Rhododendron ponticum' --latin-name 'Pteridium aquilinum' --output NEW_OUTPUT.docx",
-  "embedded_font_roundtrip_sha256_verified": true
+    "three_preexisting_unstaged_gpkg_files_preserved": true,
+    "historical_v02_recoverable_commit": "274a4258d7f3d07d28a0c95b73335cbcc5ce9279",
+    "no_large_archive_repackaging": true
+  }
 }
