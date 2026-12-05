@@ -1,10 +1,10 @@
 # Methods／Results：作者事实工作入口
 
-本目录保留METHODS-RESULTS-SUPPORT／D28C的66事实索引及L28C九节原工作页，作为当前两章英文起草/核对的来源。原索引输入main `20796026392bbceeb1c2b81c468fa2c6aba3ad1c`，本次接入基底为`c4f712b5e3de6baaff560a1e8031ab67d61e4ca2`；不另造统计。
+本目录保留METHODS-RESULTS-SUPPORT／D28C的66事实索引及L28C九节原工作页，作为完整稿Methods/Results的回源材料。原索引输入main `20796026392bbceeb1c2b81c468fa2c6aba3ad1c`，接入基底为`c4f712b5e3de6baaff560a1e8031ab67d61e4ca2`；不另造统计。
 
 12月5日续行METHODS-RESULTS-DRAFT，L29起草、D29核对/格式发布。用户29日转述老师后来允许AI生成，协调据此授权辅助起草并保留使用记录、由作者审阅；这不改写旧brief原文，也不声称已读取老师新版书面规则。原工作页的作者空栏/旧限制是28日历史输入，不再要求作者先填写才推进。
 
-**当前正文已交并核对：[英文两章v0.1及Word／PDF](../draft/README.md)。** 3001词、40段、15实际引用；本目录是保留的回源材料，不把原作者工作页当成已写英文正文。
+**当前完整正文已交并核对：[英文v0.2及Word／PDF](../draft/README.md)。** FULL-DRAFT-AND-FOCUS／L30-D30：含摘要6015词、64段、35实际引用；Intro/三部分Discussion/摘要均已交，不再是待写章节。两章v0.1的3001词/40段/15引用文件完整保留为历史；本目录仍是回源材料。以下D28C/D29任务描述和原工作页状态按历史阅读，不重开等待。
 
 ## 直接使用
 

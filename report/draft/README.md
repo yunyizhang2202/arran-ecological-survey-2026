@@ -1,4 +1,54 @@
-# Current English Methods and Results v0.1
+# Current complete English review draft — v0.2
+
+Delivered 5 December 2026, FULL-DRAFT-AND-FOCUS (L30/D30). AI-assisted complete draft for author review, not submitted coursework. The lay summary, Introduction, revised Methods/Results and all three required Discussion parts are present; the conclusion is within Discussion (iii).
+
+| Read or edit | File |
+| --- | --- |
+| Complete reading copy, 20 pages | [PDF](full_report_2026-12-05_EN.pdf) |
+| Editable manuscript, genuine TNR 12 pt body, two native tables | [Word](full_report_2026-12-05_EN.docx) |
+| Same accepted text, references, captions and table wording | [Markdown](full_report_2026-12-05_EN.md) |
+| Inherited and updated paragraph sources | [64-row crosswalk](full_report_source_crosswalk_2026-12-05.csv) |
+| Only the 35 references actually cited | [BibTeX](full_report_references_2026-12-05.bib) |
+| Independent content and format checks | [D30 review](D30_review_2026-12-05_ZH.md) / [machine-readable QA](full_report_QA_2026-12-05.json) |
+| Original writing-side delivery and author decisions | [L30 handoff](L30_handoff_and_focus_2026-12-05_ZH.md) |
+
+## Current counts and findings
+
+Whitespace counts exclude headings, the AI note, references and exhibits from prose counts, consistently with v0.1.
+
+| Prose section | Words |
+| --- | ---: |
+| Lay summary | 179 |
+| Introduction | 436 |
+| Methods | 1,192 |
+| Results | 1,054 |
+| Discussion (i): ecological impacts and geographical scale | 1,662 |
+| Discussion (ii): limitations and justified further work | 584 |
+| Discussion (iii): site/restoration recommendations, including conclusion | 908 |
+| Four chapters excluding lay summary | 5,836 |
+| Prose including lay summary | 6,015 |
+
+The 35 reference entries contain 961 words separately. Figure captions contain 197 words. Table 1 contains 432 words with its title, header and note; Table 2 contains 420. The displayed document contains **7,189 words excluding reference entries**, including title, AI note, all headings, captions and editable tables; page headers/footers and labels inside reused map images are outside that count. The 8,000-word and 200-word summary ceilings are met without filling the 7,430-word editorial budget.
+
+Methods/Results have been reduced from 3,001 to 2,246 words. Results lead with ecological observations; source/version and cleaning detail remains traceable outside the article. Interpretation-changing boundaries stay beside the relevant evidence, with decision-related limitations concentrated in Discussion (ii).
+
+The recommendation is to retain the existing open/wet/woody mosaic on both plots and consider the first conditional local regeneration trial near South's browsed woody plants. Confirm a compatible native establishment opportunity and access before starting; retain a concurrent reference; expand only with establishment gains and retained resources. North remains an alternative if its opportunity is better. This is local trial priority, not a demonstrated whole-plot winner or measured restoration success.
+
+## Current independent review and display
+
+L30-FULL-DRAFT-AND-FOCUS-2026-12-05-1 is the accepted source, matching the final Notion delivery. The Markdown is retained byte-exactly: 60,983 bytes, SHA256 `ef3d2a2f66465944ba787f07aa3df31d1b37ac098a8b5b2651076d245f4ccb9e`. Original 35-entry BibTeX: 14,331 bytes, SHA256 `0d128656a4339c255c640337acd3cea74ca9c4904211562cca98f85f76118c76`. Crosswalk: 93,350 bytes, SHA256 `4dde159d37b9387a30889b01e3867d84cb94d03ad2e429cba81a038820de5bf4`. BibTeX blocks match the frozen library; no abstract-only source was promoted to a full-text claim.
+
+D30 independently checked actual numerical claims, units, locations/dates, identification levels, local/external recommendation chains, impact scale and citations. No substantive correction was required. All 64 prose/summary paragraphs and 35 references are retained in order. BTO's `n.d.-a`/`n.d.-b` distinction is preserved.
+
+The 20-page Word/PDF has prose on 1–13, references on 14–16, reused Figures 1–2 on 17–18, and editable Tables 1–2 on landscape pages 19–20. Map images and 170 mm width are unchanged. Tables copy the accepted native layouts, with every cell/note matching the complete Markdown; helpful original line breaks remain where words agree. Current acoustic wording is applied in the manuscript copy, preserving the historical source table.
+
+Four genuine TNR fonts are embedded; scientific names are italic. Captions/references/table text use 10.5 pt and table notes 10 pt. Unsupported U+2010 hyphens display as ordinary hyphens without changing Markdown/BibTeX. Every new page was rendered and viewed; paragraph retention, native tables, font identity, page bounds and replacement glyphs were checked. Unchanged maps and ecological analyses were not rerun.
+
+Input main is `33a472296a763db4d0bbd7ccdc68f33a12ea7216`. Biological quantities retain the accepted 24-November workbooks/26-November bounded extracts; plant displayed values were checked by the coordinator on 28 November at 20:42. Missing-acoustic status follows the coordinator's 5-December check. This publication is not a new full workbook, audio/photo identification or field survey. Five bird events stay unknown, one bat combination stays unlinked/unplaced, and effective WAV hours stay unknown. Searches are closed; only actual later evidence triggers the specific acoustic updates in the L30 handoff.
+
+Source data, results, maps/QGIS, original tables and the 27-November snapshot are unchanged; no large archive was replaced. Three pre-existing unstaged GPKG working files remain unstaged. The older draft below is preserved; its missing-chapter statements describe that earlier delivery, not current status.
+
+## Historical two-chapter v0.1 — L29/D29
 
 Delivered 5 December 2026. AI-assisted draft for author review, not submitted coursework. These are two report chapters; Introduction, Discussion and the lay summary are outside this delivery.
 

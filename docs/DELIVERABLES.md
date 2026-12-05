@@ -1,8 +1,10 @@
 # 成果导航 / Deliverables
 
-更新于2026-11-27。当前完成证据准备、提纲与候选图；没有正式正文、最终选址或已证明的干预成效。
+更新于2026-12-05。当前已交完整英文v0.2审阅稿、可编辑Word和20页PDF，完成一次内容/建议/格式核对。正文含摘要6015词、35引用、两图两表；South有条件局部小试优先不等于整坡胜者，未宣称干预成效或正式提交。27日证据包及两章v0.1原件保留。
 
 ## 建议阅读顺序
+
+先读[完整英文稿唯一当前入口](../report/draft/README.md)：实际Word/PDF、MD、64段来源、35项BibTeX及D30审核。以下是保留的证据/准备材料：
 
 1. [四页联合审阅PDF](../report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf)：原尺寸C1/C2、动物事实表及六主情景建议简表。
 2. [两页中文工作提纲](../report/references/snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf)：当前Results/Discussion准备，与L27A冻结内容对齐。
@@ -14,6 +16,7 @@
 
 | 类别 | 现有成果 | 入口 |
 | --- | --- | --- |
+| 完整英文审阅稿 | 摘要179词，正文含摘要6015词；三部分Discussion；20页、两图两张可编辑表 | [当前稿与审核](../report/draft/README.md) |
 | 正文候选图 | 2组核心地图、1张可选统计图；真实Times New Roman；170 mm图宽预览 | [候选图说明](../mapping/report_candidates/README_ZH.md) |
 | 27日决定性动物/方案事实 | 8焦点条目、34动物源链接、6主情景事实、256情景—植物源行链接；不替代生态评价 | [一页英文PDF](../results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf) / [事实包](../results/report_preparation/README.md) |
 | 生境与影像 | 正式两地块边界、7暂定内部单元、target notes、季节/高分辨率影像对照 | [生境工程说明](../mapping/phase1_working/README.md) |
@@ -21,7 +24,7 @@
 | 调查位置 | 植物、昆虫、蛾灯、鸟定点、声学、相机、pond-dip、kick、bog植物9类地图 | [九方法图集](../mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf) |
 | 描述分析 | 昆虫、蛾灯、鸟蝠、水生、相机和植被CSV/JSON与6张SVG | [结果解释](../results/current/README.md) / [五页证据PDF](../results/report_evidence/Arran_Descriptive_Evidence_2026-11-26.pdf) |
 | 数据整理 | 6份完整原表、26日有界在线值、源行导出、字段字典、显式纠正/缺失审计 | [源清单](../metadata/sources.csv) / [字段字典](../metadata/field_dictionary.csv) |
-| 鸟蝠定位与状态 | 65事件/18地址、5场NA分类、界外位置原位保留及3条集中跟进 | [连接输出](../results/bird_bat_integration/) |
+| 鸟蝠定位与状态 | 65事件/18地址、5场NA分类、界外位置保留；5日协调检索收口，不再等待旧3目标 | [连接输出](../results/bird_bat_integration/) / [现行解释](../report/draft/README.md) |
 | 植物组新图 | 原始GeoPDF和9图、配准及14个可编辑示意要素、点号冲突记录 | [新图证据](../mapping/vegetation_field_evidence/README.md) |
 | 文献与论证 | 50来源、29论点、12旧情景、4路径、10链、18评价、6焦点；9表Excel及BibTeX/RIS同步 | [当前文献资料索引](../report/references/README.md) |
 | 提纲与准备度 | 两页中文提纲、六主情景建议、3类改判信息；历史26日版本保留 | [当前提纲](../report/references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md) |
@@ -30,8 +33,8 @@
 
 Buffer图2继续只归档，不自动进入正文或论证；原两项试验在协调资料中保留，本仓库的归档状态见[状态记录](../metadata/buffer_trial_archive_status_2026-11-26.json)。
 
-## 下一步：复核联合成品
+## 下一步：作者阅读实际全文
 
-- 文献端L27B复核四页联合预览与当前建议/18行矩阵是否一致，只列影响理解或结论的实质问题，不为产出改字。
-- 总协调验收实际文件、同一身份版本及当前入口；本轮停止扩充准备工作，不重做已完成的数据清理、制图或50来源查证。
-- 两鸟NA与孤立蝙蝠仍由协调原渠道跟进；只有会改变已选行动的证据才另开定向核查。是否启动正式起草由用户决定。
+- L30完整文字与D30同稿内容/排版核对已完成，交协调/作者审阅目标、主张和重点；停止增加准备轮次。
+- 保留原数据/结果/地图/QGIS和27日快照，不重做分析、制图或50来源查证，不替换旧大包。
+- 两鸟缺项、孤立蝠与未知有效WAV已接受，不再检索等待。将来收到实际源证据才按L30交接定向改声学段/表注。

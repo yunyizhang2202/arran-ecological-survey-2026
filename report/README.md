@@ -1,10 +1,10 @@
 # Report preparation
 
-This directory contains evidence organisation and author working materials.
-It is not the assessed report body and does not choose a final restoration site.
+This directory contains the complete AI-assisted English review draft, its
+sources and historical report-preparation materials. It is not submitted work.
 
 - [Current Methods/Results fact and source support](writing_support/README.md).
-- [Current English Methods/Results v0.1, Word/PDF and actual review](draft/README.md).
+- [Current complete English v0.2, Word/PDF and independent review](draft/README.md).
 - [Current 15-section writing plan](manuscript_setup/writing_plan_2026-11-28_ZH.md).
 - [Earlier Chinese outline, retained in the 27-Nov snapshot](references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md).
 - [Four-page joint review](references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf).
@@ -12,12 +12,13 @@ It is not the assessed report body and does not choose a final restoration site.
 - [Current deliverables guide](../docs/DELIVERABLES.md).
 - [Reviewed versions](../docs/REVIEWED_VERSIONS.md).
 
-The current task is an AI-assisted English Methods/Results draft, with source
-and format review, under the user's later report of permission from the teacher.
+The current delivery is an AI-assisted full English draft, with content and
+format review, under the user's later report of permission from the teacher.
 This records the user's update rather than altering the original brief or
 claiming a new written rule was read. AI assistance is recorded and the author
-reviews the draft. The original Chinese workpages remain historical inputs;
-the current task does not require their blank writing fields to be filled first.
+reviews the draft. The original Chinese workpages and two-chapter v0.1 remain
+historical inputs. The full draft has all chapters and the lay summary; its
+conditional South local trial priority is not a whole-plot restoration winner.
 
 The introduction should be concise and lead to the project aims. Prior chat
 advice about brevity and following the assignment brief was relayed by classmates;
