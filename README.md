@@ -3,19 +3,14 @@
 Survey data, descriptive analyses, QGIS maps and report-preparation evidence for
 the two candidate rewilding plots near Lochranza, Isle of Arran.
 
-**Current stage: submission preparation completed, 7 December.** English v0.7
-uses A4 portrait text and landscape tables, with author-review labels removed.
-It adds dated historical survey findings, the target-note index and repository
-links, and a concise account of tool use. References have been checked and
-corrected. English Word/PDF and the complete Chinese copy are synchronised.
-The repository remains private; the assessor needs access when it is submitted.
+**Current stage: final English report, 7 December.** The plain-language summary, A4 layout, references and tool-use account are finalised. English Word/PDF contains 6,175 prose words including the 180-word summary and 37 cited references. Tables and maps sit near their relevant narrative. The Chinese v0.7 is retained as a historical review copy; no new translation was requested. The repository remains private.
 
 ## Start here
 
 | What you need | Entry point |
 | --- | --- |
 | Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
-| Complete English v0.7: 6,153 prose words including 177-word summary; A4 Word/PDF | [Read or edit the report](report/draft/README.md) |
+| Final English: 6,175 prose words; 180-word summary; A4 Word/PDF | [Read or edit the report](report/draft/README.md) |
 | Original plot areas and official SSSI/SPA intersections, reproducible small check | [Four-row CSV, sources and method](results/spatial_verification/README.md) |
 | Methods/Results facts, original L28C workpages and current missing-data wording | [Writing sources](report/writing_support/README.md) |
 | Manuscript figures, editable tables and English captions | [Current selection](report/manuscript_setup/figure_table_manifest.md) |
@@ -127,5 +122,4 @@ This repository is private while class data and the assessment are being worked
 on. Original group data and third-party basemaps retain their existing terms
 and attribution; no new open-data licence is assigned. Login information,
 personal email exports and course lecture files are not included. Field records were collected by the field teams. ChatGPT supported literature
-searches, coding, data checks, map preparation and writing, including draft
-development and revision. The report includes a concise account of this use.
+searches, coding, data checks, map preparation, QGIS guidance, and writing and revision of the report text. The report includes a concise account of this use.

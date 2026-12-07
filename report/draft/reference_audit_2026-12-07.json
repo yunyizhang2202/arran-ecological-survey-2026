@@ -33,17 +33,19 @@
       "original": "Anderson, R.; Peace, A. (2017). Ten-year results of a trial of methods for restoring afforested blanket bog. Mires and Peat 19, Article 06, 1–23. https://doi.org/10.19189/MaP.2015.OMB.214",
       "checked": "Crossref DOI metadata"
     },
-    "correction": "Exact title uses comparison, replacing trial"
+    "correction": "Exact title uses comparison, replacing trial",
+    "format_rechecked_on": "2026-12-07"
   },
   {
     "number": 2,
-    "reference": "Armstrong, Helen; Thompson, Richard; Holl, Kate; Black, Bob (2025). The Woodland Herbivore Impact Assessment Method: User Guide. Scottish Forestry; version 27 November 2025; official page updated 1 December 2025. https://www.forestry.gov.scot/publications/woodland-herbivore-impact-assessment-method-user-guide",
+    "reference": "Armstrong, H.; Thompson, R.; Holl, K.; Black, B. (2025). The Woodland Herbivore Impact Assessment Method: User Guide. Scottish Forestry; version 27 November 2025; official page updated 1 December 2025. https://www.forestry.gov.scot/publications/woodland-herbivore-impact-assessment-method-user-guide",
     "urls": [
       "https://www.forestry.gov.scot/publications/woodland-herbivore-impact-assessment-method-user-guide"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
     "number": 3,
@@ -53,51 +55,45 @@
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
     "number": 4,
-    "reference": "BatDetect2 developers (n.d.). BatDetect2: README. Software documentation, macaodha/batdetect2. Accessed 7 December 2026. https://github.com/macaodha/batdetect2",
-    "urls": [
-      "https://github.com/macaodha/batdetect2"
-    ],
-    "checked_on": "2026-12-07",
-    "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
-  },
-  {
-    "number": 5,
-    "reference": "Bird Survey Guidelines (n.d.). Breeding bird survey methodology. Professional survey guidance. Accessed 7 December 2026. https://birdsurveyguidelines.org/methods/survey-method/",
+    "reference": "Bird Survey Guidelines (n.d.). Breeding bird survey methodology. Accessed 7 December 2026. https://birdsurveyguidelines.org/methods/survey-method/",
     "urls": [
       "https://birdsurveyguidelines.org/methods/survey-method/"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 6,
-    "reference": "British Trust for Ornithology (n.d.-a). Meadow Pipit (Anthus pratensis). Official species account. Accessed 7 December 2026. https://www.bto.org/learn/about-birds/birdfacts/meadow-pipit",
+    "number": 5,
+    "reference": "British Trust for Ornithology (n.d.-a). Meadow Pipit (Anthus pratensis). Accessed 7 December 2026. https://www.bto.org/learn/about-birds/birdfacts/meadow-pipit",
     "urls": [
       "https://www.bto.org/learn/about-birds/birdfacts/meadow-pipit"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 7,
-    "reference": "British Trust for Ornithology (n.d.-b). Stonechat (Saxicola rubicola). Official species account. Accessed 7 December 2026. https://www.bto.org/learn/about-birds/birdfacts/stonechat",
+    "number": 6,
+    "reference": "British Trust for Ornithology (n.d.-b). Stonechat (Saxicola rubicola). Accessed 7 December 2026. https://www.bto.org/learn/about-birds/birdfacts/stonechat",
     "urls": [
       "https://www.bto.org/learn/about-birds/birdfacts/stonechat"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 8,
-    "reference": "Carver, Steve; Convery, Ian; Hawkins, Sally; Beyers, Rene; Eagle, Adam; Kun, Zoltan; Van Maanen, Erwin; Cao, Yue; Fisher, Mark; Edwards, Stephen R.; Nelson, Cara; Gann, George D.; Shurter, Steve; Aguilar, Karina; Andrade, Angela; Ripple, William J.; Davis, John; Sinclair, Anthony; Bekoff, Marc; Noss, Reed; Foreman, Dave; Pettersson, Hanna; Root‐Bernstein, Meredith; Svenning, Jens‐Christian; Taylor, Peter; Wynne‐Jones, Sophie; Featherstone, Alan Watson; Fløjgaard, Camilla; Stanley‐Price, Mark; Navarro, Laetitia M.; Aykroyd, Toby; Parfitt, Alison; Soulé, Michael (2021). Guiding principles for rewilding. Conservation Biology 35(6), 1882-1893. https://doi.org/10.1111/cobi.13730",
+    "number": 7,
+    "reference": "Carver, S.; Convery, I.; Hawkins, S.; Beyers, R.; Eagle, A.; Kun, Z.; Van Maanen, E.; Cao, Y.; Fisher, M.; Edwards, S.R.; Nelson, C.; Gann, G.D.; Shurter, S.; Aguilar, K.; Andrade, A.; Ripple, W.J.; Davis, J.; Sinclair, A.; Bekoff, M.; Noss, R.; Foreman, D.; Pettersson, H.; Root‐Bernstein, M.; Svenning, J.-C.; Taylor, P.; Wynne‐Jones, S.; Featherstone, A.W.; Fløjgaard, C.; Stanley‐Price, M.; Navarro, L.M.; Aykroyd, T.; Parfitt, A.; Soulé, M. (2021). Guiding principles for rewilding. Conservation Biology 35(6), 1882-1893. https://doi.org/10.1111/cobi.13730",
     "urls": [
       "https://doi.org/10.1111/cobi.13730"
     ],
@@ -159,31 +155,34 @@
       "article_number": null,
       "original": "Carver, Steve; Convery, Ian; Hawkins, Sally; Beyers, Rene; Eagle, Adam; Kun, Zoltan; Van Maanen, Erwin; Cao, Yue; Fisher, Mark; Edwards, Stephen R.; Nelson, Cara; Gann, George D.; Shurter, Steve; Aguilar, Karina; Andrade, Angela; Ripple, William J.; Davis, John; Sinclair, Anthony; Bekoff, Marc; Noss, Reed; Foreman, Dave; Pettersson, Hanna; Root‐Bernstein, Meredith; Svenning, Jens‐Christian; Taylor, Peter; Wynne‐Jones, Sophie; Featherstone, Alan Watson; Fløjgaard, Camilla; Stanley‐Price, Mark; Navarro, Laetitia M.; Aykroyd, Toby; Parfitt, Alison; Soulé, Michael (2021). Guiding principles for rewilding. Conservation Biology 35(6), 1882-1893. https://doi.org/10.1111/cobi.13730",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 9,
-    "reference": "CIEEM (2018). Guidelines for Ecological Impact Assessment in the UK and Ireland: Terrestrial, Freshwater, Coastal and Marine. Version 1.3, September 2024 update; original citation year 2018. CIEEM, Winchester. https://cieem.net/wp-content/uploads/2018/08/EcIA-Guidelines-v1.3-Sept-2024.pdf",
+    "number": 8,
+    "reference": "CIEEM (2018). Guidelines for Ecological Impact Assessment in the UK and Ireland: Terrestrial, Freshwater, Coastal and Marine. Version 1.3, updated September 2024. Chartered Institute of Ecology and Environmental Management, Winchester. https://cieem.net/wp-content/uploads/2018/08/EcIA-Guidelines-v1.3-Sept-2024.pdf",
     "urls": [
       "https://cieem.net/wp-content/uploads/2018/08/EcIA-Guidelines-v1.3-Sept-2024.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 10,
-    "reference": "Clements, Victor (2016). Arran Deer Management Plan 2016–2025: Background Information. Prepared for Arran Deer Management Group; August 2016 draft, p. 30. https://arrandmg.deer-management.co.uk/wp-content/uploads/2016/08/Arran-DMP-Background-Information.pdf",
+    "number": 9,
+    "reference": "Clements, V. (2016). Arran Deer Management Plan 2016–2025: Background Information. Prepared for Arran Deer Management Group; August 2016 draft, p. 30. https://arrandmg.deer-management.co.uk/wp-content/uploads/2016/08/Arran-DMP-Background-Information.pdf",
     "urls": [
       "https://arrandmg.deer-management.co.uk/wp-content/uploads/2016/08/Arran-DMP-Background-Information.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 11,
-    "reference": "Cusack, Jeremy J.; Dickman, Amy J.; Rowcliffe, J. Marcus; Carbone, Chris; Macdonald, David W.; Coulson, Tim (2015). Random versus Game Trail-Based Camera Trap Placement Strategy for Monitoring Terrestrial Mammal Communities. PLOS ONE 10(5), e0126373. https://doi.org/10.1371/journal.pone.0126373",
+    "number": 10,
+    "reference": "Cusack, J.J.; Dickman, A.J.; Rowcliffe, J.M.; Carbone, C.; Macdonald, D.W.; Coulson, T. (2015). Random versus Game Trail-Based Camera Trap Placement Strategy for Monitoring Terrestrial Mammal Communities. PLOS ONE 10(5), e0126373. https://doi.org/10.1371/journal.pone.0126373",
     "urls": [
       "https://doi.org/10.1371/journal.pone.0126373"
     ],
@@ -218,11 +217,12 @@
       "article_number": null,
       "original": "Cusack, Jeremy J.; Dickman, Amy J.; Rowcliffe, J. Marcus; Carbone, Chris; Macdonald, David W.; Coulson, Tim (2015). Random versus Game Trail-Based Camera Trap Placement Strategy for Monitoring Terrestrial Mammal Communities. PLOS ONE 10(5), e0126373. https://doi.org/10.1371/journal.pone.0126373",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 12,
-    "reference": "Dennis, Peter; Skartveit, John; McCracken, David I.; Pakeman, Robin J.; Beaton, Katy; Kunaver, Anja; Evans, Darren M. (2008). The effects of livestock grazing on foliar arthropods associated with bird diet in upland grasslands of Scotland. Journal of Applied Ecology 45(1), 279-287. https://doi.org/10.1111/j.1365-2664.2007.01378.x",
+    "number": 11,
+    "reference": "Dennis, P.; Skartveit, J.; McCracken, D.I.; Pakeman, R.J.; Beaton, K.; Kunaver, A.; Evans, D.M. (2008). The effects of livestock grazing on foliar arthropods associated with bird diet in upland grasslands of Scotland. Journal of Applied Ecology 45(1), 279-287. https://doi.org/10.1111/j.1365-2664.2007.01378.x",
     "urls": [
       "https://doi.org/10.1111/j.1365-2664.2007.01378.x"
     ],
@@ -258,31 +258,34 @@
       "article_number": null,
       "original": "Dennis, Peter; Skartveit, John; McCracken, David I.; Pakeman, Robin J.; Beaton, Katy; Kunaver, Anja; Evans, Darren M. (2008). The effects of livestock grazing on foliar arthropods associated with bird diet in upland grasslands of Scotland. Journal of Applied Ecology 45(1), 279-287. https://doi.org/10.1111/j.1365-2664.2007.01378.x",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 13,
+    "number": 12,
     "reference": "Environment Agency (2017). Freshwater macro-invertebrate sampling in rivers. Operational instruction 018_08, version 9, issued 9 December 2017; hosted by Freshwater Biological Association. https://www.fba.org.uk/s/LIT-11610-Freshwater-macro-invertebrate-sampling-in-rivers-09-12-2017.pdf",
     "urls": [
       "https://www.fba.org.uk/s/LIT-11610-Freshwater-macro-invertebrate-sampling-in-rivers-09-12-2017.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 14,
-    "reference": "Freshwater Habitats Trust (n.d.). PondNet guidance: How to survey ponds for aquatic macroinvertebrate families. Survey guidance; no publication date stated in inspected document. Accessed 7 December 2026. https://freshwaterhabitats.b-cdn.net/app/uploads/2023/08/INVERTEBRATE-SAMPLING-METHODS.pdf",
+    "number": 13,
+    "reference": "Freshwater Habitats Trust (n.d.). PondNet guidance: How to survey ponds for aquatic macroinvertebrate families. Accessed 7 December 2026. https://freshwaterhabitats.b-cdn.net/app/uploads/2023/08/INVERTEBRATE-SAMPLING-METHODS.pdf",
     "urls": [
       "https://freshwaterhabitats.b-cdn.net/app/uploads/2023/08/INVERTEBRATE-SAMPLING-METHODS.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 15,
-    "reference": "Friggens, Nina L.; Hester, Alison J.; Mitchell, Ruth J.; Parker, Thomas C.; Subke, Jens‐Arne; Wookey, Philip A. (2020). Tree planting in organic soils does not result in net carbon sequestration on decadal timescales. Global Change Biology 26(9), 5178-5188. https://doi.org/10.1111/gcb.15229",
+    "number": 14,
+    "reference": "Friggens, N.L.; Hester, A.J.; Mitchell, R.J.; Parker, T.C.; Subke, J.-A.; Wookey, P.A. (2020). Tree planting in organic soils does not result in net carbon sequestration on decadal timescales. Global Change Biology 26(9), 5178-5188. https://doi.org/10.1111/gcb.15229",
     "urls": [
       "https://doi.org/10.1111/gcb.15229"
     ],
@@ -317,11 +320,12 @@
       "article_number": null,
       "original": "Friggens, Nina L.; Hester, Alison J.; Mitchell, Ruth J.; Parker, Thomas C.; Subke, Jens‐Arne; Wookey, Philip A. (2020). Tree planting in organic soils does not result in net carbon sequestration on decadal timescales. Global Change Biology 26(9), 5178-5188. https://doi.org/10.1111/gcb.15229",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 16,
-    "reference": "Green, Sophie M.; Baird, Andy J.; Holden, Joseph; Reed, David; Birch, Kathryn; Jones, Peter (2017). An experimental study on the response of blanket bog vegetation and water tables to ditch blocking. Wetlands Ecology and Management 25(6), 703-716. https://doi.org/10.1007/s11273-017-9545-z",
+    "number": 15,
+    "reference": "Green, S.M.; Baird, A.J.; Holden, J.; Reed, D.; Birch, K.; Jones, P. (2017). An experimental study on the response of blanket bog vegetation and water tables to ditch blocking. Wetlands Ecology and Management 25(6), 703-716. https://doi.org/10.1007/s11273-017-9545-z",
     "urls": [
       "https://doi.org/10.1007/s11273-017-9545-z"
     ],
@@ -356,11 +360,12 @@
       "article_number": null,
       "original": "Green, Sophie M.; Baird, Andy J.; Holden, Joseph; Reed, David; Birch, Kathryn; Jones, Peter (2017). An experimental study on the response of blanket bog vegetation and water tables to ditch blocking. Wetlands Ecology and Management 25(6), 703-716. https://doi.org/10.1007/s11273-017-9545-z",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 17,
-    "reference": "Gullett, Philippa R.; Leslie, Colin; Mason, Richard; Ratcliffe, Phil; Sargent, Ian; Beck, Adele; Cameron, Tom; Cowie, Neil R.; Hetherington, David; MacDonell, Thomas; Moat, Tom; Moore, Peter; Teuten, Emma; Hancock, Mark H. (2023). Woodland expansion in the presence of deer: 30 years of evidence from the Cairngorms Connect landscape restoration partnership. Journal of Applied Ecology 60(11), 2298-2308. https://doi.org/10.1111/1365-2664.14501",
+    "number": 16,
+    "reference": "Gullett, P.R.; Leslie, C.; Mason, R.; Ratcliffe, P.; Sargent, I.; Beck, A.; Cameron, T.; Cowie, N.R.; Hetherington, D.; MacDonell, T.; Moat, T.; Moore, P.; Teuten, E.; Hancock, M.H. (2023). Woodland expansion in the presence of deer: 30 years of evidence from the Cairngorms Connect landscape restoration partnership. Journal of Applied Ecology 60(11), 2298-2308. https://doi.org/10.1111/1365-2664.14501",
     "urls": [
       "https://doi.org/10.1111/1365-2664.14501"
     ],
@@ -403,47 +408,11 @@
       "article_number": null,
       "original": "Gullett, Philippa R.; Leslie, Colin; Mason, Richard; Ratcliffe, Phil; Sargent, Ian; Beck, Adele; Cameron, Tom; Cowie, Neil R.; Hetherington, David; MacDonell, Thomas; Moat, Tom; Moore, Peter; Teuten, Emma; Hancock, Mark H. (2023). Woodland expansion in the presence of deer: 30 years of evidence from the Cairngorms Connect landscape restoration partnership. Journal of Applied Ecology 60(11), 2298-2308. https://doi.org/10.1111/1365-2664.14501",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 18,
-    "reference": "Hagler, James R; Thompson, Alison L; Stefanek, Melissa A; Machtley, Scott A (2018). Use of Body-Mounted Cameras to Enhance Data Collection: An Evaluation of Two Arthropod Sampling Techniques. Journal of Insect Science 18(2), Article 40, 1–8. https://doi.org/10.1093/jisesa/iey033",
-    "urls": [
-      "https://doi.org/10.1093/jisesa/iey033"
-    ],
-    "checked_on": "2026-12-07",
-    "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Crossref DOI metadata",
-    "metadata": {
-      "index": 17,
-      "doi": "10.1093/jisesa/iey033",
-      "title": "Use of Body-Mounted Cameras to Enhance Data Collection: An Evaluation of Two Arthropod Sampling Techniques",
-      "authors": [
-        "Hagler",
-        "Thompson",
-        "Stefanek",
-        "Machtley"
-      ],
-      "year": [
-        [
-          2018,
-          3,
-          1
-        ]
-      ],
-      "journal": [
-        "Journal of Insect Science"
-      ],
-      "volume": "18",
-      "issue": "2",
-      "page": null,
-      "article_number": null,
-      "original": "Hagler, James R; Thompson, Alison L; Stefanek, Melissa A; Machtley, Scott A (2018). Use of Body-Mounted Cameras to Enhance Data Collection: An Evaluation of Two Arthropod Sampling Techniques. Journal of Insect Science 18(2), Article 40, 1–8. https://doi.org/10.1093/jisesa/iey033",
-      "checked": "Crossref DOI metadata"
-    }
-  },
-  {
-    "number": 19,
+    "number": 17,
     "reference": "Holyoak, M.; Jarosik, V.; Novák, I. (1997). Weather‐induced changes in moth activity bias measurement of long‐term population dynamics from light trap samples. Entomologia Experimentalis et Applicata 83(3), 329-335. https://doi.org/10.1046/j.1570-7458.1997.00188.x",
     "urls": [
       "https://doi.org/10.1046/j.1570-7458.1997.00188.x"
@@ -451,21 +420,23 @@
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
     "method": "Primary publisher/author/institution record after Crossref rate limit",
-    "fallback": "https://www.des.ucdavis.edu/faculty/holyoak/MHpubs/Holyoak_et_al_Ent_Exp_Appl_1997.pdf"
+    "fallback": "https://www.des.ucdavis.edu/faculty/holyoak/MHpubs/Holyoak_et_al_Ent_Exp_Appl_1997.pdf",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 20,
+    "number": 18,
     "reference": "Joint Nature Conservation Committee (2010). Handbook for Phase 1 habitat survey – a technique for environmental audit. JNCC, Peterborough. 2010 reprint; minor corrections February 2016. https://data.jncc.gov.uk/data/9578d07b-e018-4c66-9c1b-47110f14df2a/handbook-phase-1-habitat-survey-revised-2016.pdf",
     "urls": [
       "https://data.jncc.gov.uk/data/9578d07b-e018-4c66-9c1b-47110f14df2a/handbook-phase-1-habitat-survey-revised-2016.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 21,
-    "reference": "Kahl, Stefan; Wood, Connor M.; Eibl, Maximilian; Klinck, Holger (2021). BirdNET: A deep learning solution for avian diversity monitoring. Ecological Informatics 61, 101236. https://doi.org/10.1016/j.ecoinf.2021.101236",
+    "number": 19,
+    "reference": "Kahl, S.; Wood, C.M.; Eibl, M.; Klinck, H. (2021). BirdNET: A deep learning solution for avian diversity monitoring. Ecological Informatics 61, 101236. https://doi.org/10.1016/j.ecoinf.2021.101236",
     "urls": [
       "https://doi.org/10.1016/j.ecoinf.2021.101236"
     ],
@@ -497,11 +468,12 @@
       "article_number": "101236",
       "original": "Kahl, Stefan; Wood, Connor M.; Eibl, Maximilian; Klinck, Holger (2021). BirdNET: A deep learning solution for avian diversity monitoring. Ecological Informatics 61, 101236. https://doi.org/10.1016/j.ecoinf.2021.101236",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 22,
-    "reference": "Kolowski, Joseph M.; Forrester, Tavis D. (2017). Camera trap placement and the potential for bias due to trails and other features. PLOS ONE 12(10), e0186679. https://doi.org/10.1371/journal.pone.0186679",
+    "number": 20,
+    "reference": "Kolowski, J.M.; Forrester, T.D. (2017). Camera trap placement and the potential for bias due to trails and other features. PLOS ONE 12(10), e0186679. https://doi.org/10.1371/journal.pone.0186679",
     "urls": [
       "https://doi.org/10.1371/journal.pone.0186679"
     ],
@@ -532,22 +504,35 @@
       "article_number": null,
       "original": "Kolowski, Joseph M.; Forrester, Tavis D. (2017). Camera trap placement and the potential for bias due to trails and other features. PLOS ONE 12(10), e0186679. https://doi.org/10.1371/journal.pone.0186679",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 23,
-    "reference": "MacKenzie, Darryl I.; Nichols, James D.; Lachman, Gideon B.; Droege, Sam; Royle, J. Andrew; Langtimm, Catherine A. (2002). Estimating site occupancy rates when detection probabilities are less than one. Ecology 83(8), 2248-2255. https://doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2",
+    "number": 21,
+    "reference": "Mac Aodha, O.; Martínez Balvanera, S.; Damstra, E.; Cooke, M.; Eichinski, P.; Browning, E.; Barataud, M.; Boughey, K.; Coles, R.; Giacomini, G.; Mac Swiney G., M.C.; Obrist, M.K.; Parsons, S.; Sattler, T.; Jones, K.E. (2022). Towards a General Approach for Bat Echolocation Detection and Classification. bioRxiv, 2022.12.14.520490, version 1 [preprint]. https://doi.org/10.1101/2022.12.14.520490",
+    "urls": [
+      "https://doi.org/10.1101/2022.12.14.520490"
+    ],
+    "checked_on": "2026-12-07",
+    "scope": "Developer citation block and original v1 preprint title/authors/date/abstract; no full-text reread claimed",
+    "method": "Author-maintained BatDetect2 repository, original bioRxiv record",
+    "version": "2022 v1 [preprint]"
+  },
+  {
+    "number": 22,
+    "reference": "MacKenzie, D.I.; Nichols, J.D.; Lachman, G.B.; Droege, S.; Royle, J.A.; Langtimm, C.A. (2002). Estimating site occupancy rates when detection probabilities are less than one. Ecology 83(8), 2248-2255. https://doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2",
     "urls": [
       "https://doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
     "method": "Primary publisher/author/institution record after Crossref rate limit",
-    "fallback": "https://pubs.usgs.gov/publication/5224176"
+    "fallback": "https://pubs.usgs.gov/publication/5224176",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 24,
-    "reference": "Maclean, Janet E.; Mitchell, Ruth J.; Burslem, David F. R. P.; Genney, David; Hall, Jeanette; Pakeman, Robin J. (2018). Understorey plant community composition reflects invasion history decades after invasive Rhododendron has been removed. Journal of Applied Ecology 55(2), 874-884. https://doi.org/10.1111/1365-2664.12973",
+    "number": 23,
+    "reference": "Maclean, J.E.; Mitchell, R.J.; Burslem, D.F.R.P.; Genney, D.; Hall, J.; Pakeman, R.J. (2018). Understorey plant community composition reflects invasion history decades after invasive Rhododendron has been removed. Journal of Applied Ecology 55(2), 874-884. https://doi.org/10.1111/1365-2664.12973",
     "urls": [
       "https://doi.org/10.1111/1365-2664.12973"
     ],
@@ -582,11 +567,12 @@
       "article_number": null,
       "original": "Maclean, Janet E.; Mitchell, Ruth J.; Burslem, David F. R. P.; Genney, David; Hall, Jeanette; Pakeman, Robin J. (2018). Understorey plant community composition reflects invasion history decades after invasive Rhododendron has been removed. Journal of Applied Ecology 55(2), 874-884. https://doi.org/10.1111/1365-2664.12973",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 25,
-    "reference": "Malm, Lisa E.; Pearce‐Higgins, James W.; Littlewood, Nick A.; Karley, Alison J.; Karaszewska, Ewa; Jaques, Robert; Pakeman, Robin J.; Redpath, Stephen M.; Evans, Darren M. (2020). Livestock grazing impacts components of the breeding productivity of a common upland insectivorous passerine: Results from a long-term experiment. Journal of Applied Ecology 57(8), 1514–1523. https://doi.org/10.1111/1365-2664.13647",
+    "number": 24,
+    "reference": "Malm, L.E.; Pearce‐Higgins, J.W.; Littlewood, N.A.; Karley, A.J.; Karaszewska, E.; Jaques, R.; Pakeman, R.J.; Redpath, S.M.; Evans, D.M. (2020). Livestock grazing impacts components of the breeding productivity of a common upland insectivorous passerine: Results from a long-term experiment. Journal of Applied Ecology 57(8), 1514–1523. https://doi.org/10.1111/1365-2664.13647",
     "urls": [
       "https://doi.org/10.1111/1365-2664.13647"
     ],
@@ -624,11 +610,12 @@
       "article_number": null,
       "original": "Malm, Lisa E.; Pearce‐Higgins, James W.; Littlewood, Nick A.; Karley, Alison J.; Karaszewska, Ewa; Jaques, Robert; Pakeman, Robin J.; Redpath, Stephen M.; Evans, Darren M. (2020). Livestock grazing impacts components of the breeding productivity of a common upland insectivorous passerine: Results from a long-term experiment. Journal of Applied Ecology 57(8), 1514–1523. https://doi.org/10.1111/1365-2664.13647",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 26,
-    "reference": "Marrs, R. H.; Watt, A. S. (2006). Biological Flora of the British Isles: Pteridium aquilinum (L.) Kuhn. Journal of Ecology 94(6), 1272-1321. https://doi.org/10.1111/j.1365-2745.2006.01177.x",
+    "number": 25,
+    "reference": "Marrs, R.H.; Watt, A.S. (2006). Biological Flora of the British Isles: Pteridium aquilinum (L.) Kuhn. Journal of Ecology 94(6), 1272-1321. https://doi.org/10.1111/j.1365-2745.2006.01177.x",
     "urls": [
       "https://doi.org/10.1111/j.1365-2745.2006.01177.x"
     ],
@@ -659,40 +646,44 @@
       "article_number": null,
       "original": "MARRS, R. H.; WATT, A. S. (2006). Biological Flora of the British Isles: Pteridium aquilinum (L.) Kuhn. Journal of Ecology 94(6), 1272-1321. https://doi.org/10.1111/j.1365-2745.2006.01177.x",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 27,
+    "number": 26,
     "reference": "NatureScot (2022). Peatland ACTION – Technical Compendium. Version produced November 2022; webpage updated 19 June 2024. https://www.nature.scot/doc/peatland-action-technical-compendium",
     "urls": [
       "https://www.nature.scot/doc/peatland-action-technical-compendium"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 28,
+    "number": 27,
     "reference": "NatureScot (2023). Mountains, heaths and bogs. Updated 30 January 2023. https://www.nature.scot/landscapes-and-habitats/habitat-types/mountains-heaths-and-bogs",
     "urls": [
       "https://www.nature.scot/landscapes-and-habitats/habitat-types/mountains-heaths-and-bogs"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 29,
+    "number": 28,
     "reference": "NatureScot (2025). Woodland expansion in the uplands. Updated 3 October 2025. https://www.nature.scot/professional-advice/land-and-sea-management/managing-land/upland-and-moorland/woodland-expansion-uplands",
     "urls": [
       "https://www.nature.scot/professional-advice/land-and-sea-management/managing-land/upland-and-moorland/woodland-expansion-uplands"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 30,
+    "number": 29,
     "reference": "NatureScot (2026). Red squirrel. Updated 20 October 2026. Accessed 7 December 2026. https://www.nature.scot/plants-animals-and-fungi/mammals/land-mammals/red-squirrel",
     "urls": [
       "https://www.nature.scot/plants-animals-and-fungi/mammals/land-mammals/red-squirrel"
@@ -700,10 +691,11 @@
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
     "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
-    "correction": "Updated20Oct2026; formerly n.d.-a"
+    "correction": "Updated20Oct2026; formerly n.d.-a",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 31,
+    "number": 30,
     "reference": "NatureScot (n.d.). Sites of Special Scientific Interest; Special Protection Areas [vector boundary datasets]. Official ArcGIS feature services, accessed 5 December 2026. SSSI: https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer/0 ; SPA: https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Special_Protection_Areas/FeatureServer/0 .",
     "urls": [
       "https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer/0",
@@ -711,31 +703,34 @@
     ],
     "checked_on": "2026-12-07",
     "scope": "Service identity/citation checked against saved official metadata, not a new boundary query",
-    "method": "Official service metadata preserved from 5 December independent overlap verification"
+    "method": "Official service metadata preserved from 5 December independent overlap verification",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 32,
+    "number": 31,
     "reference": "NatureScot; National Access Forum (2024). Managing public access in areas of wildlife sensitivity in Scotland: Guidance for land and recreation managers. April 2024. https://www.outdooraccess-scotland.scot/sites/default/files/2024-04/naf-guidance-managing-public-access-in-areas-of-wildlife-sensitivity-in-scotland-april-2024_1.pdf",
     "urls": [
       "https://www.outdooraccess-scotland.scot/sites/default/files/2024-04/naf-guidance-managing-public-access-in-areas-of-wildlife-sensitivity-in-scotland-april-2024_1.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 33,
+    "number": 32,
     "reference": "North Ayrshire Council (n.d.). Core Paths Plan: Map 1 – Lochranza; LDP2 Adopted Core Paths. Official plan map and spatial service; accessed 7 December 2026. https://www.north-ayrshire.gov.uk/Document-library/core-paths-plan-map1.pdf",
     "urls": [
       "https://www.north-ayrshire.gov.uk/Document-library/core-paths-plan-map1.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 34,
-    "reference": "Pakeman, Robin J.; Fielding, Debbie A.; Everts, Liese; Littlewood, Nick A. (2019). Long-term impacts of changed grazing regimes on the vegetation of heterogeneous upland grasslands. Journal of Applied Ecology 56(7), 1794–1805. https://doi.org/10.1111/1365-2664.13420",
+    "number": 33,
+    "reference": "Pakeman, R.J.; Fielding, D.A.; Everts, L.; Littlewood, N.A. (2019). Long-term impacts of changed grazing regimes on the vegetation of heterogeneous upland grasslands. Journal of Applied Ecology 56(7), 1794–1805. https://doi.org/10.1111/1365-2664.13420",
     "urls": [
       "https://doi.org/10.1111/1365-2664.13420"
     ],
@@ -768,10 +763,11 @@
       "article_number": null,
       "original": "Pakeman, Robin J.; Fielding, Debbie A.; Everts, Liese; Littlewood, Nick A. (2019). Long-term impacts of changed grazing regimes on the vegetation of heterogeneous upland grasslands. Journal of Applied Ecology 56(7), 1794–1805. https://doi.org/10.1111/1365-2664.13420",
       "checked": "Crossref DOI metadata"
-    }
+    },
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 35,
+    "number": 34,
     "reference": "Scottish Forestry (2026). Natural regeneration. Published 22 April 2025; updated 7 December 2026. Accessed 7 December 2026. https://www.forestry.gov.scot/natural-regeneration",
     "urls": [
       "https://www.forestry.gov.scot/natural-regeneration"
@@ -779,36 +775,40 @@
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
     "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
-    "correction": "Published22Apr2025, updated7Dec2026; formerly n.d."
+    "correction": "Published22Apr2025, updated7Dec2026; formerly n.d.",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 36,
+    "number": 35,
     "reference": "Scottish Natural Heritage (2003). Citation for Special Protection Area: Arran Moors (UK9003341). Official SPA citation, March 2003. https://www.nature.scot/sites/default/files/special-protection-area/8614/spa-citation.pdf",
     "urls": [
       "https://www.nature.scot/sites/default/files/special-protection-area/8614/spa-citation.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 37,
+    "number": 36,
     "reference": "Scottish Natural Heritage (2011a). Arran Northern Mountains Site of Special Scientific Interest: Citation. Site code 90; notification reviewed 28 January 2011. https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/sssi-citation.pdf",
     "urls": [
       "https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/sssi-citation.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   },
   {
-    "number": 38,
+    "number": 37,
     "reference": "Scottish Natural Heritage (2011b). Arran Northern Mountains Site of Special Scientific Interest: Site Management Statement. Site code 90; reviewed 28 January 2011, pp. 6, 8. https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/site-management-statement.pdf",
     "urls": [
       "https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/site-management-statement.pdf"
     ],
     "checked_on": "2026-12-07",
     "scope": "Bibliographic identity/date/source locator; prior evidence read scope retained",
-    "method": "Official agency/developer/publisher source, current webpage or dated document metadata"
+    "method": "Official agency/developer/publisher source, current webpage or dated document metadata",
+    "format_rechecked_on": "2026-12-07"
   }
 ]

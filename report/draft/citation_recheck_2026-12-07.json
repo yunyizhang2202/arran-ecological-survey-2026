@@ -1,0 +1,229 @@
+{
+  "checked_on": "2026-12-07",
+  "scope": "Read-only audit; no manuscript or reference edits authorised in this batch. Canonical v0.7 EN Markdown/Word/PDF and ZH Word/PDF checked.",
+  "manuscript_sha256": "05301fb03f77ca792a1bcc9ba1a7df708f97f35a0781e4c0c2a428151811ebcf",
+  "references": 38,
+  "unique_references": 38,
+  "journal_articles": 16,
+  "other_sources": 22,
+  "undated_entries": 8,
+  "matched_unique_cited_sources": 38,
+  "uncited_reference_keys": [],
+  "unmatched_citation_keys": [],
+  "source_keys": [
+    {
+      "author_key": "Anderson",
+      "year": "2017",
+      "uses": 1
+    },
+    {
+      "author_key": "Armstrong",
+      "year": "2025",
+      "uses": 2
+    },
+    {
+      "author_key": "Arran Deer Management Group",
+      "year": "n.d.",
+      "uses": 1
+    },
+    {
+      "author_key": "BatDetect2 developers",
+      "year": "n.d.",
+      "uses": 2
+    },
+    {
+      "author_key": "Bird Survey Guidelines",
+      "year": "n.d.",
+      "uses": 1
+    },
+    {
+      "author_key": "British Trust for Ornithology",
+      "year": "n.d.-a",
+      "uses": 1
+    },
+    {
+      "author_key": "British Trust for Ornithology",
+      "year": "n.d.-b",
+      "uses": 1
+    },
+    {
+      "author_key": "Carver",
+      "year": "2021",
+      "uses": 2
+    },
+    {
+      "author_key": "CIEEM",
+      "year": "2018",
+      "uses": 1
+    },
+    {
+      "author_key": "Clements",
+      "year": "2016",
+      "uses": 3
+    },
+    {
+      "author_key": "Cusack",
+      "year": "2015",
+      "uses": 1
+    },
+    {
+      "author_key": "Dennis",
+      "year": "2008",
+      "uses": 1
+    },
+    {
+      "author_key": "Environment Agency",
+      "year": "2017",
+      "uses": 1
+    },
+    {
+      "author_key": "Freshwater Habitats Trust",
+      "year": "n.d.",
+      "uses": 1
+    },
+    {
+      "author_key": "Friggens",
+      "year": "2020",
+      "uses": 1
+    },
+    {
+      "author_key": "Green",
+      "year": "2017",
+      "uses": 1
+    },
+    {
+      "author_key": "Gullett",
+      "year": "2023",
+      "uses": 2
+    },
+    {
+      "author_key": "Hagler",
+      "year": "2018",
+      "uses": 1
+    },
+    {
+      "author_key": "Holyoak",
+      "year": "1997",
+      "uses": 1
+    },
+    {
+      "author_key": "Joint Nature Conservation Committee",
+      "year": "2010",
+      "uses": 2
+    },
+    {
+      "author_key": "Kahl",
+      "year": "2021",
+      "uses": 2
+    },
+    {
+      "author_key": "Kolowski",
+      "year": "2017",
+      "uses": 1
+    },
+    {
+      "author_key": "MacKenzie",
+      "year": "2002",
+      "uses": 1
+    },
+    {
+      "author_key": "Maclean",
+      "year": "2018",
+      "uses": 2
+    },
+    {
+      "author_key": "Malm",
+      "year": "2020",
+      "uses": 1
+    },
+    {
+      "author_key": "Marrs",
+      "year": "2006",
+      "uses": 2
+    },
+    {
+      "author_key": "NatureScot",
+      "year": "2022",
+      "uses": 2
+    },
+    {
+      "author_key": "NatureScot",
+      "year": "2023",
+      "uses": 1
+    },
+    {
+      "author_key": "NatureScot",
+      "year": "2025",
+      "uses": 1
+    },
+    {
+      "author_key": "NatureScot",
+      "year": "2026",
+      "uses": 1
+    },
+    {
+      "author_key": "NatureScot",
+      "year": "n.d.",
+      "uses": 2
+    },
+    {
+      "author_key": "NatureScot",
+      "year": "2024",
+      "uses": 1
+    },
+    {
+      "author_key": "North Ayrshire Council",
+      "year": "n.d.",
+      "uses": 2
+    },
+    {
+      "author_key": "Pakeman",
+      "year": "2019",
+      "uses": 1
+    },
+    {
+      "author_key": "Scottish Forestry",
+      "year": "2026",
+      "uses": 1
+    },
+    {
+      "author_key": "Scottish Natural Heritage",
+      "year": "2003",
+      "uses": 2
+    },
+    {
+      "author_key": "Scottish Natural Heritage",
+      "year": "2011a",
+      "uses": 3
+    },
+    {
+      "author_key": "Scottish Natural Heritage",
+      "year": "2011b",
+      "uses": 2
+    }
+  ],
+  "findings": [
+    {
+      "priority": "citation_fit",
+      "source": "Hagler et al., 2018",
+      "finding": "Original paper compares sweep netting and vacuum suction in cotton, not sweep-netting versus branch beating. Broad sampling-efficiency principle is related, but citation is too indirect for the adjacent Arran comparison.",
+      "proposed_action": "Remove the parenthetical citation and the otherwise-unused reference; retain factual description and separate interpretation of the two Arran methods. No new analysis needed.",
+      "source_url": "https://www.ars.usda.gov/ARSUserFiles/20200500/Pubs%202018/Hagler%20et%20a.%20JIS2018.pdf"
+    },
+    {
+      "priority": "format",
+      "finding": "Personal author names mix full given names with initials; some web references include editorial verification descriptions.",
+      "proposed_action": "Standardise author-date reference formatting and remove verification commentary while keeping titles, dates, versions, access dates and locators."
+    },
+    {
+      "priority": "retain",
+      "finding": "Undated BTO accounts, software README, survey guidance and mapping sources can retain n.d.; a/b disambiguation is consistent. CIEEM explicitly requests a 2018 citation for version 1.3 (updated September 2024).",
+      "proposed_action": "Do not fabricate dates or change CIEEM to 2024."
+    }
+  ],
+  "review_mark_check": {
+    "canonical_en_zh_body_headers_comments_metadata": "No author-review/draft submission banner or comments/revision marks found in v0.7. Legitimate references to the August 2016 draft management plan and AI draft assistance remain.",
+    "user_reported_copy": "User still sees a review/draft label; its location and actual file version are unverified. Keep pending; do not declare all delivered copies clean."
+  },
+  "consistency": "EN and ZH Word reference lists identical (38 entries); Markdown differs only in hyphen glyph normalisation."
+}

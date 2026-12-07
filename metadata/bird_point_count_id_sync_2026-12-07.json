@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-07",
+  "source": "SharePoint Bird and Bat Group, Sampling Events A2:A13, direct browser cell read",
+  "scope": "Twelve point-count event IDs only; not a complete new workbook download or a new acoustic-result check",
+  "all_twelve_slope_prefixes_match_existing_assignment": true,
+  "snapshot_eventID_retained": true,
+  "current_eventID_field_added": true,
+  "observation_values_locations_and_summary_counts_unchanged": true,
+  "files": [
+    {
+      "file": "results/current/birds_bats/event_inventory.csv",
+      "rows": 65
+    },
+    {
+      "file": "results/current/birds_bats/event_taxon_detection_cells.csv",
+      "rows": 515
+    },
+    {
+      "file": "results/current/birds_bats/occurrences.csv",
+      "rows": 522
+    },
+    {
+      "file": "results/current/birds_bats/point_count_visits.csv",
+      "rows": 12
+    },
+    {
+      "file": "results/current/birds_bats/repeated_label_cells.csv",
+      "rows": 2
+    },
+    {
+      "file": "results/current/birds_bats/zero_status_positive_quantities.csv",
+      "rows": 137
+    },
+    {
+      "file": "results/bird_bat_integration/event_location_and_recording_status.csv",
+      "rows": 65
+    }
+  ]
+}

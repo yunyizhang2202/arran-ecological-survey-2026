@@ -1,3 +1,5 @@
+7 December naming update: bird/bat CSVs retain the dated `eventID` and add `current_eventID` for the shared workbook names. All twelve point-count slope prefixes match prior assignments; observations and counts are unchanged. After rebuilding dated inputs, run `python scripts/sync_bird_point_count_ids.py`.
+
 # Current descriptive analyses
 
 Rebuilt from the preserved 24-November XLSX snapshots and the insect / bird-bat online

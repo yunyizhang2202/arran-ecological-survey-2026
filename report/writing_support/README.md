@@ -1,3 +1,5 @@
+Current English report: [final version, 7 December 2026](../draft/README.md). Plain-language summary, layout and 37 references checked. Chinese v0.7 remains archived. Historical preparation notes follow.
+
 Current manuscript updated 7 December 2026: [v0.7, A4 report and submission checks](../draft/README.md). Historical survey findings, the 48-entry target-note index and corrected reference metadata are now explicit. The source snapshots and earlier work below remain historical.
 
 # Methods／Results：作者事实工作入口

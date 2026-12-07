@@ -1,3 +1,5 @@
+Current English report: [final version, 7 December 2026](draft/README.md). Plain-language summary, layout and 37 references checked. Chinese v0.7 remains archived. Historical preparation notes follow.
+
 # Report preparation
 
 This directory contains the complete English report, its sources and historical

@@ -181,6 +181,11 @@ def main():
     doc = Document()
     base.setup(doc)
     doc.styles['Bibliography'].paragraph_format.keep_together = True
+    if args.submission_final:
+        doc.styles['Bibliography'].paragraph_format.space_after = Pt(1.5)
+        doc.styles['Normal'].paragraph_format.space_after = Pt(5)
+        for name in ['Heading 1', 'Heading 2']:
+            doc.styles[name].paragraph_format.space_before = Pt(10)
     header = doc.sections[0].header.paragraphs[0]
     header.clear()
     base.inline(header, 'Rewilding choices at Lochranza' if args.submission_final
@@ -212,6 +217,22 @@ def main():
             for row in table.rows:
                 for cell, width in zip(row.cells, widths):
                     cell.width = width
+        widths = [Mm(x) for x in [28, 35, 75, 79, 46.98]]
+        for column, width in zip(doc.tables[1].columns, widths):
+            column.width = width
+        for row in doc.tables[1].rows:
+            for cell, width in zip(row.cells, widths):
+                cell.width = width
+                for edge in ['top', 'bottom']:
+                    cell._tc.tcPr.find(qn('w:tcMar')).find(qn('w:' + edge)).set(qn('w:w'), '20')
+        doc.sections[3].top_margin = doc.sections[3].bottom_margin = Mm(10)
+        for paragraph in doc.paragraphs:
+            if paragraph.text.startswith('Notes. Predicted effects'):
+                paragraph.paragraph_format.space_before = Pt(0)
+            elif paragraph.text == 'Supporting information':
+                paragraph.paragraph_format.space_before = Pt(3)
+            elif paragraph.text.startswith(('Survey data, metadata', 'Use of AI tools.')):
+                paragraph.paragraph_format.space_after = Pt(2)
     doc.core_properties.author = '' if args.submission_final else 'Arran report author'
     doc.core_properties.title = args.title
     doc.core_properties.comments = ('' if args.submission_final else

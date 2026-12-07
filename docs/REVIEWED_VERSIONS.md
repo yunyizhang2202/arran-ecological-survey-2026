@@ -1,3 +1,9 @@
+# Final English revision — 7 December 2026
+
+6,175 prose words including 180-word summary; 37 references; 18 pages. [Final report](../report/draft/README.md). Chinese v0.7 is historical. Visual and source checks: [QA](../report/draft/full_report_QA_2026-12-05.json).
+
+---
+
 # Reviewed versions and historical snapshots
 
 | Evidence stage | Commit/source | Meaning |

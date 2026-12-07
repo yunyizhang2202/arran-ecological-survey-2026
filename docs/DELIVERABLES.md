@@ -2,15 +2,17 @@
 
 历史2026-12-05：英文v0.4完成MINIMAL-AUTHOR-REVISION精简版r2及D32定向核对，同名可编辑Word及21页PDF已更新。正文含摘要6141词、36引用、两图两表；仅简化NA文字、补独立保护地交集和明确South分阶段恢复首选/North现管理的后果。原主线与资源取舍保留，未宣称恢复成效或正式提交。v0.3可由提交b65ab614回溯，旧稿与证据包保留。
 
-当前2026-12-07：英文v0.7及同步中文版完成提交收尾。A4纵向正文、横向表格，删除审阅标记；补118词既往调查结果、48条notes索引和仓库入口及工具说明，复核并校正文献。正文含摘要6153词，另52词补充说明；摘要177词，38项引用。英文22页，中文版25页。仓库仍为私有，提交时需确保评分者可访问。
+历史2026-12-07上午：英文v0.7及同步中文版完成提交收尾。A4纵向正文、横向表格，删除审阅标记；补118词既往调查结果、48条notes索引和仓库入口及工具说明，复核并校正文献。正文含摘要6153词，另52词补充说明；摘要177词，38项引用。英文22页，中文版25页。仓库仍为私有，提交时需确保评分者可访问。
+
+当前英文最终稿：6,175词正文（含180词通俗摘要）、37项参考文献、18页A4 Word/PDF。已合并摘要、留白、标记、AudioMoth选点与引用修改；中文版不再更新。入口：[英文最终稿](../report/draft/README.md)。
 
 ## 建议阅读顺序
 
-先读[完整英文稿唯一当前入口](../report/draft/README.md)：实际Word/PDF、MD、80条来源、38项BibTeX及本轮内容/排版检查。以下是保留的证据/准备材料：
+先读[完整英文稿唯一当前入口](../report/draft/README.md)：实际Word/PDF、MD、81条来源、37项BibTeX及本轮内容/排版检查。以下是保留的证据/准备材料：
 
 1. [四页联合审阅PDF](../report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf)：原尺寸C1/C2、动物事实表及六主情景建议简表。
 2. [两页中文工作提纲](../report/references/snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf)：当前Results/Discussion准备，与L27A冻结内容对齐。
-3. [27日建议工作页](../report/references/snapshot_2026-11-27/recommendation_brief_2026-11-27_ZH.md)：保留当时South小试暂定优先的推理；当前明确选址见v0.7，不把旧未区分状态当现稿结论；[文献入口](../report/references/README.md)。
+3. [27日建议工作页](../report/references/snapshot_2026-11-27/recommendation_brief_2026-11-27_ZH.md)：保留当时South小试暂定优先的推理；当前明确选址见英文最终稿，不把旧未区分状态当现稿结论；[文献入口](../report/references/README.md)。
 4. [28条数字与来源](../mapping/report_candidates/core_numbers_and_sources.csv)：保留原20条，新增8条焦点动物条目；核对单位、分母和来源。
 5. [27日动物与六情景事实包](../results/report_preparation/README.md)：一页英文事实表、8条焦点登记、34条动物源链接、六主情景及植物源行；Camera1在两地块外的限制明确保留。
 

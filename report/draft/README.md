@@ -1,3 +1,24 @@
+# Final English report — 7 December 2026
+
+The final English version retains the selected title and South-first phased restoration recommendation. Prose including the 180-word executive summary is **6,175 words**; supporting information adds 55 words. The report has 18 pages, two original maps, two editable A4 landscape tables and 37 cited references. The Chinese v0.7 is an archived review copy and was not updated, as requested.
+
+| Final material | File |
+| --- | --- |
+| Editable English report | [Word](full_report_2026-12-05_EN.docx) |
+| Same-text English report | [PDF](full_report_2026-12-05_EN.pdf) |
+| Canonical text | [Markdown](full_report_2026-12-05_EN.md) |
+| 37 references | [BibTeX](full_report_references_2026-12-05.bib) / [metadata audit](reference_audit_2026-12-07.json) |
+| 81 source locators | [Crosswalk](full_report_source_crosswalk_2026-12-05.csv) |
+| Content and layout checks | [QA](full_report_QA_2026-12-05.json) / [final changes](final_english_revision_2026-12-07.md) |
+
+The executive summary is in plain language. Narrative continues before the tables and full-width figures; the original map artwork and Times New Roman font files are preserved. AudioMoth mounting constraints are stated once in Methods. The indirect Hagler citation was removed, the BatDetect2 README citation was replaced by its developer-recommended 2022 method preprint, and personal author names and reference formatting were standardised.
+
+The original date in filenames is historical. Downloaded final files are named Arran_Report_Final_EN. The shared-workbook point-count IDs were checked individually: all twelve NS/SS prefixes match the existing assignments. Current result tables retain snapshot eventID for joins and add current_eventID; see [aliases](../../metadata/bird_point_count_id_updates_2026-12-07.csv). After rebuilding the dated bird tables and location joins, run `python scripts/sync_bird_point_count_ids.py` to expose those names again.
+
+The repository remains private. Submission and assessor access remain separate actions; this finalisation does not submit work or change visibility. Earlier versions below are historical.
+
+---
+
 # Current English report — v0.7, A4 submission preparation
 
 Updated 7 December 2026. The title, South-first phased recommendation and 177-word lay summary are retained. Body prose including summary is **6,153 words**, with a further 52 words of supporting information; both remain below the 8,000-word limit. English Word/PDF has 22 pages; the complete Chinese copy has 25 pages.
