@@ -1,4 +1,27 @@
-# Current complete English review draft — v0.5
+# Current complete English review draft — v0.6
+
+Updated 7 December 2026 following the author's nine corrections. Selected title: **Rewilding choices at Lochranza: an ecological assessment of two candidate sites**. South-first phased restoration and the existing ecological argument remain.
+
+| Current deliverable | File |
+| --- | --- |
+| Editable English Word, 22 pages | [Word](full_report_2026-12-05_EN.docx) |
+| Same-text reading copy | [PDF](full_report_2026-12-05_EN.pdf) |
+| Canonical wording, with inline exhibits | [Markdown](full_report_2026-12-05_EN.md) |
+| 76 source locators, including the author's actual light-trap timing confirmation | [Source crosswalk](full_report_source_crosswalk_2026-12-05.csv) |
+| Unchanged 36 references | [BibTeX](full_report_references_2026-12-05.bib) |
+| Nine corrections and verification | [Correction note](author_corrections_2026-12-07_ZH.md) / [current QA](full_report_QA_2026-12-05.json) |
+
+English prose including summary: **5,959 words** (summary 177; Introduction 436; Methods 1,198; Results 1,014; Discussion 3,134). The initial full-draft date remains in filenames; the version/date inside identify the current revision. The complete Chinese v0.6 review Word has 25 pages and is delivered separately to the author.
+
+Uncertain team headcounts are omitted; the division of survey work remains. Light traps actually operated 19:30–07:30, 12 hours per trap, following the participant's 7 December confirmation. Repetitive qualifications identified by the author are removed or shortened. Eleven of 64 prose/summary paragraphs changed; 53 are exact. The references, map artwork and Table 2 content are unchanged. Table 1 timing/effort cells and its note are synchronised.
+
+Table 1 follows the opening Methods paragraph (English p3; Chinese pp3–4). Figure 1 follows the first habitat-results paragraph (English p7; Chinese p9), Figure 2 follows the spatial synthesis (English p9; Chinese p11), and Table 2 follows the opening impact discussion (English pp12–13; Chinese pp14–15). References finish the article. Tables remain editable and use landscape sections. The formatter also reproduces this inline structure directly from the canonical Markdown.
+
+Input v0.5 is recoverable from [a88585bd](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/a88585bdb2601314a8110468bd2e96b9a1ca432b/report/draft). The following notes are historical; their counts, layout and completion statements apply to their own versions.
+
+---
+
+# Historical complete English review draft — v0.5
 
 Updated 7 December 2026, scoped author expression revision. South-first phased restoration remains the recommendation. Six of 64 prose/summary paragraphs were edited; 58 are exact. The introduction, methods, results, references, maps and native tables are unchanged. No additional analysis or weekly-briefing citation was added.
 

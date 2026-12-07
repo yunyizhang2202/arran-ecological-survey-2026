@@ -3,19 +3,19 @@
 Survey data, descriptive analyses, QGIS maps and report-preparation evidence for
 the two candidate rewilding plots near Lochranza, Isle of Arran.
 
-**Current stage: scoped author expression revision, 7 December.** English v0.5
-clarifies the South-first recommendation, foregrounds management consequences of
-animal records, and ends with establishment outcomes and action. Six prose
-paragraphs changed; the remaining 58, evidence, maps and tables are unchanged.
-The complete Chinese review copy has been synchronised. Same-text English
-Markdown, Word and PDF are ready for author review; no school submission.
+**Current stage: author corrections and inline figures/tables, 7 December.**
+English v0.6 uses the author-selected title, omits uncertain team headcounts,
+records the participant-confirmed 12-hour light-trap duration, and removes
+repetitive qualifications. Both maps and both editable tables now appear beside
+the relevant discussion in English and Chinese. Same-text English Markdown,
+Word and PDF and the Chinese review copy are ready for author review.
 
 ## Start here
 
 | What you need | Entry point |
 | --- | --- |
 | Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
-| Complete English v0.5: 6,046 prose words including 177-word summary; reviewed Word/PDF | [Read or edit the full draft](report/draft/README.md) |
+| Complete English v0.6: 5,959 prose words including 177-word summary; reviewed Word/PDF | [Read or edit the full draft](report/draft/README.md) |
 | Original plot areas and official SSSI/SPA intersections, reproducible small check | [Four-row CSV, sources and method](results/spatial_verification/README.md) |
 | Methods/Results facts, original L28C workpages and current missing-data wording | [Writing sources](report/writing_support/README.md) |
 | Manuscript figures, editable tables and English captions | [Current selection](report/manuscript_setup/figure_table_manifest.md) |

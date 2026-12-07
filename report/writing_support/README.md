@@ -1,4 +1,4 @@
-Current manuscript updated 7 December 2026: [v0.5, scoped six-paragraph author revision](../draft/README.md). Source evidence below is unchanged; previous v0.4 revision details remain historical.
+Current manuscript updated 7 December 2026: [v0.6, author corrections and inline exhibits](../draft/README.md). The light-trap duration is now participant-confirmed as 12 actual hours per trap. Source snapshots and earlier revision details below remain historical.
 
 # Methods／Results：作者事实工作入口
 

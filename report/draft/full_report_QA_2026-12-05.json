@@ -1,6 +1,54 @@
 {
-  "source_sha256": "365bbe0fc8e158429979f155dc0c212a4dfc6277b75d94f12cd34c5363986d9f",
-  "source_prose_and_reference_blocks_retained_in_order": true,
+  "version": "v0.6",
+  "date": "2026-12-07",
+  "input_main": "a88585bdb2601314a8110468bd2e96b9a1ca432b",
+  "source_sha256": "37fdab23457b854dcee5b8223fc49bc8205567dd42189dee57d70371efaa7f7e",
+  "review_scope": "Author-selected title, nine corrections, bilingual inline exhibit layout; no new ecological analysis or literature.",
+  "content_review": "Coordinator self-review; not a new independent L32/D32 review",
+  "title_selected_by_user": {
+    "en": "Rewilding choices at Lochranza: an ecological assessment of two candidate sites",
+    "zh": "洛赫兰扎的再野化选择：两处候选地块的生态评估"
+  },
+  "targeted_diff": {
+    "changed_prose_paragraphs": 11,
+    "unchanged_prose_paragraphs": 53,
+    "changed_prose_indices_v05": [
+      12,
+      14,
+      18,
+      23,
+      24,
+      27,
+      42,
+      43,
+      45,
+      46,
+      62
+    ],
+    "source_rows": 76
+  },
+  "word_counts": {
+    "Executive lay summary": 177,
+    "Introduction": 436,
+    "Methods": 1198,
+    "Results": 1014,
+    "Discussion": 3134,
+    "References": 988,
+    "prose_including_lay": 5959
+  },
+  "bibliography_entries": 36,
+  "references_unchanged_from_v05": true,
+  "staff_counts": "Omitted; no complete exact record found, no uncertain remainder entered as fact",
+  "light_trap_duration": "Participant-confirmed 12 actual hours per trap, 19:30–07:30",
+  "figures": 2,
+  "editable_tables": 2,
+  "table_rows": [
+    11,
+    7
+  ],
+  "table_2_content_and_native_xml_unchanged": true,
+  "table_1_changed_cells": 9,
+  "table_1_note_synchronised": true,
   "styles_pt": {
     "Normal": 12.0,
     "Heading 1": 15.0,
@@ -9,266 +57,12 @@
     "Bibliography": 10.5,
     "Caption": 10.5
   },
-  "figures": 2,
-  "editable_tables": 2,
-  "table_rows": [
-    11,
-    7
-  ],
   "embedded_font_parts": [
     "word/fonts/Times.TTF.odttf",
     "word/fonts/Timesbd.TTF.odttf",
     "word/fonts/Timesi.TTF.odttf",
     "word/fonts/Timesbi.TTF.odttf"
   ],
-  "pdf_fonts": {
-    "TimesNewRomanPSMT": 61688,
-    "TimesNewRomanPS-BoldMT": 1187,
-    "TimesNewRomanPS-ItalicMT": 394
-  },
-  "pages": [
-    {
-      "page": 1,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3315,
-      "outside_page_text": []
-    },
-    {
-      "page": 2,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3455,
-      "outside_page_text": []
-    },
-    {
-      "page": 3,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3460,
-      "outside_page_text": []
-    },
-    {
-      "page": 4,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3665,
-      "outside_page_text": []
-    },
-    {
-      "page": 5,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3264,
-      "outside_page_text": []
-    },
-    {
-      "page": 6,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3444,
-      "outside_page_text": []
-    },
-    {
-      "page": 7,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3654,
-      "outside_page_text": []
-    },
-    {
-      "page": 8,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3801,
-      "outside_page_text": []
-    },
-    {
-      "page": 9,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3797,
-      "outside_page_text": []
-    },
-    {
-      "page": 10,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3813,
-      "outside_page_text": []
-    },
-    {
-      "page": 11,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 3683,
-      "outside_page_text": []
-    },
-    {
-      "page": 12,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 4005,
-      "outside_page_text": []
-    },
-    {
-      "page": 13,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 2410,
-      "outside_page_text": []
-    },
-    {
-      "page": 14,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 4119,
-      "outside_page_text": []
-    },
-    {
-      "page": 15,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 4044,
-      "outside_page_text": []
-    },
-    {
-      "page": 16,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 1587,
-      "outside_page_text": []
-    },
-    {
-      "page": 17,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 708,
-      "outside_page_text": []
-    },
-    {
-      "page": 18,
-      "width_pt": 612.0,
-      "height_pt": 792.0,
-      "characters": 850,
-      "outside_page_text": []
-    },
-    {
-      "page": 19,
-      "width_pt": 792.0,
-      "height_pt": 612.0,
-      "characters": 3038,
-      "outside_page_text": []
-    },
-    {
-      "page": 20,
-      "width_pt": 792.0,
-      "height_pt": 612.0,
-      "characters": 2833,
-      "outside_page_text": []
-    },
-    {
-      "page": 21,
-      "width_pt": 792.0,
-      "height_pt": 612.0,
-      "characters": 1222,
-      "outside_page_text": []
-    }
-  ],
-  "replacement_glyph_pages": [],
-  "version": "v0.5",
-  "date": "2026-12-07",
-  "input_main": "35459e42bad599363b9644e3753c6913baab00a1",
-  "spatial_evidence_commit": "55760b9a45e4e96f2d5b3c13b294e3f2e6e1d27e",
-  "review_scope": "Six authorised prose edits and bilingual/layout review; no new analysis or literature.",
-  "content_review": "Coordinator self-review passed; not a new independent D32 review",
-  "targeted_diff": {
-    "changed_prose_paragraph_ids": [
-      "S0.2",
-      "D1.4",
-      "D1.5",
-      "D1.6",
-      "D3.1",
-      "D3.8"
-    ],
-    "changed_prose_paragraphs": 6,
-    "unchanged_prose_paragraphs": 58,
-    "body_paragraphs": 64,
-    "source_rows": 75,
-    "unchanged_Introduction_Methods_Results_references_tables_captions": true
-  },
-  "word_counts": {
-    "Executive lay summary": 177,
-    "Introduction": 436,
-    "Methods": 1225,
-    "Results": 1053,
-    "Discussion": 3155,
-    "References": 988,
-    "prose_including_lay": 6046
-  },
-  "bibliography_entries": 36,
-  "original_35_bibtex_blocks_unchanged": true,
-  "all_table_cells_match_markdown_after_markup_and_whitespace_normalisation": true,
-  "page_comparison": {
-    "English": {
-      "identical_to_v04_pages": [
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21
-      ],
-      "changed_pages_viewed": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    "Chinese": {
-      "identical_to_v04_pages": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24
-      ],
-      "changed_pages_viewed": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    }
-  },
-  "visual_review": "English pages1–13 and Chinese pages1–15 viewed at full render size. Remaining pages pixel-identical to reviewed v0.4 pages. No clipping, overlap or missing glyph observed.",
   "font_identity": [
     {
       "postscript_name": "TimesNewRomanPSMT",
@@ -287,43 +81,325 @@
       "sha256": "192e1b0d18e90334e999a99f8c32808d6a2e74b3698b8cd90c943c2249a46549"
     }
   ],
-  "embedded_font_roundtrip_sha256_verified": true,
-  "formatting_change": "Six paragraphs and version date replaced while preserving template paragraph/run properties; no font-size change.",
+  "media_and_embedded_fonts_unchanged": true,
+  "formatting_change": "Two figures and two native tables moved to appropriate inline anchors; five alternating portrait/landscape sections; references last.",
+  "exhibit_pages": {
+    "English": {
+      "T1": [
+        3
+      ],
+      "F1": [
+        7
+      ],
+      "F2": [
+        9
+      ],
+      "T2": [
+        12,
+        13
+      ]
+    },
+    "Chinese": {
+      "T1": [
+        3,
+        4
+      ],
+      "F1": [
+        9
+      ],
+      "F2": [
+        11
+      ],
+      "T2": [
+        14,
+        15
+      ]
+    }
+  },
+  "markdown_formatter_rebuild_paragraphs_and_table_cells_exact": true,
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3344,
+      "outside_page_text": []
+    },
+    {
+      "page": 2,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 1956,
+      "outside_page_text": []
+    },
+    {
+      "page": 3,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "characters": 2774,
+      "outside_page_text": []
+    },
+    {
+      "page": 4,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3607,
+      "outside_page_text": []
+    },
+    {
+      "page": 5,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3468,
+      "outside_page_text": []
+    },
+    {
+      "page": 6,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3378,
+      "outside_page_text": []
+    },
+    {
+      "page": 7,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 1318,
+      "outside_page_text": []
+    },
+    {
+      "page": 8,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 1124,
+      "outside_page_text": []
+    },
+    {
+      "page": 9,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 1189,
+      "outside_page_text": []
+    },
+    {
+      "page": 10,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3446,
+      "outside_page_text": []
+    },
+    {
+      "page": 11,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 1055,
+      "outside_page_text": []
+    },
+    {
+      "page": 12,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "characters": 2833,
+      "outside_page_text": []
+    },
+    {
+      "page": 13,
+      "width_pt": 792.0,
+      "height_pt": 612.0,
+      "characters": 1222,
+      "outside_page_text": []
+    },
+    {
+      "page": 14,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3743,
+      "outside_page_text": []
+    },
+    {
+      "page": 15,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3786,
+      "outside_page_text": []
+    },
+    {
+      "page": 16,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3892,
+      "outside_page_text": []
+    },
+    {
+      "page": 17,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3684,
+      "outside_page_text": []
+    },
+    {
+      "page": 18,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3999,
+      "outside_page_text": []
+    },
+    {
+      "page": 19,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 3093,
+      "outside_page_text": []
+    },
+    {
+      "page": 20,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 4119,
+      "outside_page_text": []
+    },
+    {
+      "page": 21,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 4044,
+      "outside_page_text": []
+    },
+    {
+      "page": 22,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "characters": 1587,
+      "outside_page_text": []
+    }
+  ],
+  "pdf_fonts": {
+    "TimesNewRomanPSMT": 60195,
+    "TimesNewRomanPS-BoldMT": 1188,
+    "TimesNewRomanPS-ItalicMT": 394
+  },
+  "replacement_glyph_pages": [],
+  "page_comparison": {
+    "en": {
+      "pages": 22,
+      "body_images_identical_except_footer_to_v05": {
+        "13": 21,
+        "20": 14,
+        "21": 15,
+        "22": 16
+      },
+      "pages_requiring_visual_review": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "boundary_issues": [],
+      "landscape_pages": [
+        3,
+        12,
+        13
+      ]
+    },
+    "zh": {
+      "pages": 25,
+      "body_images_identical_except_footer_to_v05": {
+        "11": 20,
+        "15": 24,
+        "21": 14,
+        "22": 15,
+        "23": 16,
+        "24": 17,
+        "25": 18
+      },
+      "pages_requiring_visual_review": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "boundary_issues": [],
+      "landscape_pages": [
+        3,
+        4,
+        14,
+        15
+      ]
+    }
+  },
+  "visual_review": "All 18 changed English pages and all 18 changed Chinese pages viewed, including paired reduced-page review sheets. Remaining page bodies are pixel-identical to previously reviewed v0.5 pages excluding footer page numbers. Page bounds and replacement glyphs checked on all 47 pages. No observed clipping or overlap.",
   "source_rule_check": "Direct raw birds_bats.xlsx README!B31 checked; failed/no-WAV periods coded NA is group rule, not individual cause confirmation for every NA.",
   "assignment_check": "Actual ProfSkills_Assignment_Brief.pdf read: one-of-two candidate sites; which(if any). Other-plot current management is stated comparison, not a separately quoted brief rule.",
   "artifacts": {
     "full_report_2026-12-05_EN.md": {
-      "bytes": 62342,
-      "sha256": "98fb15dc09fe76bf05242e0bbe9eb3500e7f5fe7e19b3944d7542a8f7a6e7beb"
+      "bytes": 61537,
+      "sha256": "37fdab23457b854dcee5b8223fc49bc8205567dd42189dee57d70371efaa7f7e"
     },
     "full_report_source_crosswalk_2026-12-05.csv": {
-      "bytes": 112449,
-      "sha256": "127711699c8dd7e732641c013a26f09c672dbb10cd3b880059a55a3700daf905"
+      "bytes": 114710,
+      "sha256": "40be13e5d59638eb61d69254964e7fdd05bb5ae2bb8129e2d4616e459d9ae28d"
     },
     "full_report_references_2026-12-05.bib": {
       "bytes": 14954,
       "sha256": "67c30f2c08e02d2b00482b7173fc185f72c18767a990879c4c4f85e311fe3d83"
     },
     "full_report_2026-12-05_EN.docx": {
-      "bytes": 1476118,
-      "sha256": "dbab32481195f83da3e54dcf9e4f8b1f4634c8f30c4e7ba0dbac54abb1200489"
+      "bytes": 1476727,
+      "sha256": "f19edb3ab80458521dc49ab896cee265dd91d9d009ed8e0b7af258f962e170b8"
     },
     "full_report_2026-12-05_EN.pdf": {
-      "bytes": 755253,
-      "sha256": "3c56dd49523225eed53faa436d643ef09d440687ec0cc9de45c7388caf668fc6"
+      "bytes": 755584,
+      "sha256": "0bb1c84f4abcd427a17c8e51c5564175d5eb241020371e203c19ec8a4dbecaf0"
     }
   },
   "protection": {
-    "historical_v04_recoverable_commit": "35459e42bad599363b9644e3753c6913baab00a1",
+    "historical_v05_recoverable_commit": "a88585bdb2601314a8110468bd2e96b9a1ca432b",
     "source_data_results_maps_unmodified_by_this_revision": true,
     "three_preexisting_unstaged_gpkg_files_excluded_from_commit": true
   },
   "new_literature_or_analyses": false,
   "Chinese_copy": {
-    "filename": "Arran_Report_v0_5_ZH.docx",
-    "pages": 24,
-    "library_file_id": "libfile_4eecddfd23b48191b1f8382165a0a038",
-    "bytes": 1478339,
-    "sha256": "0188c882d8a7f33cc3ddd46ff59dca23182c23cb5fbb5c68ba1c502d8d0ef136"
+    "filename": "Arran_Report_v0_6_ZH.docx",
+    "pages": 25,
+    "library_file_id": "libfile_6947d890bd0c8191a4aa66738cf6343e",
+    "bytes": 1478777,
+    "sha256": "a35306462620b202c0fb44ae220d5eb5b61018f48cb5376884f7c515a6091526",
+    "replacement_glyph_pages": [],
+    "pdf_fonts": {
+      "NotoSerifCJKsc-Regular": 14190,
+      "TimesNewRomanPSMT": 11885,
+      "NotoSerifCJKsc-Bold": 357,
+      "TimesNewRomanPS-BoldMT": 4,
+      "LinuxLibertineG": 2,
+      "TimesNewRomanPS-ItalicMT": 310
+    }
   }
 }

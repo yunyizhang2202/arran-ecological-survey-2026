@@ -103,6 +103,61 @@ def add_exhibits(doc, material):
     add_source_table(doc, 2, material)
 
 
+def add_inline_body(doc, text):
+    """Render current manuscripts with exhibits at their reading positions."""
+    blocks = [b.strip() for b in re.split(r'\n\s*\n', text.strip()) if b.strip()]
+    references = False
+    index = 0
+    while index < len(blocks):
+        block = blocks[index]
+        table_match = re.fullmatch(r'## Table ([12])\. .+', block)
+        figure_match = re.fullmatch(r'!\[Figure ([12])\]\(.+\)', block)
+        if table_match:
+            section = doc.add_section(WD_SECTION.NEW_PAGE)
+            section.orientation = WD_ORIENT.LANDSCAPE
+            section.page_width, section.page_height = Inches(11), Inches(8.5)
+            section.left_margin = section.right_margin = Inches(.65)
+            section.top_margin = section.bottom_margin = Inches(.5)
+            add_source_table(doc, int(table_match.group(1)), text)
+            section = doc.add_section(WD_SECTION.NEW_PAGE)
+            section.orientation = WD_ORIENT.PORTRAIT
+            section.page_width, section.page_height = Inches(8.5), Inches(11)
+            section.left_margin = section.right_margin = Inches(.9)
+            section.top_margin = section.bottom_margin = Inches(.8)
+            if not blocks[index + 1].startswith('|') or not blocks[index + 2].startswith('Notes.'):
+                raise ValueError('Inline table must be followed by its rows and note')
+            index += 3
+            continue
+        if figure_match:
+            number = int(figure_match.group(1))
+            filename = 'C1_Habitat_Evidence.png' if number == 1 else 'C2_Management_Access.png'
+            doc.add_heading('Figure '+str(number), level=1)
+            paragraph = doc.add_paragraph()
+            paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            paragraph.paragraph_format.keep_with_next = True
+            paragraph.paragraph_format.space_after = Pt(4)
+            paragraph.add_run().add_picture(str(base.ROOT/'mapping/report_candidates/exports'/filename), width=Mm(170))
+            caption = blocks[index + 1]
+            if not caption.startswith('Figure '+str(number)+'.'):
+                raise ValueError('Inline figure must be followed by its caption')
+            paragraph = doc.add_paragraph(style='Caption')
+            paragraph.paragraph_format.keep_together = True
+            base.inline(paragraph, caption, size=10.5)
+            index += 2
+            continue
+        match = re.fullmatch(r'(#{1,6})\s+(.+)', block)
+        if match:
+            label = match.group(2)
+            references = references or label.lower().startswith('references')
+            paragraph = doc.add_heading('', level=min(len(match.group(1)), 3))
+            if label.lower().startswith('references'):
+                paragraph.paragraph_format.page_break_before = True
+            base.inline(paragraph, label)
+        elif block != '---':
+            base.add_md(doc, block, references=references)
+        index += 1
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('markdown', type=Path)
@@ -117,7 +172,9 @@ def main():
     if source.count(args.body_start) != 1:
         raise ValueError('The manuscript start must match exactly once')
     body = args.body_start + source.split(args.body_start, 1)[1]
-    body, material = body.split('\n# Figure and table material\n', 1)
+    inline_exhibits = '\n# Figure and table material\n' not in body
+    if not inline_exhibits:
+        body, material = body.split('\n# Figure and table material\n', 1)
     base.LATIN_NAMES = sorted(set(base.LATIN_NAMES + args.latin_name), key=len, reverse=True)
     doc = Document()
     base.setup(doc)
@@ -130,8 +187,11 @@ def main():
     statement = next(block for block in re.split(r'\n\s*\n', source)
                      if block.startswith('AI-assisted'))
     base.inline(paragraph, statement, size=10.5)
-    add_body(doc, body)
-    add_exhibits(doc, material)
+    if inline_exhibits:
+        add_inline_body(doc, body)
+    else:
+        add_body(doc, body)
+        add_exhibits(doc, material)
     doc.core_properties.author = 'Arran report author'
     doc.core_properties.title = args.title
     doc.core_properties.comments = 'AI-assisted review draft; author review required; not submitted.'
