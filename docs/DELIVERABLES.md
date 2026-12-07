@@ -2,15 +2,15 @@
 
 历史2026-12-05：英文v0.4完成MINIMAL-AUTHOR-REVISION精简版r2及D32定向核对，同名可编辑Word及21页PDF已更新。正文含摘要6141词、36引用、两图两表；仅简化NA文字、补独立保护地交集和明确South分阶段恢复首选/North现管理的后果。原主线与资源取舍保留，未宣称恢复成效或正式提交。v0.3可由提交b65ab614回溯，旧稿与证据包保留。
 
-当前2026-12-07：英文v0.6及同步中文版已按作者九项意见完成修订。使用选定新题目，省略人数只列调查分工，灯诱写实际19:30—07:30共12小时，删改重复限定；两图两表均已移至正文相关位置。英文正文含摘要5959词、摘要177词，36引用；英文22页，中文版25页。当前入口见完整稿README，旧版本说明按历史阅读。
+当前2026-12-07：英文v0.7及同步中文版完成提交收尾。A4纵向正文、横向表格，删除审阅标记；补118词既往调查结果、48条notes索引和仓库入口及工具说明，复核并校正文献。正文含摘要6153词，另52词补充说明；摘要177词，38项引用。英文22页，中文版25页。仓库仍为私有，提交时需确保评分者可访问。
 
 ## 建议阅读顺序
 
-先读[完整英文稿唯一当前入口](../report/draft/README.md)：实际Word/PDF、MD、76条来源、36项BibTeX及本轮内容/排版检查。以下是保留的证据/准备材料：
+先读[完整英文稿唯一当前入口](../report/draft/README.md)：实际Word/PDF、MD、80条来源、38项BibTeX及本轮内容/排版检查。以下是保留的证据/准备材料：
 
 1. [四页联合审阅PDF](../report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf)：原尺寸C1/C2、动物事实表及六主情景建议简表。
 2. [两页中文工作提纲](../report/references/snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf)：当前Results/Discussion准备，与L27A冻结内容对齐。
-3. [27日建议工作页](../report/references/snapshot_2026-11-27/recommendation_brief_2026-11-27_ZH.md)：保留当时South小试暂定优先的推理；当前明确选址见v0.6，不把旧未区分状态当现稿结论；[文献入口](../report/references/README.md)。
+3. [27日建议工作页](../report/references/snapshot_2026-11-27/recommendation_brief_2026-11-27_ZH.md)：保留当时South小试暂定优先的推理；当前明确选址见v0.7，不把旧未区分状态当现稿结论；[文献入口](../report/references/README.md)。
 4. [28条数字与来源](../mapping/report_candidates/core_numbers_and_sources.csv)：保留原20条，新增8条焦点动物条目；核对单位、分母和来源。
 5. [27日动物与六情景事实包](../results/report_preparation/README.md)：一页英文事实表、8条焦点登记、34条动物源链接、六主情景及植物源行；Camera1在两地块外的限制明确保留。
 
@@ -18,7 +18,7 @@
 
 | 类别 | 现有成果 | 入口 |
 | --- | --- | --- |
-| 完整英文审阅稿 | 摘要177词，正文含摘要5959词；三部分Discussion；英文22页、两图两张可编辑表置于正文 | [当前稿与审核](../report/draft/README.md) |
+| 完整英文审阅稿 | 摘要177词，正文含摘要6153词；三部分Discussion；英文22页、两图两张可编辑表置于正文 | [当前稿与审核](../report/draft/README.md) |
 | 独立保护地空间核实 | 原课程KML与官方Current边界；North74.97ha、South69.68ha，South与SSSI交63.93ha/91.8%；两坡不交Arran Moors SPA | [四行CSV、原始来源与复算脚本](../results/spatial_verification/README.md) |
 | 正文候选图 | 2组核心地图、1张可选统计图；真实Times New Roman；170 mm图宽预览 | [候选图说明](../mapping/report_candidates/README_ZH.md) |
 | 27日决定性动物/方案事实 | 8焦点条目、34动物源链接、6主情景事实、256情景—植物源行链接；不替代生态评价 | [一页英文PDF](../results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf) / [事实包](../results/report_preparation/README.md) |
@@ -38,6 +38,6 @@ Buffer图2继续只归档，不自动进入正文或论证；原两项试验在�
 
 ## 下一步：作者阅读实际全文
 
-- 本轮作者九项意见完成，交作者阅读实际v0.6中英文稿。
+- 本轮提交收尾完成，交作者检查实际v0.7中英文稿及评分者仓库访问。
 - 保留原数据/结果/地图/QGIS和27日快照，不重做分析、制图或50来源查证，不替换旧大包。
 - 两鸟缺项、孤立蝠与未知有效WAV已接受，不再检索等待。将来收到实际源证据才按L30交接定向改声学段/表注。

@@ -3,19 +3,19 @@
 Survey data, descriptive analyses, QGIS maps and report-preparation evidence for
 the two candidate rewilding plots near Lochranza, Isle of Arran.
 
-**Current stage: author corrections and inline figures/tables, 7 December.**
-English v0.6 uses the author-selected title, omits uncertain team headcounts,
-records the participant-confirmed 12-hour light-trap duration, and removes
-repetitive qualifications. Both maps and both editable tables now appear beside
-the relevant discussion in English and Chinese. Same-text English Markdown,
-Word and PDF and the Chinese review copy are ready for author review.
+**Current stage: submission preparation completed, 7 December.** English v0.7
+uses A4 portrait text and landscape tables, with author-review labels removed.
+It adds dated historical survey findings, the target-note index and repository
+links, and a concise account of tool use. References have been checked and
+corrected. English Word/PDF and the complete Chinese copy are synchronised.
+The repository remains private; the assessor needs access when it is submitted.
 
 ## Start here
 
 | What you need | Entry point |
 | --- | --- |
 | Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
-| Complete English v0.6: 5,959 prose words including 177-word summary; reviewed Word/PDF | [Read or edit the full draft](report/draft/README.md) |
+| Complete English v0.7: 6,153 prose words including 177-word summary; A4 Word/PDF | [Read or edit the report](report/draft/README.md) |
 | Original plot areas and official SSSI/SPA intersections, reproducible small check | [Four-row CSV, sources and method](results/spatial_verification/README.md) |
 | Methods/Results facts, original L28C workpages and current missing-data wording | [Writing sources](report/writing_support/README.md) |
 | Manuscript figures, editable tables and English captions | [Current selection](report/manuscript_setup/figure_table_manifest.md) |
@@ -126,6 +126,6 @@ restores their dated inputs without silently replacing current results.
 This repository is private while class data and the assessment are being worked
 on. Original group data and third-party basemaps retain their existing terms
 and attribution; no new open-data licence is assigned. Login information,
-personal email exports and course lecture files are not included. AI assistance
-was used for coding, data checks and map preparation; actual use must be reviewed
-and acknowledged as required by the assignment. This is not a submitted report.
+personal email exports and course lecture files are not included. Field records were collected by the field teams. ChatGPT supported literature
+searches, coding, data checks, map preparation and writing, including draft
+development and revision. The report includes a concise account of this use.

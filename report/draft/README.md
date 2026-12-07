@@ -1,4 +1,27 @@
-# Current complete English review draft — v0.6
+# Current English report — v0.7, A4 submission preparation
+
+Updated 7 December 2026. The title, South-first phased recommendation and 177-word lay summary are retained. Body prose including summary is **6,153 words**, with a further 52 words of supporting information; both remain below the 8,000-word limit. English Word/PDF has 22 pages; the complete Chinese copy has 25 pages.
+
+| Current deliverable | File |
+| --- | --- |
+| Editable A4 English report | [Word](full_report_2026-12-05_EN.docx) |
+| Same-text A4 reading/submission copy | [PDF](full_report_2026-12-05_EN.pdf) |
+| Canonical text | [Markdown](full_report_2026-12-05_EN.md) |
+| 80 source locators | [Source crosswalk](full_report_source_crosswalk_2026-12-05.csv) |
+| 38 cited references | [BibTeX](full_report_references_2026-12-05.bib) |
+| Reference-by-reference metadata check | [Audit](reference_audit_2026-12-07.json) |
+| Changes and layout/content checks | [Completion note](submission_completion_2026-12-07_ZH.md) / [QA](full_report_QA_2026-12-05.json) |
+| Complete 48-entry target-note index | [CSV](../../mapping/phase1_working/tables/target_note_index.csv) |
+
+The initial full-draft date remains in filenames. The current report has a plain date and short running title, with no author-review labels. The paper size is A4: portrait text, landscape tables, continuous page numbers and repeated table headers. Map images retain 170 mm width. Table 1 is on p3, Figure 1 p7, Figure 2 p9 and Table 2 pp12–13; supporting information is on p19 and references pp20–22.
+
+The historical-results paragraph (118 words) reports dated SSSI monitoring and the 2016 Lochranza woodland inspection, with their different geographical scopes explicit. Two associated official references were added. The two former undated webpage references are dated 2026, the Anderson/Peace title is corrected, and citation labels and access dates are synchronised. No new field analysis or missing-data search was added.
+
+Before uploading, ensure the assessor can access the private repository. This preparation does not make the repository public or submit work to the school. Prior v0.6 is recoverable from [77a2e7ac](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/77a2e7ac984266406fe40508154ba1bde22b2e5e/report/draft). The sections below describe historical versions.
+
+---
+
+# Historical complete English review draft — v0.6
 
 Updated 7 December 2026 following the author's nine corrections. Selected title: **Rewilding choices at Lochranza: an ecological assessment of two candidate sites**. South-first phased restoration and the existing ecological argument remain.
 

@@ -165,6 +165,8 @@ def main():
     parser.add_argument('--body-start', required=True,
                         help='Exact first manuscript heading, excluding handoff metadata')
     parser.add_argument('--latin-name', action='append', default=[])
+    parser.add_argument('--submission-final', action='store_true',
+                        help='Use A4 sections and remove author-review labels')
     parser.add_argument('--output', required=True, type=Path,
                         help='Explicit new DOCX path; an existing file is never overwritten')
     args = parser.parse_args()
@@ -181,20 +183,39 @@ def main():
     doc.styles['Bibliography'].paragraph_format.keep_together = True
     header = doc.sections[0].header.paragraphs[0]
     header.clear()
-    base.inline(header, 'Arran ecological survey — full report review draft', size=9)
+    base.inline(header, 'Rewilding choices at Lochranza' if args.submission_final
+                else 'Arran ecological survey — full report review draft', size=9)
     doc.add_paragraph(args.title, 'Title')
     paragraph = doc.add_paragraph()
-    statement = next(block for block in re.split(r'\n\s*\n', source)
-                     if block.startswith('AI-assisted'))
+    statement = ('7 December 2026' if args.submission_final else
+                 next(block for block in re.split(r'\n\s*\n', source)
+                      if block.startswith('AI-assisted')))
     base.inline(paragraph, statement, size=10.5)
     if inline_exhibits:
         add_inline_body(doc, body)
     else:
         add_body(doc, body)
         add_exhibits(doc, material)
-    doc.core_properties.author = 'Arran report author'
+    if args.submission_final:
+        for section in doc.sections:
+            landscape = section.page_width > section.page_height
+            section.page_width, section.page_height = ((Mm(297), Mm(210)) if landscape
+                                                       else (Mm(210), Mm(297)))
+            if not landscape:
+                section.left_margin = section.right_margin = Mm(20)
+        for table in doc.tables:
+            available = Mm(297) - Mm(16.51) * 2
+            scale = available / sum(column.width for column in table.columns)
+            widths = [int(column.width * scale) for column in table.columns]
+            for column, width in zip(table.columns, widths):
+                column.width = width
+            for row in table.rows:
+                for cell, width in zip(row.cells, widths):
+                    cell.width = width
+    doc.core_properties.author = '' if args.submission_final else 'Arran report author'
     doc.core_properties.title = args.title
-    doc.core_properties.comments = 'AI-assisted review draft; author review required; not submitted.'
+    doc.core_properties.comments = ('' if args.submission_final else
+                                  'AI-assisted review draft; author review required; not submitted.')
     output = args.output
     if output.exists():
         raise FileExistsError('Choose a new output path; existing documents are preserved')

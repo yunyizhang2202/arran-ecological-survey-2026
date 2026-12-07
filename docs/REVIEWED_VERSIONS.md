@@ -2,6 +2,7 @@
 
 | Evidence stage | Commit/source | Meaning |
 | --- | --- | --- |
+| Submission preparation v0.7, 7 December | [Current report and completion note](../report/draft/README.md); input `77a2e7ac984266406fe40508154ba1bde22b2e5e` | A4; no review-state labels; dated historical findings; explicit data/notes links and tool-use account; 38 checked references; English22/Chinese25 pages |
 | Author corrections v0.6, 7 December | [Current manuscript and correction note](../report/draft/README.md); input `a88585bdb2601314a8110468bd2e96b9a1ca432b` | Selected bilingual title; no uncertain headcounts; confirmed 12-hour light trapping; less repetitive qualification; two maps/two tables inline; English 22 and Chinese 25 pages |
 | Scoped author expression revision v0.5, 7 December | [Historical v0.5](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/a88585bdb2601314a8110468bd2e96b9a1ca432b/report/draft); input `35459e42bad599363b9644e3753c6913baab00a1` | Six prose paragraphs edited; 58 unchanged; same evidence, clearer site choice and ending; English 21 pages and Chinese 24 pages |
 | Minimal author revision v0.4 r2, 5 December | [Historical v0.4 and D32 review](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/35459e42bad599363b9644e3753c6913baab00a1/report/draft); input `b65ab6146228137d6683332008365d4749fa0d57` | Three authorised changes only: NA wording, independent official-boundary overlap, explicit one-site recommendation; 36 references and same-text 21-page Word/PDF |

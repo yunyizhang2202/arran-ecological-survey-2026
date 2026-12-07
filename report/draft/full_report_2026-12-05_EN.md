@@ -1,6 +1,6 @@
 # Rewilding choices at Lochranza: an ecological assessment of two candidate sites
 
-AI-assisted draft for author review · 7 December 2026 · v0.6 · Not submitted
+7 December 2026
 
 # Executive lay summary
 
@@ -12,7 +12,7 @@ South is recommended for phased restoration, beginning with a small trial near i
 
 Rewilding seeks to restore ecological processes and increase the capacity of ecosystems to sustain themselves. Its direction depends on the starting landscape and the resources already present (Carver et al., 2021). In the Scottish uplands, woodland recovery can be valuable alongside the conservation of open grassland, heath and wetland. NatureScot’s guidance recognises both the benefits of appropriately located woodland expansion and the risks of replacing valued open habitats or disturbing organic soils (NatureScot, 2025). The practical question for a landowner is therefore which changes would improve a particular place, and which existing features should be retained.
 
-The two candidate plots near Lochranza, Arran, bring these choices into a compact landscape. The field survey recorded open vegetation, wet ground, bracken, scrub and trees, together with birds, invertebrates and mammal records from the wider survey area. Regional conservation documents identify upland habitats, birch woodland and several animal assemblages as important features of northern Arran (Scottish Natural Heritage, 2011). These surroundings give context to a restoration assessment, while the plot observations determine which resources and constraints can be discussed locally. A landscape description alone cannot settle the choice between allowing succession, helping woody plants establish, or maintaining open and wet vegetation.
+The two candidate plots near Lochranza, Arran, bring these choices into a compact landscape. The field survey recorded open vegetation, wet ground, bracken, scrub and trees, together with birds, invertebrates and mammal records from the wider survey area. Regional conservation documents identify upland habitats, birch woodland and several animal assemblages as important features of northern Arran (Scottish Natural Heritage, 2011a). These surroundings give context to a restoration assessment, while the plot observations determine which resources and constraints can be discussed locally. A landscape description alone cannot settle the choice between allowing succession, helping woody plants establish, or maintaining open and wet vegetation.
 
 Herbivory is one possible influence on that choice. Browsed young woody plants may indicate an opportunity for protection, but their future also depends on seed supply, suitable ground and competing vegetation. Long-term evidence from the Cairngorms shows that woodland expansion and the continued presence of deer can coexist, with outcomes influenced by local conditions and management history (Gullett et al., 2023). A useful assessment must distinguish visible damage from the processes limiting establishment. Equally, releasing vegetation from grazing can alter the height and density of open habitats, with different consequences for plants, invertebrates and birds. Short field surveys can identify such questions and locate potential conflicts, even when they cannot measure restoration success.
 
@@ -41,9 +41,9 @@ The survey examined two candidate rewilding plots near Lochranza on the Isle of 
 
 Notes. Visits, sampling actions and within-site repetitions are reported by method. Completed transect effort and effective AudioMoth and camera runtimes remain unverified. Automatic labels are unconfirmed. Camera 1 lies outside both plots, Camera 2 is near North’s boundary with unknown field error, and Camera 3 is unlocated. Bird stations locate observers.
 
-The targeted desk review used official habitat guidance, designated-site citations, species accounts and access information relevant to the observations. Sources included the Phase 1 handbook (Joint Nature Conservation Committee, 2010), Scottish Natural Heritage’s Arran citations (2011; 2003), and North Ayrshire Council’s Lochranza Core Paths Plan (n.d.). Research on regeneration, grazing and habitat management was used subsequently to evaluate potential mechanisms and tradeoffs. Source dates, study settings and the sections read were recorded in the accompanying evidence library. NatureScot’s boundary datasets for Sites of Special Scientific Interest and Special Protection Areas were intersected with the supplied KML plots in British National Grid (EPSG:27700); planar areas were converted to hectares (NatureScot, n.d.-b).
+The targeted desk review used official habitat guidance, designated-site citations, species accounts and access information relevant to the observations. Sources included the Phase 1 handbook (Joint Nature Conservation Committee, 2010), Scottish Natural Heritage’s Arran citations (2011a; 2003), and North Ayrshire Council’s Lochranza Core Paths Plan (n.d.). Research on regeneration, grazing and habitat management was used subsequently to evaluate potential mechanisms and tradeoffs. Source dates, study settings and the sections read were recorded in the accompanying evidence library. NatureScot’s boundary datasets for Sites of Special Scientific Interest and Special Protection Areas were intersected with the supplied KML plots in British National Grid (EPSG:27700); planar areas were converted to hectares (NatureScot, n.d.). Historical monitoring summaries and the Lochranza woodland inspection were read in the SSSI management statement and deer-management plan (Scottish Natural Heritage, 2011b; Clements, 2016).
 
-Fieldwork was organised by survey method, covering terrestrial invertebrates, birds and bats, vegetation and habitats, bog and freshwater sampling, and camera trapping. An initial rotation arrangement developed into more stable teams to improve efficiency and consistency. Reconnaissance on 13 September identified terrain and dense vegetation that restricted regular layouts. Approximate habitat proportions from observations and photographs guided terrestrial invertebrate allocation. Field entry points and access constraints are shown with official routes in Figure 2.
+Fieldwork was organised into survey groups covering terrestrial invertebrates, birds and bats, vegetation and habitats, bog and freshwater ecology, and mammals. An initial rotation arrangement developed into more stable teams to improve efficiency and consistency. Reconnaissance on 13 September identified terrain and dense vegetation that restricted regular layouts. Approximate habitat proportions from observations and photographs guided terrestrial invertebrate allocation. Field entry points and access constraints are shown with official routes in Figure 2.
 
 Records followed the Global Biodiversity Information Facility Sampling Event template, linking survey events to observations. Descriptive summaries retained each method’s recording unit and identification level. Original values and documented corrections remain traceable in the repository; detailed source locators accompany the manuscript. Missing results and unsampled habitats were distinguished from explicit zeros.
 
@@ -81,7 +81,9 @@ Of four initial cameras, one was already faulty and three were used. Placement t
 
 ## Desk-study context and survey coverage
 
-The desk study identified a regional combination of upland and woodland interests. The notified features of the Arran Northern Mountains Site of Special Scientific Interest (SSSI) include upland habitats, birch woodland, vascular plants, breeding birds, and dragonfly and beetle assemblages (Scottish Natural Heritage, 2011). The qualifying interest of the Arran Moors Special Protection Area (SPA) is breeding hen harrier (Scottish Natural Heritage, 2003). The supplied outlines enclose 74.97 ha on North and 69.68 ha on South. South overlapped the SSSI by 63.93 ha, or 91.8% of its plot area; North did not. Neither plot overlapped the SPA (NatureScot, n.d.-b).
+The desk study identified a regional combination of upland and woodland interests. The notified features of the Arran Northern Mountains Site of Special Scientific Interest (SSSI) include upland habitats, birch woodland, vascular plants, breeding birds, and dragonfly and beetle assemblages (Scottish Natural Heritage, 2011a). The qualifying interest of the Arran Moors Special Protection Area (SPA) is breeding hen harrier (Scottish Natural Heritage, 2003). The supplied outlines enclose 74.97 ha on North and 69.68 ha on South. South overlapped the SSSI by 63.93 ha, or 91.8% of its plot area; North did not. Neither plot overlapped the SPA (NatureScot, n.d.).
+
+Previous monitoring provides a longer context. The SSSI management statement records upland birch woodland as unfavourable and declining in May 2008, whereas its breeding-bird assemblage was favourable and maintained in July 2009 (Scottish Natural Heritage, 2011b). Site inspection for the August 2016 draft deer-management plan found birch and willow regeneration within woodland above Lochranza, alongside extensive rhododendron. It judged invasive shrubs a more pressing short- to medium-term threat there than herbivory, with deer control alone insufficient to restore satisfactory condition (Clements, 2016, p. 30). The condition assessments concern the SSSI as a whole, while the plan’s Area 2 woodland has not been matched to the candidate boundaries. These historical findings provide priorities to test against the September baseline.
 
 Resident deer around Lochranza are described by Arran Deer Management Group (n.d.). Adopted routes AR12 and AR13 intersected North in the selected core-route layer, with AR13 classified as a road (North Ayrshire Council, n.d.; Figure 2). South had field-recorded entry points but no intersection with that selected route layer. Survey coverage also differed: pond-dip and bog vegetation sites were all on South, while terrestrial sampling and bird stations covered both slopes (Table 1).
 
@@ -98,6 +100,8 @@ North notes described variation beneath the vegetation canopy: soft rush in the 
 South wet-ground records included inundation, small pools and *Molinia* with *Sphagnum*, including a position where both were described as abundant. Broadleaved woodland notes included understorey vegetation and *Rhododendron*. Heavily browsed hawthorn was recorded at one position, heavy browsing of smaller individuals at another, and greater effects on smaller individuals at a further location. Elsewhere, vegetation appeared ungrazed, but the observer also noted possible influence from a neighbouring back garden. *Rhododendron* remained a genus-level identification. The separate bog survey added 38 plant rows from seven South sites, all source-labelled wet modified bog.
 
 The spatial synthesis mapped 73 of 75 distinct coordinate positions; two distant positions were withheld, and a further 13 occurrence rows lacked numeric coordinates. Seven internal habitat units were provisional: four North and three South, comprising three coded candidates, three mixed units and one unresolved woodland envelope. Other ground remained undelineated, so no verified habitat-area comparison was available. Figure 2 groups local management evidence at source positions; multiple concerns can refer to one position and do not measure pressure prevalence.
+
+The complete target-note index contains 48 entries, identified by note ID and vegetation point ID, with the original wording and source worksheet rows. It is available as mapping/phase1_working/tables/target_note_index.csv in the accompanying repository.
 
 ![Figure 2](../../mapping/report_candidates/exports/C2_Management_Access.png)
 
@@ -150,9 +154,9 @@ South provides a more specific entry point for testing regeneration support beca
 
 The Cairngorms Connect evidence makes this distinction consequential. Across a large restoration partnership, woodland expanded during decades of coordinated management while deer remained present; seed sources, tree palatability and vegetation conditions also influenced recovery (Gullett et al., 2023). This supports considering herbivore pressure as one part of establishment conditions. It does not supply a deer-density target for Lochranza, where the camera data describe occurrence and the plant notes do not distinguish deer from sheep damage. The appropriate local question is whether reducing damage at a suitable regeneration opportunity improves establishment. A scheme defined only by a prescribed reduction in deer numbers could miss the relevant constraint.
 
-Seed supply and suitable ground could change that answer. Scottish Forestry’s natural-regeneration guidance links establishment to seed sources, germination conditions and herbivory, while also recognising cases where regeneration would conflict with existing habitat objectives (Scottish Forestry, n.d.). On South, the apparently ungrazed position near a back garden offers no natural exclusion comparison: planting or garden influence could contribute to its condition. On North, the beech record establishes an existing tree resource, not automatically a native seed source for the proposed objective. These observations favour checking candidate plants and their surroundings before selecting protection.
+Seed supply and suitable ground could change that answer. Scottish Forestry’s natural-regeneration guidance links establishment to seed sources, germination conditions and herbivory, while also recognising cases where regeneration would conflict with existing habitat objectives (Scottish Forestry, 2026). On South, the apparently ungrazed position near a back garden offers no natural exclusion comparison: planting or garden influence could contribute to its condition. On North, the beech record establishes an existing tree resource, not automatically a native seed source for the proposed objective. These observations favour checking candidate plants and their surroundings before selecting protection.
 
-Retaining existing trees is a management priority alongside establishing new woody plants. Red squirrel photographs from the surrounding survey area give a concrete reason to assess existing woody resources before clearance or access work alters them. NatureScot identifies woodland resources and fragmentation as important to the species (NatureScot, n.d.-a). Camera 1 lay outside both plots, so these records provide local context rather than evidence that squirrels use either plot’s trees. Where work could affect those resources, check tree use and any connections to neighbouring woodland to determine the extent of protection needed.
+Retaining existing trees is a management priority alongside establishing new woody plants. Red squirrel photographs from the surrounding survey area give a concrete reason to assess existing woody resources before clearance or access work alters them. NatureScot identifies woodland resources and fragmentation as important to the species (NatureScot, 2026). Camera 1 lay outside both plots, so these records provide local context rather than evidence that squirrels use either plot’s trees. Where work could affect those resources, check tree use and any connections to neighbouring woodland to determine the extent of protection needed.
 
 ### Open vegetation, animals and the costs of conversion
 
@@ -166,7 +170,7 @@ These studies offer complementary time scales and endpoints from one experiment,
 
 Bracken illustrates why a single vegetation label is an insufficient management target. North notes recorded both understorey vegetation and its absence beneath different patches. The bracken literature describes suppression by dense canopy and litter alongside the value of some associated ground vegetation and structural mosaics (Marrs and Watt, 2006). Selective control could benefit a specified suppressed community or regeneration opportunity, but the presence of bracken, a sparse understorey or a high tick catch does not demonstrate that outcome. Blanket clearance would change cover across patches with different starting conditions. Its costs and recovery would need assessment at the treated patch and its adjoining habitat, with regrowth and target vegetation assessed separately.
 
-*Rhododendron* warrants a different, identity-dependent decision. Its occurrence in both plots justifies locating and identifying the plants where they could affect the restoration objective. If an invasive target is confirmed and suppresses valued vegetation or establishment, control may remove a persistent constraint. In western Scottish oak woods, however, communities remained compositionally different decades after invasive *Rhododendron* removal, even where total richness had recovered (Maclean et al., 2018). Removal and ecological recovery therefore require different measures of success. The Arran genus-level records do not establish *Rhododendron ponticum*, its extent or its priority relative to browsing. A targeted response becomes more persuasive if those links are confirmed, with follow-up regeneration and understorey composition included in the outcome.
+*Rhododendron* warrants a different, identity-dependent decision. Its occurrence in both plots justifies locating and identifying the plants where they could affect the restoration objective. If an invasive target is confirmed and suppresses valued vegetation or establishment, control may remove a persistent constraint. The 2016 Lochranza woodland inspection likewise identified invasive shrubs as a constraint that deer control alone would not resolve (Clements, 2016). In western Scottish oak woods, however, communities remained compositionally different decades after invasive *Rhododendron* removal, even where total richness had recovered (Maclean et al., 2018). Removal and ecological recovery therefore require different measures of success. The Arran genus-level records do not establish *Rhododendron ponticum*, its extent or its priority relative to browsing. A targeted response becomes more persuasive if those links are confirmed, with follow-up regeneration and understorey composition included in the outcome.
 
 ### Wet habitats, soils and geographical significance
 
@@ -208,25 +212,37 @@ A concise monitoring record can connect these decisions: fixed photographs and r
 
 Select South for phased restoration, starting with the local regeneration trial, and retain North under its current management as the comparison. Protect documented resources in both plots and use the trial to determine the location and scale of further support. Expansion should follow sustained seedling survival and height growth while retaining the existing open, wet and woody resources. Monitoring should connect those outcomes to the next management decision, directing where protection continues, moves or expands.
 
+# Supporting information
+
+## Data and supporting material
+
+The field data, metadata, annotated analysis code and mapping sources are available in the accompanying GitHub repository: https://github.com/yunyizhang2202/arran-ecological-survey-2026. The target-note index provides the full set of 48 field-note entries and their source rows.
+
+## Use of AI tools
+
+ChatGPT supported literature searches, coding, data checks, map preparation and writing, including the development and revision of draft passages.
+
 # References
 
-Anderson, R.; Peace, A. (2017). Ten-year results of a trial of methods for restoring afforested blanket bog. Mires and Peat 19, Article 06, 1–23. https://doi.org/10.19189/MaP.2015.OMB.214
+Anderson, R.; Peace, A. (2017). Ten-year results of a comparison of methods for restoring afforested blanket bog. Mires and Peat 19, Article 06, 1–23. https://doi.org/10.19189/MaP.2015.OMB.214
 
 Armstrong, Helen; Thompson, Richard; Holl, Kate; Black, Bob (2025). The Woodland Herbivore Impact Assessment Method: User Guide. Scottish Forestry; version 27 November 2025; official page updated 1 December 2025. https://www.forestry.gov.scot/publications/woodland-herbivore-impact-assessment-method-user-guide
 
-Arran Deer Management Group (n.d.). Home. Arran Deer Management Group website. https://arrandmg.deer-management.co.uk/
+Arran Deer Management Group (n.d.). Home. Arran Deer Management Group website. Accessed 7 December 2026. https://arrandmg.deer-management.co.uk/
 
-BatDetect2 developers (n.d.). BatDetect2: README. Software documentation, macaodha/batdetect2; version on access date is not the field-course software version. https://github.com/macaodha/batdetect2
+BatDetect2 developers (n.d.). BatDetect2: README. Software documentation, macaodha/batdetect2. Accessed 7 December 2026. https://github.com/macaodha/batdetect2
 
-Bird Survey Guidelines (n.d.). Breeding bird survey methodology. Professional survey guidance. https://birdsurveyguidelines.org/methods/survey-method/
+Bird Survey Guidelines (n.d.). Breeding bird survey methodology. Professional survey guidance. Accessed 7 December 2026. https://birdsurveyguidelines.org/methods/survey-method/
 
-British Trust for Ornithology (n.d.-a). Meadow Pipit (Anthus pratensis). Official species account. https://www.bto.org/learn/about-birds/birdfacts/meadow-pipit
+British Trust for Ornithology (n.d.-a). Meadow Pipit (Anthus pratensis). Official species account. Accessed 7 December 2026. https://www.bto.org/learn/about-birds/birdfacts/meadow-pipit
 
-British Trust for Ornithology (n.d.-b). Stonechat (Saxicola rubicola). Official species account. https://www.bto.org/learn/about-birds/birdfacts/stonechat
+British Trust for Ornithology (n.d.-b). Stonechat (Saxicola rubicola). Official species account. Accessed 7 December 2026. https://www.bto.org/learn/about-birds/birdfacts/stonechat
 
 Carver, Steve; Convery, Ian; Hawkins, Sally; Beyers, Rene; Eagle, Adam; Kun, Zoltan; Van Maanen, Erwin; Cao, Yue; Fisher, Mark; Edwards, Stephen R.; Nelson, Cara; Gann, George D.; Shurter, Steve; Aguilar, Karina; Andrade, Angela; Ripple, William J.; Davis, John; Sinclair, Anthony; Bekoff, Marc; Noss, Reed; Foreman, Dave; Pettersson, Hanna; Root‐Bernstein, Meredith; Svenning, Jens‐Christian; Taylor, Peter; Wynne‐Jones, Sophie; Featherstone, Alan Watson; Fløjgaard, Camilla; Stanley‐Price, Mark; Navarro, Laetitia M.; Aykroyd, Toby; Parfitt, Alison; Soulé, Michael (2021). Guiding principles for rewilding. Conservation Biology 35(6), 1882-1893. https://doi.org/10.1111/cobi.13730
 
 CIEEM (2018). Guidelines for Ecological Impact Assessment in the UK and Ireland: Terrestrial, Freshwater, Coastal and Marine. Version 1.3, September 2024 update; original citation year 2018. CIEEM, Winchester. https://cieem.net/wp-content/uploads/2018/08/EcIA-Guidelines-v1.3-Sept-2024.pdf
+
+Clements, Victor (2016). Arran Deer Management Plan 2016–2025: Background Information. Prepared for Arran Deer Management Group; August 2016 draft, p. 30. https://arrandmg.deer-management.co.uk/wp-content/uploads/2016/08/Arran-DMP-Background-Information.pdf
 
 Cusack, Jeremy J.; Dickman, Amy J.; Rowcliffe, J. Marcus; Carbone, Chris; Macdonald, David W.; Coulson, Tim (2015). Random versus Game Trail-Based Camera Trap Placement Strategy for Monitoring Terrestrial Mammal Communities. PLOS ONE 10(5), e0126373. https://doi.org/10.1371/journal.pone.0126373
 
@@ -234,7 +250,7 @@ Dennis, Peter; Skartveit, John; McCracken, David I.; Pakeman, Robin J.; Beaton, 
 
 Environment Agency (2017). Freshwater macro-invertebrate sampling in rivers. Operational instruction 018_08, version 9, issued 9 December 2017; hosted by Freshwater Biological Association. https://www.fba.org.uk/s/LIT-11610-Freshwater-macro-invertebrate-sampling-in-rivers-09-12-2017.pdf
 
-Freshwater Habitats Trust (n.d.). PondNet guidance: How to survey ponds for aquatic macroinvertebrate families. Survey guidance; no publication date stated in inspected document. https://freshwaterhabitats.b-cdn.net/app/uploads/2023/08/INVERTEBRATE-SAMPLING-METHODS.pdf
+Freshwater Habitats Trust (n.d.). PondNet guidance: How to survey ponds for aquatic macroinvertebrate families. Survey guidance; no publication date stated in inspected document. Accessed 7 December 2026. https://freshwaterhabitats.b-cdn.net/app/uploads/2023/08/INVERTEBRATE-SAMPLING-METHODS.pdf
 
 Friggens, Nina L.; Hester, Alison J.; Mitchell, Ruth J.; Parker, Thomas C.; Subke, Jens‐Arne; Wookey, Philip A. (2020). Tree planting in organic soils does not result in net carbon sequestration on decadal timescales. Global Change Biology 26(9), 5178-5188. https://doi.org/10.1111/gcb.15229
 
@@ -258,26 +274,28 @@ Maclean, Janet E.; Mitchell, Ruth J.; Burslem, David F. R. P.; Genney, David; Ha
 
 Malm, Lisa E.; Pearce‐Higgins, James W.; Littlewood, Nick A.; Karley, Alison J.; Karaszewska, Ewa; Jaques, Robert; Pakeman, Robin J.; Redpath, Stephen M.; Evans, Darren M. (2020). Livestock grazing impacts components of the breeding productivity of a common upland insectivorous passerine: Results from a long-term experiment. Journal of Applied Ecology 57(8), 1514–1523. https://doi.org/10.1111/1365-2664.13647
 
-MARRS, R. H.; WATT, A. S. (2006). Biological Flora of the British Isles: Pteridium aquilinum (L.) Kuhn. Journal of Ecology 94(6), 1272-1321. https://doi.org/10.1111/j.1365-2745.2006.01177.x
+Marrs, R. H.; Watt, A. S. (2006). Biological Flora of the British Isles: Pteridium aquilinum (L.) Kuhn. Journal of Ecology 94(6), 1272-1321. https://doi.org/10.1111/j.1365-2745.2006.01177.x
 
 NatureScot (2022). Peatland ACTION – Technical Compendium. Version produced November 2022; webpage updated 19 June 2024. https://www.nature.scot/doc/peatland-action-technical-compendium
 
 NatureScot (2023). Mountains, heaths and bogs. Updated 30 January 2023. https://www.nature.scot/landscapes-and-habitats/habitat-types/mountains-heaths-and-bogs
 
-NatureScot; National Access Forum (2024). Managing public access in areas of wildlife sensitivity in Scotland: Guidance for land and recreation managers. April 2024. https://www.outdooraccess-scotland.scot/sites/default/files/2024-04/naf-guidance-managing-public-access-in-areas-of-wildlife-sensitivity-in-scotland-april-2024_1.pdf
-
 NatureScot (2025). Woodland expansion in the uplands. Updated 3 October 2025. https://www.nature.scot/professional-advice/land-and-sea-management/managing-land/upland-and-moorland/woodland-expansion-uplands
 
-NatureScot (n.d.-a). Red squirrel. Official species account. https://www.nature.scot/plants-animals-and-fungi/mammals/land-mammals/red-squirrel
+NatureScot (2026). Red squirrel. Updated 20 October 2026. Accessed 7 December 2026. https://www.nature.scot/plants-animals-and-fungi/mammals/land-mammals/red-squirrel
 
-NatureScot (n.d.-b). Sites of Special Scientific Interest; Special Protection Areas [vector boundary datasets]. Official ArcGIS feature services, accessed 5 December 2026. SSSI: https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer/0 ; SPA: https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Special_Protection_Areas/FeatureServer/0 .
+NatureScot (n.d.). Sites of Special Scientific Interest; Special Protection Areas [vector boundary datasets]. Official ArcGIS feature services, accessed 5 December 2026. SSSI: https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Sites_of_Special_Scientific_Interest/FeatureServer/0 ; SPA: https://services1.arcgis.com/LM9GyVFsughzHdbO/ArcGIS/rest/services/Special_Protection_Areas/FeatureServer/0 .
 
-North Ayrshire Council (n.d.). Core Paths Plan: Map 1 – Lochranza; LDP2 Adopted Core Paths. Official plan map and spatial service; accessed 26 November 2026. https://www.north-ayrshire.gov.uk/Document-library/core-paths-plan-map1.pdf
+NatureScot; National Access Forum (2024). Managing public access in areas of wildlife sensitivity in Scotland: Guidance for land and recreation managers. April 2024. https://www.outdooraccess-scotland.scot/sites/default/files/2024-04/naf-guidance-managing-public-access-in-areas-of-wildlife-sensitivity-in-scotland-april-2024_1.pdf
+
+North Ayrshire Council (n.d.). Core Paths Plan: Map 1 – Lochranza; LDP2 Adopted Core Paths. Official plan map and spatial service; accessed 7 December 2026. https://www.north-ayrshire.gov.uk/Document-library/core-paths-plan-map1.pdf
 
 Pakeman, Robin J.; Fielding, Debbie A.; Everts, Liese; Littlewood, Nick A. (2019). Long-term impacts of changed grazing regimes on the vegetation of heterogeneous upland grasslands. Journal of Applied Ecology 56(7), 1794–1805. https://doi.org/10.1111/1365-2664.13420
 
-Scottish Forestry (n.d.). Natural regeneration. Official guidance webpage. https://www.forestry.gov.scot/natural-regeneration
+Scottish Forestry (2026). Natural regeneration. Published 22 April 2025; updated 7 December 2026. Accessed 7 December 2026. https://www.forestry.gov.scot/natural-regeneration
 
 Scottish Natural Heritage (2003). Citation for Special Protection Area: Arran Moors (UK9003341). Official SPA citation, March 2003. https://www.nature.scot/sites/default/files/special-protection-area/8614/spa-citation.pdf
 
-Scottish Natural Heritage (2011). Arran Northern Mountains Site of Special Scientific Interest: Citation. Site code 90; notification reviewed 28 January 2011. https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/sssi-citation.pdf
+Scottish Natural Heritage (2011a). Arran Northern Mountains Site of Special Scientific Interest: Citation. Site code 90; notification reviewed 28 January 2011. https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/sssi-citation.pdf
+
+Scottish Natural Heritage (2011b). Arran Northern Mountains Site of Special Scientific Interest: Site Management Statement. Site code 90; reviewed 28 January 2011, pp. 6, 8. https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/site-management-statement.pdf
