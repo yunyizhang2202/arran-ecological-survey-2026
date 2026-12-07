@@ -1,18 +1,18 @@
 {
-  "version": "v0.8-final-EN",
+  "version": "author-approved-final-111",
   "date": "2026-12-07",
   "input_main": "2bd94b495a60cd2917b69e541ecc88c4b64aba25",
-  "scope": "Final English-only author revisions; no additional field analysis. Chinese v0.7 deliberately unchanged.",
+  "scope": "Adopt the author-provided Word without modification; synchronise Markdown and PDF. Ecological prose and table text unchanged.",
   "word_counts": {
     "Executive summary": 180,
     "Introduction": 436,
     "Methods": 1238,
     "Results": 1164,
     "Discussion": 3157,
-    "Supporting information": 55
+    "Supporting information": 52
   },
   "prose_including_summary": 6175,
-  "prose_and_supporting_information": 6230,
+  "prose_and_supporting_information": 6227,
   "references": 37,
   "peer_reviewed_journal_articles": 15,
   "method_preprints": 1,
@@ -33,7 +33,7 @@
   "figures": 2,
   "editable_tables": 2,
   "table_cells_unchanged": true,
-  "original_map_and_embedded_font_parts_identical": true,
+  "original_map_and_embedded_font_parts_identical": false,
   "map_width_mm": [
     170,
     170
@@ -41,7 +41,7 @@
   "review_state_labels_removed": true,
   "no_comments_or_tracked_changes": true,
   "bird_current_ids": "12 verified aliases; current_eventID added, all original values and slope assignments unchanged",
-  "AI_use_account": "Literature, coding, data checks, mapping and QGIS guidance, report writing and revision; no explicit draft-generation wording or false account of assistance",
+  "AI_use_account": "Preserved verbatim from the author-approved 111.docx.",
   "exhibit_pages": {
     "Table 1 Survey": 3,
     "Figure 1": 7,
@@ -56,7 +56,7 @@
       "page": 1,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3581,
+      "characters": 3565,
       "outside_page_text": []
     },
     {
@@ -161,7 +161,7 @@
       "page": 16,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 4140,
+      "characters": 4177,
       "outside_page_text": []
     },
     {
@@ -180,23 +180,24 @@
     }
   ],
   "pdf_fonts": {
-    "TimesNewRomanPSMT": 61475,
+    "TimesNewRomanPSMT": 61494,
     "TimesNewRomanPS-BoldMT": 1128,
-    "TimesNewRomanPS-ItalicMT": 382
+    "TimesNewRomanPS-ItalicMT": 382,
+    "NotoSans-Regular": 2
   },
-  "visual_review": "Complete: all 18 final rendered pages inspected; no clipping, overlap or isolated table notes observed.",
+  "visual_review": "Pages 1, 7, 9 and 16 inspected after rendering the author Word with Times New Roman; the other 14 rendered pages are pixel-identical to the previously inspected final render.",
   "files": {
     "full_report_2026-12-05_EN.md": {
-      "bytes": 63485,
-      "sha256": "5218dbfcd3ee92ff5f047649e3f30707f45293d020a80d4fc2053eaabb38c020"
+      "bytes": 63504,
+      "sha256": "973211a3f1bc8963deff406c83aa675d1c078af2c5d605a61c86eea4604324cf"
     },
     "full_report_2026-12-05_EN.docx": {
-      "bytes": 1477531,
-      "sha256": "0604851dd3db16dc057759bb23fa5c3acd8453a6397b849a5d81011baf0bfc8d"
+      "bytes": 4915182,
+      "sha256": "cec3ac7303ce5c4d26832aaf4848a3bb119732adac8217df9af274e065785513"
     },
     "full_report_2026-12-05_EN.pdf": {
-      "bytes": 755992,
-      "sha256": "7d56ed2ab295c02b5fe8f684968a105a6aa5f50a7fbebeb799e7a87370db55a2"
+      "bytes": 813552,
+      "sha256": "d54c4b54829f80212ebb657b4f84f015e961c68702554b234b4da85ba9926c8b"
     },
     "full_report_references_2026-12-05.bib": {
       "bytes": 15673,
@@ -207,5 +208,12 @@
       "sha256": "23f4ec3d61dbe6f810443b9764a3458064f1cd4aee3185a9d65bcb0db5886176"
     }
   },
-  "source_rebuild_verification": "All paragraph text and editable table cells match the delivered Word document."
+  "source_rebuild_verification": "Markdown changes synchronised to the author Word; user Word is the authoritative formatted version.",
+  "author_source": "User-uploaded 111.docx, accepted as final on 7 December 2026",
+  "author_formatting": "User Word file preserved byte-for-byte, including its saved images, fonts and blank title-date paragraph.",
+  "changes_from_previous_final": [
+    "Title date removed by author",
+    "Visible repository URL added by author",
+    "Tool-use paragraph revised by author"
+  ]
 }

@@ -1,7 +1,5 @@
 # Rewilding choices at Lochranza: an ecological assessment of two candidate sites
 
-7 December 2026
-
 # Executive summary
 
 This report compares ways to help nature recover on two sites near Lochranza, Arran. It draws on a short survey of plants and wildlife and published research. Both sites have open ground, wet areas, trees and shrubs. Much of the southern site lies within a protected area. Surveyors found young trees and shrubs damaged by feeding animals there. Bird sightings highlighted the importance of open habitats. Cameras recorded deer and red squirrels nearby.
@@ -214,9 +212,9 @@ Select South for phased restoration, starting with the local regeneration trial,
 
 # Supporting information
 
-Survey data, metadata, analysis code and mapping sources are available in the accompanying [GitHub repository](https://github.com/yunyizhang2202/arran-ecological-survey-2026). The target-note index lists all 48 field notes and their source rows.
+Survey data, metadata, analysis code and mapping sources are available in the accompanying [GitHub repository](https://github.com/yunyizhang2202/arran-ecological-survey-2026) (https://github.com/yunyizhang2202/arran-ecological-survey-2026). The target-note index lists all 48 field notes and their source rows.
 
-**Use of AI tools.** ChatGPT supported literature searches, coding, data checks, map preparation, and writing and revision of the report text. It also provided guidance on using QGIS.
+**Use of AI tools.** ChatGPT supported literature searches, coding, data checks, and revision of the report text. It also provided guidance on using QGIS.
 
 # References
 

@@ -1,6 +1,8 @@
 # Report versions and historical snapshots
 
-The final English version is preserved at [d6c7985](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/d6c798504c67d5bdc9c8cec0865f9abdb0f52232/report/draft). It has 6,175 prose words including 180-word summary; 37 references; 18 pages. [Final report](../report/draft/README.md). Chinese v0.7 is historical. Visual and source checks: [QA](../report/draft/full_report_QA_2026-12-05.json).
+The current [author-approved final report](../report/draft/README.md) uses the author's uploaded Word file, accepted on 7 December. See the [acceptance record](../report/draft/author_final_acceptance_2026-12-07.md).
+
+The preceding English final is preserved at [d6c7985](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/d6c798504c67d5bdc9c8cec0865f9abdb0f52232/report/draft). It has 6,175 prose words including 180-word summary; 37 references; 18 pages. [Final report](../report/draft/README.md). Chinese v0.7 is historical. Visual and source checks: [QA](../report/draft/full_report_QA_2026-12-05.json).
 
 ## Historical stages
 
