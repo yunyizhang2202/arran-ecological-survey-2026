@@ -1,18 +1,18 @@
 {
-  "version": "author-approved-final-111",
+  "version": "Author-requested biodiversity figures",
   "date": "2026-12-07",
-  "input_main": "2bd94b495a60cd2917b69e541ecc88c4b64aba25",
-  "scope": "Adopt the author-provided Word without modification; synchronise Markdown and PDF. Ecological prose and table text unchanged.",
+  "input_main": "ce84a2f3df36bfe7f2836b6059931845d33fe94c",
+  "scope": "English report. Two survey result figures, point-count spelling standardisation and below-figure captions.",
   "word_counts": {
     "Executive summary": 180,
     "Introduction": 436,
-    "Methods": 1238,
-    "Results": 1164,
+    "Methods": 1258,
+    "Results": 1189,
     "Discussion": 3157,
     "Supporting information": 52
   },
-  "prose_including_summary": 6175,
-  "prose_and_supporting_information": 6227,
+  "prose_including_summary": 6220,
+  "prose_and_supporting_information": 6272,
   "references": 37,
   "peer_reviewed_journal_articles": 15,
   "method_preprints": 1,
@@ -30,10 +30,10 @@
     "landscape",
     "portrait"
   ],
-  "figures": 2,
+  "figures": 4,
   "editable_tables": 2,
   "table_cells_unchanged": true,
-  "original_map_and_embedded_font_parts_identical": false,
+  "original_map_and_embedded_font_parts_identical": true,
   "map_width_mm": [
     170,
     170
@@ -43,14 +43,16 @@
   "bird_current_ids": "12 verified aliases; current_eventID added, all original values and slope assignments unchanged",
   "AI_use_account": "Preserved verbatim from the author-approved 111.docx.",
   "exhibit_pages": {
-    "Table 1 Survey": 3,
     "Figure 1": 7,
-    "Figure 2": 9,
-    "Table 2 Alternatives": 12,
-    "Supporting information": 16,
-    "References": 17
+    "Figure 2": 8,
+    "Figure 3": 9,
+    "Figure 4": 10,
+    "Supporting information": 17,
+    "References": 18,
+    "Table 1 Survey": 3,
+    "Table 2 Alternatives": 13
   },
-  "page_count": 18,
+  "page_count": 19,
   "pages": [
     {
       "page": 1,
@@ -84,7 +86,7 @@
       "page": 5,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3704,
+      "characters": 3834,
       "outside_page_text": []
     },
     {
@@ -98,81 +100,88 @@
       "page": 7,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 1519,
+      "characters": 1510,
       "outside_page_text": []
     },
     {
       "page": 8,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 2244,
+      "characters": 2388,
       "outside_page_text": []
     },
     {
       "page": 9,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 1538,
+      "characters": 1689,
       "outside_page_text": []
     },
     {
       "page": 10,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3922,
+      "characters": 2413,
       "outside_page_text": []
     },
     {
       "page": 11,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3994,
+      "characters": 4183,
       "outside_page_text": []
     },
     {
       "page": 12,
+      "width_pt": 595.303955078125,
+      "height_pt": 841.8897705078125,
+      "characters": 1663,
+      "outside_page_text": []
+    },
+    {
+      "page": 13,
       "width_pt": 841.8897705078125,
       "height_pt": 595.303955078125,
       "characters": 3867,
       "outside_page_text": []
     },
     {
-      "page": 13,
+      "page": 14,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
       "characters": 4156,
       "outside_page_text": []
     },
     {
-      "page": 14,
+      "page": 15,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
       "characters": 3944,
       "outside_page_text": []
     },
     {
-      "page": 15,
+      "page": 16,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
       "characters": 4264,
       "outside_page_text": []
     },
     {
-      "page": 16,
+      "page": 17,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
       "characters": 4177,
       "outside_page_text": []
     },
     {
-      "page": 17,
+      "page": 18,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
       "characters": 4921,
       "outside_page_text": []
     },
     {
-      "page": 18,
+      "page": 19,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
       "characters": 4873,
@@ -180,24 +189,24 @@
     }
   ],
   "pdf_fonts": {
-    "TimesNewRomanPSMT": 61494,
-    "TimesNewRomanPS-BoldMT": 1128,
+    "TimesNewRomanPSMT": 62262,
+    "TimesNewRomanPS-BoldMT": 1112,
     "TimesNewRomanPS-ItalicMT": 382,
     "NotoSans-Regular": 2
   },
-  "visual_review": "Pages 1, 7, 9 and 16 inspected after rendering the author Word with Times New Roman; the other 14 rendered pages are pixel-identical to the previously inspected final render.",
+  "visual_review": "All 19 rendered pages inspected. All four captions checked below their figures on the same page.",
   "files": {
     "full_report_2026-12-05_EN.md": {
-      "bytes": 63504,
-      "sha256": "973211a3f1bc8963deff406c83aa675d1c078af2c5d605a61c86eea4604324cf"
+      "bytes": 64330,
+      "sha256": "28bc02be1d714e8b44a7b9f76b12af1be2a626252f074e7629191fbfdb0e7c57"
     },
     "full_report_2026-12-05_EN.docx": {
-      "bytes": 4915182,
-      "sha256": "cec3ac7303ce5c4d26832aaf4848a3bb119732adac8217df9af274e065785513"
+      "bytes": 5146887,
+      "sha256": "ed6b0c4ef3b10e49646a4ae02800dbe7da983be2842bcc0a3f6d22f89fde2e7d"
     },
     "full_report_2026-12-05_EN.pdf": {
-      "bytes": 813552,
-      "sha256": "d54c4b54829f80212ebb657b4f84f015e961c68702554b234b4da85ba9926c8b"
+      "bytes": 1042877,
+      "sha256": "47fb50804c0f14abe70eb06c89e82c3c0fb9680a778cd975d29cf600d4e0736a"
     },
     "full_report_references_2026-12-05.bib": {
       "bytes": 15673,
@@ -208,12 +217,12 @@
       "sha256": "23f4ec3d61dbe6f810443b9764a3458064f1cd4aee3185a9d65bcb0db5886176"
     }
   },
-  "source_rebuild_verification": "Markdown changes synchronised to the author Word; user Word is the authoritative formatted version.",
+  "source_rebuild_verification": "Markdown and Word carry the same revised body text and captions.",
   "author_source": "User-uploaded 111.docx, accepted as final on 7 December 2026",
-  "author_formatting": "User Word file preserved byte-for-byte, including its saved images, fonts and blank title-date paragraph.",
+  "author_formatting": "Based on the author-supplied Word. Original maps and table wording retained.",
   "changes_from_previous_final": [
-    "Title date removed by author",
-    "Visible repository URL added by author",
-    "Tool-use paragraph revised by author"
+    "Add bracken catches as Figure 2 and 12-visit bird records as Figure 4.",
+    "Correct scientific-name spellings for derived point-count outputs. Record combined crow identification intact.",
+    "Renumber management map to Figure 3 and remove duplicate map headings."
   ]
 }

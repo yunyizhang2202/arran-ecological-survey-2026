@@ -4,7 +4,7 @@
 
 [English PDF](../report/draft/full_report_2026-12-05_EN.pdf) · [English Word](../report/draft/full_report_2026-12-05_EN.docx) · [Sources and checks](../report/draft/README.md)
 
-Finalised 7 December 2026: 18 A4 pages, 6,175 prose words including the 180-word executive summary, two maps, two editable tables and 37 references.
+Finalised 7 December 2026: 19 A4 pages, 6,220 prose words including the 180-word executive summary, two maps, two biodiversity figures, two editable tables and 37 references.
 
 ## Data, results and supporting evidence
 
@@ -26,7 +26,7 @@ Finalised 7 December 2026: 18 A4 pages, 6,175 prose words including the 180-word
 | Output | Files |
 | --- | --- |
 | Figure 1: paired habitat evidence | [PDF](../mapping/report_candidates/exports/C1_Habitat_Evidence.pdf) / [PNG](../mapping/report_candidates/exports/C1_Habitat_Evidence.png) |
-| Figure 2: management and access | [PDF](../mapping/report_candidates/exports/C2_Management_Access.pdf) / [PNG](../mapping/report_candidates/exports/C2_Management_Access.png) |
+| Figure 3: management and access | [PDF](../mapping/report_candidates/exports/C2_Management_Access.pdf) / [PNG](../mapping/report_candidates/exports/C2_Management_Access.png) |
 | Editable habitat project | [QGIS](../mapping/phase1_working/Arran_Phase1_Working.qgz) / [guide](../mapping/phase1_working/README.md) |
 | Editable report-map project | [QGIS](../mapping/report_candidates/Arran_Report_Candidates.qgz) / [guide](../mapping/report_candidates/README_ZH.md) |
 | Survey locations across nine methods | [Atlas PDF](../mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf) |

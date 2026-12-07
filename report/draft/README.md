@@ -2,7 +2,7 @@
 
 **Rewilding choices at Lochranza: an ecological assessment of two candidate sites**
 
-Author-approved final version, 7 December 2026. The final report contains **6,175 prose words**, including the **180-word executive summary**; supporting information adds 52 words. It has **18 A4 pages, two maps, two editable tables and 37 cited references**.
+Final English version, 7 December 2026. The final report contains **6,220 prose words**, including the **180-word executive summary**; supporting information adds 52 words. It has **19 A4 pages, two maps, two biodiversity figures, two editable tables and 37 cited references**.
 
 | Material | File |
 | --- | --- |
@@ -20,7 +20,7 @@ The initial 5-December date is retained in filenames for continuity. These links
 
 ## Presentation and evidence
 
-The executive summary uses plain language. Figures and tables appear beside the relevant narrative, with portrait A4 text and landscape A4 tables. Table 1 is on page 3, Figure 1 on page 7, Figure 2 on page 9 and Table 2 on page 12. Supporting information is on page 16; references are on pages 17–18.
+The executive summary uses plain language. Figures and tables appear beside the relevant narrative, with portrait A4 text and landscape A4 tables. Table 1 is on page 3. Figures 1–4 are on pages 7–10, Table 2 on page 13 and supporting information on page 17. References begin on page 18.
 
 The shared-workbook point-count IDs were checked individually on 7 December: all twelve NS/SS prefixes match the established slope assignments. Current results retain original join keys and add the [current identifiers](../../metadata/bird_point_count_id_updates_2026-12-07.csv). Counts and site assignments are unchanged.
 
@@ -30,4 +30,4 @@ The [draft history](HISTORY.md) preserves previous preparation and review notes.
 
 The two-chapter Methods/Results files and dated handoffs in this directory are preparation materials. Use the final files listed above for the complete report.
 
-The Word file is the author's uploaded final document, preserved without modification. The PDF was converted from that file, and the Markdown text was synchronised to it. See the [acceptance record](author_final_acceptance_2026-12-07.md).
+The report builds on the [author’s supplied Word](author_final_acceptance_2026-12-07.md). The two survey figures use [bracken sweep totals](../../results/current/insect/bracken_summary.csv) and [point-count visits by taxon](figures/point_count_figure_data.csv), including the original and standardised scientific names.
