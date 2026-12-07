@@ -1,18 +1,18 @@
 {
-  "version": "Author-requested biodiversity figures",
+  "version": "Final English report with revised figures and table layout",
   "date": "2026-12-07",
-  "input_main": "ce84a2f3df36bfe7f2836b6059931845d33fe94c",
-  "scope": "English report. Two survey result figures, point-count spelling standardisation and below-figure captions.",
+  "input_main": "9ee86b70181aebe3720528ae37f64c4847338fb6",
+  "scope": "Final figure design, table pagination and scoped wording changes.",
   "word_counts": {
-    "Executive summary": 180,
+    "Executive summary": 181,
     "Introduction": 436,
-    "Methods": 1258,
+    "Methods": 1257,
     "Results": 1189,
-    "Discussion": 3157,
+    "Discussion": 3171,
     "Supporting information": 52
   },
-  "prose_including_summary": 6220,
-  "prose_and_supporting_information": 6272,
+  "prose_including_summary": 6234,
+  "prose_and_supporting_information": 6286,
   "references": 37,
   "peer_reviewed_journal_articles": 15,
   "method_preprints": 1,
@@ -43,14 +43,14 @@
   "bird_current_ids": "12 verified aliases; current_eventID added, all original values and slope assignments unchanged",
   "AI_use_account": "Preserved verbatim from the author-approved 111.docx.",
   "exhibit_pages": {
+    "Table 1 Survey": 3,
     "Figure 1": 7,
     "Figure 2": 8,
     "Figure 3": 9,
     "Figure 4": 10,
+    "Table 2 Alternatives": 13,
     "Supporting information": 17,
-    "References": 18,
-    "Table 1 Survey": 3,
-    "Table 2 Alternatives": 13
+    "References": 18
   },
   "page_count": 19,
   "pages": [
@@ -58,7 +58,7 @@
       "page": 1,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3565,
+      "characters": 3572,
       "outside_page_text": []
     },
     {
@@ -86,7 +86,7 @@
       "page": 5,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3834,
+      "characters": 3833,
       "outside_page_text": []
     },
     {
@@ -135,7 +135,7 @@
       "page": 12,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 1663,
+      "characters": 3497,
       "outside_page_text": []
     },
     {
@@ -149,28 +149,28 @@
       "page": 14,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 4156,
+      "characters": 4139,
       "outside_page_text": []
     },
     {
       "page": 15,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3944,
+      "characters": 4058,
       "outside_page_text": []
     },
     {
       "page": 16,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 4264,
+      "characters": 4444,
       "outside_page_text": []
     },
     {
       "page": 17,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 4177,
+      "characters": 2125,
       "outside_page_text": []
     },
     {
@@ -189,24 +189,24 @@
     }
   ],
   "pdf_fonts": {
-    "TimesNewRomanPSMT": 62262,
+    "TimesNewRomanPSMT": 62326,
     "TimesNewRomanPS-BoldMT": 1112,
     "TimesNewRomanPS-ItalicMT": 382,
     "NotoSans-Regular": 2
   },
-  "visual_review": "All 19 rendered pages inspected. All four captions checked below their figures on the same page.",
+  "visual_review": "Checked all figure captions and page bounds, portrait-to-landscape flow and final figure appearance.",
   "files": {
     "full_report_2026-12-05_EN.md": {
-      "bytes": 64330,
-      "sha256": "28bc02be1d714e8b44a7b9f76b12af1be2a626252f074e7629191fbfdb0e7c57"
+      "bytes": 64396,
+      "sha256": "0423df840fe14f291b6d887f28384ba0d8f531f68e05d3572e097aa1bcccdacb"
     },
     "full_report_2026-12-05_EN.docx": {
-      "bytes": 5146887,
-      "sha256": "ed6b0c4ef3b10e49646a4ae02800dbe7da983be2842bcc0a3f6d22f89fde2e7d"
+      "bytes": 5153848,
+      "sha256": "2dfa29de3a332fa05d899226d64277c0d97ea67506f0e0773c0f2406e5ebb079"
     },
     "full_report_2026-12-05_EN.pdf": {
-      "bytes": 1042877,
-      "sha256": "47fb50804c0f14abe70eb06c89e82c3c0fb9680a778cd975d29cf600d4e0736a"
+      "bytes": 1093441,
+      "sha256": "50a26797ff0ccdad84689441f6a3be7e142c3ffcf2ac91034fc5e88d9b5e4015"
     },
     "full_report_references_2026-12-05.bib": {
       "bytes": 15673,
@@ -221,8 +221,8 @@
   "author_source": "User-uploaded 111.docx, accepted as final on 7 December 2026",
   "author_formatting": "Based on the author-supplied Word. Original maps and table wording retained.",
   "changes_from_previous_final": [
-    "Add bracken catches as Figure 2 and 12-visit bird records as Figure 4.",
-    "Correct scientific-name spellings for derived point-count outputs. Record combined crow identification intact.",
-    "Renumber management map to Figure 3 and remove duplicate map headings."
+    "Use greyscale for bracken composition and a blue sequential palette with labelled panels for bird records.",
+    "Move the bracken and rhododendron discussion ahead of the landscape table.",
+    "Revise summary, methods, trial location and conclusion wording."
   ]
 }

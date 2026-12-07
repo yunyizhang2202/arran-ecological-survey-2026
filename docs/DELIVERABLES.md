@@ -4,7 +4,7 @@
 
 [English PDF](../report/draft/full_report_2026-12-05_EN.pdf) · [English Word](../report/draft/full_report_2026-12-05_EN.docx) · [Sources and checks](../report/draft/README.md)
 
-Finalised 7 December 2026: 19 A4 pages, 6,220 prose words including the 180-word executive summary, two maps, two biodiversity figures, two editable tables and 37 references.
+Finalised 7 December 2026: 19 A4 pages, 6,234 prose words including the 181-word executive summary, two maps, two biodiversity figures, two editable tables and 37 references.
 
 ## Data, results and supporting evidence
 

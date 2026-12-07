@@ -72,8 +72,7 @@ moth-specific eligibility. Do not use it to silently omit the South trap from
 the separate moth table. Eleven additions to `audit/derived_changes.csv` and
 `metadata/moth_date_resolution.json` document this decision.
 
-The approximate 12-hour protocol is nominal, with effective trap-hours left
-blank. No hourly catch rate, standardised species richness or replicated
+On 7 December a field participant confirmed that each trap operated for 12 hours, from 19:30 on 13 September to 07:30 on 14 September. The original summary field is blank. See the [participant confirmation in the report source crosswalk](../../report/draft/full_report_source_crosswalk_2026-12-05.csv). No hourly catch rate, standardised species richness or replicated
 slope-effect test is calculated. Trap catches remain separate from sweep-net
 records. The methods v4 source document was read but not changed.
 

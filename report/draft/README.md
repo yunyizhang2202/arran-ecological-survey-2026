@@ -2,7 +2,7 @@
 
 **Rewilding choices at Lochranza: an ecological assessment of two candidate sites**
 
-Final English version, 7 December 2026. The final report contains **6,220 prose words**, including the **180-word executive summary**; supporting information adds 52 words. It has **19 A4 pages, two maps, two biodiversity figures, two editable tables and 37 cited references**.
+Final English version, 7 December 2026. The final report contains **6,234 prose words**, including the **181-word executive summary**; supporting information adds 52 words. It has **19 A4 pages, two maps, two biodiversity figures, two editable tables and 37 cited references**.
 
 | Material | File |
 | --- | --- |
