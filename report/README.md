@@ -4,7 +4,7 @@ This directory contains the complete AI-assisted English review draft, its
 sources and historical report-preparation materials. It is not submitted work.
 
 - [Current Methods/Results fact and source support](writing_support/README.md).
-- [Current complete English v0.4, Word/PDF and targeted D32 review](draft/README.md).
+- [Current complete English v0.5, Word/PDF and scoped author revision](draft/README.md).
 - [Current 15-section writing plan](manuscript_setup/writing_plan_2026-11-28_ZH.md).
 - [Earlier Chinese outline, retained in the 27-Nov snapshot](references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md).
 - [Four-page joint review](references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf).

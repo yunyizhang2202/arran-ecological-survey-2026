@@ -1,4 +1,25 @@
-# Current complete English review draft — v0.4
+# Current complete English review draft — v0.5
+
+Updated 7 December 2026, scoped author expression revision. South-first phased restoration remains the recommendation. Six of 64 prose/summary paragraphs were edited; 58 are exact. The introduction, methods, results, references, maps and native tables are unchanged. No additional analysis or weekly-briefing citation was added.
+
+| Current deliverable | File |
+| --- | --- |
+| Editable English Word, 21 pages | [Word](full_report_2026-12-05_EN.docx) |
+| Same-text reading copy | [PDF](full_report_2026-12-05_EN.pdf) |
+| Canonical wording | [Markdown](full_report_2026-12-05_EN.md) |
+| Updated paragraph openings and unchanged evidence sources | [75-entry source crosswalk](full_report_source_crosswalk_2026-12-05.csv) |
+| Unchanged 36 references | [BibTeX](full_report_references_2026-12-05.bib) |
+| Six scoped changes and verification | [Author revision note](author_revision_2026-12-07_ZH.md) / [current QA](full_report_QA_2026-12-05.json) |
+
+Prose including lay summary: 6,046 words (summary 177; Introduction 436; Methods 1,225; Results 1,053; Discussion 3,155). The initial full-draft date remains in filenames; version/date inside the manuscript identify the current revision. Both maps and both editable tables retain their v0.4 content and layout. The complete Chinese v0.5 review copy is delivered separately to the author.
+
+The recommendation now leads directly with South, and the field-check condition for reconsidering North is stated once in the site-choice paragraph. Animal discussion leads with management consequences while retaining location/season limits. The conclusion ends with survival, height growth, retained resources and the next management decision. This is an expression revision using the existing evidence, not a new ecological finding.
+
+The previous same-name v0.4 source/Word/PDF, source mapping and QA are recoverable from [35459e42](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/35459e42bad599363b9644e3753c6913baab00a1/report/draft). The following sections record earlier review rounds; their counts and completion statements apply to those versions.
+
+---
+
+# Historical complete English review draft — v0.4
 
 Updated 5 December 2026, MINIMAL-AUTHOR-REVISION reduced r2 (L32/D32). Same-text Markdown, Word and PDF are ready for author review; not submitted. Only three authorised local changes were made. The original ecological argument, opening, focal mammals/birds, resource tradeoffs and establishment test remain.
 

@@ -1,3 +1,5 @@
+Current manuscript updated 7 December 2026: [v0.5, scoped six-paragraph author revision](../draft/README.md). Source evidence below is unchanged; previous v0.4 revision details remain historical.
+
 # Methods／Results：作者事实工作入口
 
 本目录保留METHODS-RESULTS-SUPPORT／D28C的66事实索引及L28C九节原工作页，作为完整稿Methods/Results的回源材料。原索引输入main `20796026392bbceeb1c2b81c468fa2c6aba3ad1c`，接入基底为`c4f712b5e3de6baaff560a1e8031ab67d61e4ca2`；不另造统计。

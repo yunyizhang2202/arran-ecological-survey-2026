@@ -1,3 +1,5 @@
+Current manuscript updated 7 December 2026: [v0.5, scoped six-paragraph author revision](../draft/README.md). Source evidence below is unchanged; previous v0.4 revision details remain historical.
+
 # Aligned evidence library and historical review
 
 The current complete manuscript is [English v0.4 with Word/PDF and targeted D32 review](../draft/README.md), updated 5 December under MINIMAL-AUTHOR-REVISION r2. Its original 35 references remain, with one official boundary-dataset entry added for the independently verified spatial result. The 27-November materials below remain the evidence-library entry and historical preparation output; statements about no report body apply to that earlier package.

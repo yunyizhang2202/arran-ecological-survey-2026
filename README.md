@@ -3,20 +3,19 @@
 Survey data, descriptive analyses, QGIS maps and report-preparation evidence for
 the two candidate rewilding plots near Lochranza, Isle of Arran.
 
-**Current stage: MINIMAL-AUTHOR-REVISION r2, 5 December.** English v0.4
-contains only the three authorised local revisions: simpler bird NA wording,
-independently verified designation overlap, and an explicit South-first phased
-restoration choice with North under current management. The existing ecological
-argument, focal animals, maps and six-option comparison remain. Targeted content
-and layout checks passed; same-text Markdown, editable Word and PDF are ready for
-author review. Earlier versions remain recoverable through Git; no school submission.
+**Current stage: scoped author expression revision, 7 December.** English v0.5
+clarifies the South-first recommendation, foregrounds management consequences of
+animal records, and ends with establishment outcomes and action. Six prose
+paragraphs changed; the remaining 58, evidence, maps and tables are unchanged.
+The complete Chinese review copy has been synchronised. Same-text English
+Markdown, Word and PDF are ready for author review; no school submission.
 
 ## Start here
 
 | What you need | Entry point |
 | --- | --- |
 | Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
-| Complete English v0.4: 6,141 prose words including 188-word summary; reviewed Word/PDF | [Read or edit the full draft](report/draft/README.md) |
+| Complete English v0.5: 6,046 prose words including 177-word summary; reviewed Word/PDF | [Read or edit the full draft](report/draft/README.md) |
 | Original plot areas and official SSSI/SPA intersections, reproducible small check | [Four-row CSV, sources and method](results/spatial_verification/README.md) |
 | Methods/Results facts, original L28C workpages and current missing-data wording | [Writing sources](report/writing_support/README.md) |
 | Manuscript figures, editable tables and English captions | [Current selection](report/manuscript_setup/figure_table_manifest.md) |
