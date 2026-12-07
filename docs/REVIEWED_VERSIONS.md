@@ -1,15 +1,13 @@
-# Final English revision — 7 December 2026
+# Report versions and historical snapshots
 
-6,175 prose words including 180-word summary; 37 references; 18 pages. [Final report](../report/draft/README.md). Chinese v0.7 is historical. Visual and source checks: [QA](../report/draft/full_report_QA_2026-12-05.json).
+The final English version is preserved at [d6c7985](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/d6c798504c67d5bdc9c8cec0865f9abdb0f52232/report/draft). It has 6,175 prose words including 180-word summary; 37 references; 18 pages. [Final report](../report/draft/README.md). Chinese v0.7 is historical. Visual and source checks: [QA](../report/draft/full_report_QA_2026-12-05.json).
 
----
-
-# Reviewed versions and historical snapshots
+## Historical stages
 
 | Evidence stage | Commit/source | Meaning |
 | --- | --- | --- |
-| Submission preparation v0.7, 7 December | [Current report and completion note](../report/draft/README.md); input `77a2e7ac984266406fe40508154ba1bde22b2e5e` | A4; no review-state labels; dated historical findings; explicit data/notes links and tool-use account; 38 checked references; English22/Chinese25 pages |
-| Author corrections v0.6, 7 December | [Current manuscript and correction note](../report/draft/README.md); input `a88585bdb2601314a8110468bd2e96b9a1ca432b` | Selected bilingual title; no uncertain headcounts; confirmed 12-hour light trapping; less repetitive qualification; two maps/two tables inline; English 22 and Chinese 25 pages |
+| Submission preparation v0.7, 7 December | [Archived v0.7](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/2bd94b495a60cd2917b69e541ecc88c4b64aba25/report/draft) | A4; no review-state labels; dated historical findings; explicit data/notes links and tool-use account; 38 checked references; English22/Chinese25 pages |
+| Author corrections v0.6, 7 December | [Archived v0.6](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/77a2e7ac984266406fe40508154ba1bde22b2e5e/report/draft) | Selected bilingual title; no uncertain headcounts; confirmed 12-hour light trapping; less repetitive qualification; two maps/two tables inline; English 22 and Chinese 25 pages |
 | Scoped author expression revision v0.5, 7 December | [Historical v0.5](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/a88585bdb2601314a8110468bd2e96b9a1ca432b/report/draft); input `35459e42bad599363b9644e3753c6913baab00a1` | Six prose paragraphs edited; 58 unchanged; same evidence, clearer site choice and ending; English 21 pages and Chinese 24 pages |
 | Minimal author revision v0.4 r2, 5 December | [Historical v0.4 and D32 review](https://github.com/yunyizhang2202/arran-ecological-survey-2026/tree/35459e42bad599363b9644e3753c6913baab00a1/report/draft); input `b65ab6146228137d6683332008365d4749fa0d57` | Three authorised changes only: NA wording, independent official-boundary overlap, explicit one-site recommendation; 36 references and same-text 21-page Word/PDF |
 | Independent designation overlap, 5 December | `55760b9a45e4e96f2d5b3c13b294e3f2e6e1d27e`; [reproducible check](../results/spatial_verification/README.md) | Original KML, official SSSI/SPA Current geometries, four-row CSV, explicit EPSG27700 operation and independent parse/intersection agreement |

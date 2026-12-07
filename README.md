@@ -1,82 +1,61 @@
 # Arran ecological survey, 2026
 
-Survey data, descriptive analyses, QGIS maps and report-preparation evidence for
-the two candidate rewilding plots near Lochranza, Isle of Arran.
+Data, descriptive analyses, QGIS projects and the ecological assessment of two candidate rewilding sites near Lochranza, Isle of Arran.
 
-**Current stage: final English report, 7 December.** The plain-language summary, A4 layout, references and tool-use account are finalised. English Word/PDF contains 6,175 prose words including the 180-word summary and 37 cited references. Tables and maps sit near their relevant narrative. The Chinese v0.7 is retained as a historical review copy; no new translation was requested. The repository remains private.
+## Final report
 
-## Start here
+**Rewilding choices at Lochranza: an ecological assessment of two candidate sites**
 
-| What you need | Entry point |
+[Read the PDF](report/draft/full_report_2026-12-05_EN.pdf) · [Download the Word document](report/draft/full_report_2026-12-05_EN.docx) · [Report sources and checks](report/draft/README.md)
+
+The final English report has 18 A4 pages, 6,175 prose words including its 180-word executive summary, two maps, two editable tables and 37 cited references. It recommends phased restoration on South, beginning with a local regeneration trial, while North retains its existing management.
+
+The date in the report filenames identifies the original drafting series; the linked files contain the final English version completed on 7 December 2026.
+
+## Explore the evidence
+
+| Material | Entry point |
 | --- | --- |
-| Complete deliverables guide | [成果导航 / deliverables](docs/DELIVERABLES.md) |
-| Final English: 6,175 prose words; 180-word summary; A4 Word/PDF | [Read or edit the report](report/draft/README.md) |
-| Original plot areas and official SSSI/SPA intersections, reproducible small check | [Four-row CSV, sources and method](results/spatial_verification/README.md) |
-| Methods/Results facts, original L28C workpages and current missing-data wording | [Writing sources](report/writing_support/README.md) |
-| Manuscript figures, editable tables and English captions | [Current selection](report/manuscript_setup/figure_table_manifest.md) |
-| Current manuscript writing plan: 15 sections, 7,430-word budget | [Chinese writing plan](report/manuscript_setup/writing_plan_2026-11-28_ZH.md) |
-| Current joint review and aligned references | [Four-page PDF](report/references/snapshot_2026-11-27/Arran_Joint_Review_2026-11-27.pdf) / [current entry](report/references/README.md) |
-| 27-Nov focal animals and six scenario fact rows | [One-page animal review](results/report_preparation/Arran_Animal_Baseline_Review_2026-11-27.pdf) / [source-linked package](results/report_preparation/README.md) |
-| Earlier candidate preview, including optional C3 | [Historical preview](mapping/report_candidates/exports/Arran_Candidate_Figures_Actual_Size.pdf) |
-| Candidate figures and source-number index (20 baseline + 8 focal entries) | [Read the guide](mapping/report_candidates/README_ZH.md) |
-| Earlier two-page Chinese working outline, retained in the 27-Nov snapshot | [PDF](report/references/snapshot_2026-11-27/Arran_Working_Outline_2026-11-27_ZH.pdf) / [editable text](report/references/snapshot_2026-11-27/outline_selected_2026-11-27_ZH.md) |
-| References, claims and six conditional actions | [Evidence library](report/references/README.md) |
-| Current biological results and interpretation | [Read results](results/current/README.md) |
-| Five-page descriptive evidence review | [Open PDF](results/report_evidence/Arran_Descriptive_Evidence_2026-11-26.pdf) |
-| Source-to-output checks and dated handoffs | [Verification index](results/verification/README.md) |
+| Deliverables and directory guide | [Deliverables](docs/DELIVERABLES.md) |
+| Preserved survey workbooks | [Original data](data/raw/) and [source manifest](metadata/sources.csv) |
+| Current biological summaries | [Results and interpretation](results/current/README.md) |
+| Two maps used in the report | [Habitat evidence PDF](mapping/report_candidates/exports/C1_Habitat_Evidence.pdf) and [management/access PDF](mapping/report_candidates/exports/C2_Management_Access.pdf) |
+| Editable QGIS projects and map sources | [Habitat project](mapping/phase1_working/README.md) and [report map guide](mapping/report_candidates/README_ZH.md) |
+| All 48 field target notes and original source rows | [Target-note index](mapping/phase1_working/tables/target_note_index.csv) |
+| Plot areas and official SSSI/SPA intersections | [Reproducible spatial check](results/spatial_verification/README.md) |
+| References cited in the final report | [BibTeX](report/draft/full_report_references_2026-12-05.bib) and [reference audit](report/draft/reference_audit_2026-12-07.json) |
+| Trace observations and sources into the report | [81-entry source crosswalk](report/draft/full_report_source_crosswalk_2026-12-05.csv) |
+| Earlier drafts and preparation material | [Version history](docs/REVIEWED_VERSIONS.md) |
 
-## Figure candidates
+## Data and source versions
 
-| Candidate | Purpose | Files |
-| --- | --- | --- |
-| C1: paired habitat evidence | Seven provisional units, selected field support and explicit undelineated ground | [PDF](mapping/report_candidates/exports/C1_Habitat_Evidence.pdf) / [PNG](mapping/report_candidates/exports/C1_Habitat_Evidence.png) |
-| C2: management and access evidence | Field evidence positions, official routes and group-reported access sketches | [PDF](mapping/report_candidates/exports/C2_Management_Access.pdf) / [PNG](mapping/report_candidates/exports/C2_Management_Access.png) |
-| C3: Bracken recorded quantities | Optional descriptive figure; retain only if it adds to the Results table | [PDF](mapping/report_candidates/exports/C3_Bracken_Records.pdf) / [PNG](mapping/report_candidates/exports/C3_Bracken_Records.png) |
+Fieldwork took place in September 2026. The six complete workbooks in `data/raw/` are preserved 24-November snapshots. Bounded online insect and bird/bat cell-value extracts from 26 November are stored separately in `data/raw_snapshots/`; they are not replacement complete workbooks.
 
-The paired maps use the same 1:20,000 scale. New candidate text has verified
-embedded Times New Roman. Existing detailed layouts retain their prior styling;
-their inclusion here does not mean all earlier figures have been restyled.
-No candidate estimates habitat area, comparable slope-level richness or animal
-density. Buffer figure 2 remains archive-only and is not selected for the report.
+| Survey | Recording units used in the descriptive summaries |
+| --- | --- |
+| Vegetation | 368 occurrence rows; 75 numeric source positions, 73 mapped |
+| Terrestrial invertebrates | 75 non-light-trap sampling events and two light-trap nights |
+| Birds and bats | 12 point-count visits, 32 bird-audio events and 21 bat-audio events |
+| Freshwater and bog | Nine pond-dip sites, two kick-sample sites and seven separate vegetation sites |
+| Mammals | Nine camera-date events and 19 table-referenced photographs |
 
-## Editable maps and detailed appendices
+The 12 updated bird point-count event names were checked on 7 December. Their NS/SS prefixes match the existing slope assignments. Current result tables retain the snapshot `eventID` for joins and add `current_eventID`; see the [ID crosswalk](metadata/bird_point_count_id_updates_2026-12-07.csv).
 
-- **Canonical project:** [Arran_Phase1_Working.qgz](mapping/phase1_working/Arran_Phase1_Working.qgz), 17 layouts.
-- **Derived candidate project:** [Arran_Report_Candidates.qgz](mapping/report_candidates/Arran_Report_Candidates.qgz), 19 layouts including the two new candidate layouts.
-- [Nine-method survey-location atlas](mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf).
-- [North/South management atlas](mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf).
-- [Method units, completeness and monitoring needs](mapping/management_and_coverage/exports/Arran_Survey_Methods_and_Gaps.pdf).
-- [Vegetation Group method/access evidence](mapping/vegetation_field_evidence/README.md), including the original GeoPDF, nine source images, 14 editable schematic features and a source-number audit.
-- [Detailed habitat interpretation and imagery](mapping/phase1_working/README.md).
+Each method retains its own sampling unit. Repeated photographs, acoustic labels and observation rows are not pooled into a count of independent animals. Habitat units are provisional; source locations and interpreted habitat extents are distinguished in the map guides.
 
-Keep the complete `mapping/` directory structure when moving a project. The
-canonical project was not replaced by the derived candidate project.
+## QGIS and map outputs
 
-## Survey coverage and source versions
+- [Arran_Phase1_Working.qgz](mapping/phase1_working/Arran_Phase1_Working.qgz): canonical habitat project, 17 layouts.
+- [Arran_Report_Candidates.qgz](mapping/report_candidates/Arran_Report_Candidates.qgz): derived project, 19 layouts, including the two report-map layouts.
+- [Survey-location atlas](mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf): nine survey methods.
+- [Management and access atlas](mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf).
+- [Vegetation Group field-map evidence](mapping/vegetation_field_evidence/README.md): source map, sketches and editable schematic features.
 
-| Survey | Current recording units | Important distinction |
-| --- | --- | --- |
-| Vegetation | 368 occurrence rows; 75 numeric source positions, 73 mapped | Records/positions are not independent quadrats or habitat area |
-| Terrestrial invertebrates | 77 events: 75 non-moth sampling events plus two moth trap-nights | Sweep-netting and woodland branch-beating protocols must be distinguished |
-| Birds/bats | 65 defined events: 12 point-count visits, 32 bird-audio and 21 bat-audio events | Six count stations plus 12 acoustic address locations; events are not independent devices/animals |
-| Freshwater/bog | Nine pond-dip sites, two kick-sample sites and seven separate Phase 1 plant sites | Within-site replicates and separate methods are not pooled as independent sites |
-| Cameras | Nine camera-date events; 19 table-referenced photographs | Photographs may repeat animals; effective operation remains unknown |
+Keep the complete `mapping/` directory structure when moving a project. The two report maps use the same 1:20,000 scale. Their PDFs embed Times New Roman; editing the layouts requires the font to be installed. The optional bracken plot and buffer experiments are supporting or historical materials, not additional figures in the final report.
 
-The six complete workbooks in `data/raw/` remain the preserved **24 November**
-snapshots. Insect and bird/bat online cell-value extracts were read on **26
-November** at documented ranges; they are not full replacement XLSX downloads.
-Raw identifiers, missing values, corrections and source rows remain traceable.
-South woodland W1-W10 results are present, including explicit W6 absence/zero.
+## Reproduce the descriptive outputs
 
-See [28 source-number entries with units and denominators](mapping/report_candidates/core_numbers_and_sources.csv),
-[source manifest](metadata/sources.csv), [field dictionary](metadata/field_dictionary.csv)
-and [current results](results/current/README.md). Counts from different methods
-must not be added into a single biological sample size or used to rank plots.
-
-## Rebuild the reviewed outputs
-
-After cloning, restore the offline map assets first. The delivery ZIP already
-contains complete rasters; a fresh Git clone reconstructs them from checked parts.
+Run from the repository root after cloning:
 
 ```bash
 python scripts/restore_map_assets.py
@@ -86,40 +65,12 @@ python scripts/analyse_current.py
 python scripts/verify_current.py
 ```
 
-GIS rebuilds need the Python interpreter supplied with QGIS. Additional map and
-candidate commands, dependencies and font checks are in the relevant mapping
-guides. Editing/rebuilding new candidates requires genuine Times New Roman;
-reading the embedded-font PDFs does not require installing it. The workflow
-does not refresh web sources or overwrite raw workbooks.
+Map rebuilds require the Python environment supplied with QGIS. Additional commands and dependencies are documented with each map project. After rebuilding bird tables and their location joins, run `python scripts/sync_bird_point_count_ids.py` to add the checked current identifiers again. The workflow preserves the dated raw inputs.
 
-## Limits that remain material
+## Attribution and reuse
 
-- All seven habitat units remain provisional; formal supplied plot boundaries,
-  field record points and interpreted habitat extents are different objects.
-- Two bird events, `SS-BBS-AUBI-E159-2` and `SS-BBS-AUBI-M169-1`, still contain NA
-  at the coordinator's last direct source check, 26 November 16:15. Three other
-  NA periods are recording-data unavailable under the source README rule.
-- Bat occurrence `SS-BBS-AUBA-E139-1` has no matching event definition. It is
-  retained without an inferred location or recording effort.
-- Effective acoustic/camera operation and key automatic identifications are
-  not fully validated. No hourly detection rate, density or occupancy is inferred.
-- Two Vegetation Group pin-number conflicts are retained without changing raw
-  point values. Access sketches do not establish exact surveyed area, public
-  rights or visitor pressure.
+Field records were collected by the survey teams. Original group data and third-party mapping assets retain their existing attribution and terms; no blanket open-data licence is assigned.
 
-These limits constrain specific claims; they do not prevent descriptive
-report planning. External follow-up is coordinated in one place rather than
-repeated across analysis threads.
+ChatGPT supported literature searches, coding, data checks, map preparation, QGIS guidance, and writing and revision of the report text. The final report includes its tool-use account.
 
-## History and reuse
-
-The [version guide](docs/REVIEWED_VERSIONS.md) distinguishes reviewed evidence,
-later presentation work and historical snapshots. Earlier annotated code and
-tabular workflows remain in `archive/`; the [historical restoration script](scripts/restore_historical_workflow.py)
-restores their dated inputs without silently replacing current results.
-
-This repository is private while class data and the assessment are being worked
-on. Original group data and third-party basemaps retain their existing terms
-and attribution; no new open-data licence is assigned. Login information,
-personal email exports and course lecture files are not included. Field records were collected by the field teams. ChatGPT supported literature
-searches, coding, data checks, map preparation, QGIS guidance, and writing and revision of the report text. The report includes a concise account of this use.
+Dated drafts, preparation notes and archived workflows are retained for traceability. Use the final report and current results above for the accepted conclusions; use the [version guide](docs/REVIEWED_VERSIONS.md) for historical material.
