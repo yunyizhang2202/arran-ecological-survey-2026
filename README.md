@@ -8,9 +8,9 @@ Data, descriptive analyses, QGIS projects and the ecological assessment of two c
 
 [Read the PDF](report/draft/full_report_2026-12-05_EN.pdf) · [Download the Word document](report/draft/full_report_2026-12-05_EN.docx) · [Report sources and checks](report/draft/README.md)
 
-The final English report has 19 A4 pages, 6,234 prose words including its 181-word executive summary, two maps, two biodiversity figures, two editable tables and 37 cited references. It recommends phased restoration on South, beginning with a local regeneration trial, while North retains its existing management.
+The final English report has 18 A4 pages, 5,455 prose words including its 159-word executive summary, two maps, two biodiversity figures, two editable tables and 37 cited references. It recommends phased restoration on South, starting with assessment of invasive rhododendron on wet ground and a local trial to protect native regeneration, while North retains its existing management.
 
-The date in the report filenames identifies the original drafting series; the linked files contain the final English version completed on 7 December 2026.
+The date in the report filenames identifies the original drafting series; the linked files contain the final English version completed on 8 December 2026.
 
 ## Explore the evidence
 
@@ -19,7 +19,7 @@ The date in the report filenames identifies the original drafting series; the li
 | Deliverables and directory guide | [Deliverables](docs/DELIVERABLES.md) |
 | Preserved survey workbooks | [Original data](data/raw/) and [source manifest](metadata/sources.csv) |
 | Current biological summaries | [Results and interpretation](results/current/README.md) |
-| Two maps used in the report | [Habitat evidence PDF](mapping/report_candidates/exports/C1_Habitat_Evidence.pdf) and [management/access PDF](mapping/report_candidates/exports/C2_Management_Access.pdf) |
+| Two maps used in the report | [Habitat evidence](report/draft/figures/habitat_evidence.png) and [management/access](report/draft/figures/management_access.png) |
 | Biodiversity figures | [Bracken sweep catches](report/draft/figures/bracken_catches.png) and [birds recorded on point counts](report/draft/figures/bird_point_counts.png) |
 | Editable QGIS projects and map sources | [Habitat project](mapping/phase1_working/README.md) and [report map guide](mapping/report_candidates/README_ZH.md) |
 | All 48 field target notes and original source rows | [Target-note index](mapping/phase1_working/tables/target_note_index.csv) |

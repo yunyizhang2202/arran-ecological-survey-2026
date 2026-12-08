@@ -1,18 +1,18 @@
 {
-  "version": "Final English report with revised figures and table layout",
-  "date": "2026-12-07",
-  "input_main": "9ee86b70181aebe3720528ae37f64c4847338fb6",
-  "scope": "Final figure design, table pagination and scoped wording changes.",
+  "version": "Final English report, 8 December 2026",
+  "date": "2026-12-08",
+  "input_main": "ba9cb8f04425a888469309f53aad9290ba796e27",
+  "scope": "South and North plant identification, site choice, evidence and figure/table presentation.",
   "word_counts": {
-    "Executive summary": 181,
+    "Executive summary": 159,
     "Introduction": 436,
     "Methods": 1257,
-    "Results": 1189,
-    "Discussion": 3171,
+    "Results": 1202,
+    "Discussion": 2401,
     "Supporting information": 52
   },
-  "prose_including_summary": 6234,
-  "prose_and_supporting_information": 6286,
+  "prose_including_summary": 5455,
+  "prose_and_supporting_information": 5507,
   "references": 37,
   "peer_reviewed_journal_articles": 15,
   "method_preprints": 1,
@@ -32,8 +32,8 @@
   ],
   "figures": 4,
   "editable_tables": 2,
-  "table_cells_unchanged": true,
-  "original_map_and_embedded_font_parts_identical": true,
+  "table_cells_unchanged": false,
+  "original_map_and_embedded_font_parts_identical": false,
   "map_width_mm": [
     170,
     170
@@ -49,16 +49,16 @@
     "Figure 3": 9,
     "Figure 4": 10,
     "Table 2 Alternatives": 13,
-    "Supporting information": 17,
-    "References": 18
+    "Supporting information": 16,
+    "References": 16
   },
-  "page_count": 19,
+  "page_count": 18,
   "pages": [
     {
       "page": 1,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3572,
+      "characters": 3367,
       "outside_page_text": []
     },
     {
@@ -93,7 +93,7 @@
       "page": 6,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3265,
+      "characters": 3277,
       "outside_page_text": []
     },
     {
@@ -121,108 +121,102 @@
       "page": 10,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 2413,
+      "characters": 2141,
       "outside_page_text": []
     },
     {
       "page": 11,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 4183,
+      "characters": 4086,
       "outside_page_text": []
     },
     {
       "page": 12,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3497,
+      "characters": 3506,
       "outside_page_text": []
     },
     {
       "page": 13,
       "width_pt": 841.8897705078125,
       "height_pt": 595.303955078125,
-      "characters": 3867,
+      "characters": 3763,
       "outside_page_text": []
     },
     {
       "page": 14,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 4139,
+      "characters": 4092,
       "outside_page_text": []
     },
     {
       "page": 15,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 4058,
+      "characters": 4017,
       "outside_page_text": []
     },
     {
       "page": 16,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 4444,
+      "characters": 4513,
       "outside_page_text": []
     },
     {
       "page": 17,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 2125,
+      "characters": 4922,
       "outside_page_text": []
     },
     {
       "page": 18,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 4921,
-      "outside_page_text": []
-    },
-    {
-      "page": 19,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 4873,
+      "characters": 1233,
       "outside_page_text": []
     }
   ],
   "pdf_fonts": {
-    "TimesNewRomanPSMT": 62326,
-    "TimesNewRomanPS-BoldMT": 1112,
-    "TimesNewRomanPS-ItalicMT": 382,
-    "NotoSans-Regular": 2
+    "TimesNewRomanPSMT": 55416,
+    "TimesNewRomanPS-BoldMT": 1110,
+    "TimesNewRomanPS-ItalicMT": 361,
+    "NotoSans-Regular": 0
   },
   "visual_review": "Checked all figure captions and page bounds, portrait-to-landscape flow and final figure appearance.",
   "files": {
     "full_report_2026-12-05_EN.md": {
-      "bytes": 64396,
-      "sha256": "0423df840fe14f291b6d887f28384ba0d8f531f68e05d3572e097aa1bcccdacb"
+      "bytes": 57966,
+      "sha256": "e8a88ccd91a4c042617f9075dbb3e936ed53e96eb6d485675961612f6b8d98d3"
     },
     "full_report_2026-12-05_EN.docx": {
-      "bytes": 5153848,
-      "sha256": "2dfa29de3a332fa05d899226d64277c0d97ea67506f0e0773c0f2406e5ebb079"
+      "bytes": 5080615,
+      "sha256": "b8d57674fb0864b5f73ae9b30a60f33222b24c9076a35e73df94a9957b53f22a"
     },
     "full_report_2026-12-05_EN.pdf": {
-      "bytes": 1093441,
-      "sha256": "50a26797ff0ccdad84689441f6a3be7e142c3ffcf2ac91034fc5e88d9b5e4015"
+      "bytes": 1081482,
+      "sha256": "3de79799d1cd6c4beb45fa885ec91c9a8d214da247b0857448df511d79bf65ac"
     },
     "full_report_references_2026-12-05.bib": {
       "bytes": 15673,
       "sha256": "34ac9e7f23f980fc1b60fdb49c088cbda0461573c2a84fe3c463c7ab0517064b"
     },
     "full_report_source_crosswalk_2026-12-05.csv": {
-      "bytes": 117193,
-      "sha256": "23f4ec3d61dbe6f810443b9764a3458064f1cd4aee3185a9d65bcb0db5886176"
+      "bytes": 120218,
+      "sha256": "aa74026099f4eaea9c4d461095bf461e4646199aebeb87031e8636c73ca88a6b"
     }
   },
   "source_rebuild_verification": "Markdown and Word carry the same revised body text and captions.",
   "author_source": "User-uploaded 111.docx, accepted as final on 7 December 2026",
   "author_formatting": "Based on the author-supplied Word. Original maps and table wording retained.",
   "changes_from_previous_final": [
-    "Use greyscale for bracken composition and a blue sequential palette with labelled panels for bird records.",
-    "Move the bracken and rhododendron discussion ahead of the landscape table.",
-    "Revise summary, methods, trial location and conclusion wording."
+    "Separate species-level South plant records from North field notes.",
+    "Ground South selection in invasive shrub assessment and a local woody recruitment trial with a matched untreated South reference.",
+    "Shorten repeated limitations, carbon and drainage discussion; clarify open bird feeding habitat.",
+    "White table headings and reader-facing map titles. Move the wet-habitat discussion before Table 2."
   ]
 }
