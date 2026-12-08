@@ -8,7 +8,7 @@ Data, descriptive analyses, QGIS projects and the ecological assessment of two c
 
 [Read the PDF](report/draft/full_report_2026-12-05_EN.pdf) · [Download the Word document](report/draft/full_report_2026-12-05_EN.docx) · [Report sources and checks](report/draft/README.md)
 
-The final English report has 18 A4 pages, 5,455 prose words including its 159-word executive summary, two maps, two biodiversity figures, two editable tables and 37 cited references. It recommends phased restoration on South, starting with assessment of invasive rhododendron on wet ground and a local trial to protect native regeneration, while North retains its existing management.
+The final English report has 16 A4 pages, 4,495 prose words including its 159-word executive summary, two maps, two biodiversity figures, two editable tables and 37 cited references. It recommends phased restoration on South, starting with assessment of invasive rhododendron on wet ground and a local trial to protect native regeneration, while North retains its existing management.
 
 The date in the report filenames identifies the original drafting series; the linked files contain the final English version completed on 8 December 2026.
 

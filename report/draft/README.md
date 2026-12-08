@@ -2,7 +2,7 @@
 
 **Rewilding choices at Lochranza: an ecological assessment of two candidate sites**
 
-Final English version, 8 December 2026. The final report contains **5,455 prose words**, including the **159-word executive summary**; supporting information adds 52 words. It has **18 A4 pages, two maps, two biodiversity figures, two editable tables and 37 cited references**.
+Final English version, 8 December 2026. The final report contains **4,495 prose words**, including the **159-word executive summary**; supporting information adds 52 words. It has **16 A4 pages, two maps, two biodiversity figures, two editable tables and 37 cited references**.
 
 | Material | File |
 | --- | --- |
@@ -20,7 +20,7 @@ The initial 5-December date is retained in filenames for continuity. These links
 
 ## Presentation and evidence
 
-The executive summary uses plain language. Figures and tables appear beside the relevant narrative, with portrait A4 text and landscape A4 tables. Table 1 is on page 3. Figures 1–4 are on pages 7–10, Table 2 on page 13 and supporting information on page 16. References begin on page 16.
+The executive summary uses plain language. Figures and tables appear beside the relevant narrative, with portrait A4 text and landscape A4 tables. Table 1 is on page 3. Figures 1–4 are on pages 7–10, Table 2 on page 12 and supporting information on page 14. References begin on page 15.
 
 The shared-workbook point-count IDs were checked individually on 7 December: all twelve NS/SS prefixes match the established slope assignments. Current results retain original join keys and add the [current identifiers](../../metadata/bird_point_count_id_updates_2026-12-07.csv). Counts and site assignments are unchanged.
 
