@@ -1,18 +1,18 @@
 {
-  "version": "Final English report with concise legends and discussion",
+  "version": "Submission copy checked against assessment brief",
   "date": "2026-12-08",
-  "input_main": "410cae04c441608cc341c06f94b3f97eb0942ce2",
-  "scope": "Remove repeated caveats, shorten four figure legends and both table notes, retain study results and management decisions.",
+  "input_main": "8ebf3b898fc692b26257376fe0d5dc5a0607763d",
+  "scope": "Check report against marking criteria, original field observations, survey effort, citations and complete rendered PDF.",
   "word_counts": {
-    "Executive summary": 159,
+    "Executive summary": 167,
     "Introduction": 307,
     "Methods": 1221,
-    "Results": 1085,
-    "Discussion": 1723,
-    "Supporting information": 52
+    "Results": 1039,
+    "Discussion": 1701,
+    "Supporting information": 55
   },
-  "prose_including_summary": 4495,
-  "prose_and_supporting_information": 4547,
+  "prose_including_summary": 4435,
+  "prose_and_supporting_information": 4490,
   "references": 37,
   "peer_reviewed_journal_articles": 15,
   "method_preprints": 1,
@@ -41,14 +41,14 @@
   "review_state_labels_removed": true,
   "no_comments_or_tracked_changes": true,
   "bird_current_ids": "12 verified aliases; current_eventID added, all original values and slope assignments unchanged",
-  "AI_use_account": "Preserved verbatim from the author-approved 111.docx.",
+  "AI_use_account": "Disclosure in supporting information describes searches, code, data checks, QGIS guidance and work on the English text.",
   "exhibit_pages": {
-    "Table 1 Survey": 3,
+    "Table 1. Survey": 3,
     "Figure 1": 7,
     "Figure 2": 8,
     "Figure 3": 9,
     "Figure 4": 10,
-    "Table 2 Alternatives": 12,
+    "Table 2. Management": 12,
     "Supporting information": 14,
     "References": 15
   },
@@ -58,7 +58,7 @@
       "page": 1,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3268,
+      "characters": 3328,
       "outside_page_text": []
     },
     {
@@ -72,7 +72,7 @@
       "page": 3,
       "width_pt": 841.8897705078125,
       "height_pt": 595.303955078125,
-      "characters": 2395,
+      "characters": 2434,
       "outside_page_text": []
     },
     {
@@ -93,63 +93,63 @@
       "page": 6,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 2791,
+      "characters": 2709,
       "outside_page_text": []
     },
     {
       "page": 7,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 1369,
+      "characters": 1263,
       "outside_page_text": []
     },
     {
       "page": 8,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 1717,
+      "characters": 1590,
       "outside_page_text": []
     },
     {
       "page": 9,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 1181,
+      "characters": 1182,
       "outside_page_text": []
     },
     {
       "page": 10,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 2130,
+      "characters": 2187,
       "outside_page_text": []
     },
     {
       "page": 11,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3558,
+      "characters": 3420,
       "outside_page_text": []
     },
     {
       "page": 12,
       "width_pt": 841.8897705078125,
       "height_pt": 595.303955078125,
-      "characters": 3169,
+      "characters": 3174,
       "outside_page_text": []
     },
     {
       "page": 13,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3706,
+      "characters": 3658,
       "outside_page_text": []
     },
     {
       "page": 14,
       "width_pt": 595.303955078125,
       "height_pt": 841.8897705078125,
-      "characters": 3860,
+      "characters": 3831,
       "outside_page_text": []
     },
     {
@@ -168,40 +168,40 @@
     }
   ],
   "pdf_fonts": {
-    "TimesNewRomanPSMT": 46497,
-    "TimesNewRomanPS-BoldMT": 1110,
+    "TimesNewRomanPSMT": 46135,
+    "TimesNewRomanPS-BoldMT": 1116,
     "TimesNewRomanPS-ItalicMT": 361,
     "NotoSans-Regular": 0
   },
   "visual_review": "Checked all figure captions and page bounds, portrait-to-landscape flow and final figure appearance.",
   "files": {
     "full_report_2026-12-05_EN.md": {
-      "bytes": 49015,
-      "sha256": "8dac7aebd7fa78d338a76912b85902711fc002db1b46af9233e25309613c3800"
+      "bytes": 48644,
+      "sha256": "aa1d8baaf73adc31103d0bab9ff5a842e570e686ebefdbbdf5664b8f57a89778"
     },
     "full_report_2026-12-05_EN.docx": {
-      "bytes": 5077406,
-      "sha256": "042b5c089230badf226d3c37c8368dda464006d3af2d1b656a81284e74e6abab"
+      "bytes": 5077476,
+      "sha256": "2988d9e2f39cb529b8b2fbed889fef62d9bb09e9ddbfdad069103cb95a220f88"
     },
     "full_report_2026-12-05_EN.pdf": {
-      "bytes": 1065765,
-      "sha256": "37e12e1d15d455ed8611fe1bf404c9076f85355ed23da80e1dffccc7a2e137af"
+      "bytes": 1067188,
+      "sha256": "b9334dde2d99f13cbc3c91b5034eb1ac87ab73b959c5a080d02843b96eb3658b"
     },
     "full_report_references_2026-12-05.bib": {
       "bytes": 15673,
       "sha256": "34ac9e7f23f980fc1b60fdb49c088cbda0461573c2a84fe3c463c7ab0517064b"
     },
     "full_report_source_crosswalk_2026-12-05.csv": {
-      "bytes": 120430,
-      "sha256": "5cc9d31116c4ecf94771c5d99b303a4058d93981b0eecfe2388cbd2e859e3ce5"
+      "bytes": 120460,
+      "sha256": "6d2be9292af2c7845b8d615fe9aa63b134cf727574d1247f7a1440bc440e731a"
     }
   },
   "source_rebuild_verification": "Markdown and Word carry the same revised body text and captions.",
   "author_source": "User-uploaded 111.docx, accepted as final on 7 December 2026",
   "author_formatting": "Original document styles, maps, data figures and white table headers retained.",
   "changes_from_previous_final": [
-    "Shorten all four figure legends and two table notes.",
-    "Remove repeated survey caveats and retain the conditions for expanding or stopping the South trial.",
-    "Place Table 2 at a portrait-to-landscape page boundary after the invasive shrub discussion."
+    "Identify three South hawthorn notes and the contrasting North bracken target notes.",
+    "Clarify acoustic units, woodland and stream catches, and matched sampling for repeat bracken surveys.",
+    "Clarify site checks, evidence for grazing outcomes, lay summary and concluding recommendation."
   ]
 }

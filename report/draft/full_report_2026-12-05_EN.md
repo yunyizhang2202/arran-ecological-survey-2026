@@ -2,7 +2,7 @@
 
 # Executive summary
 
-Choose the southern site near Lochranza for restoration and keep the northern site under its current management. A survey of plants and wildlife found open ground, wet areas, trees and shrubs on both sites. On the southern site, surveyors found young woody plants damaged by feeding animals. They also recorded an invasive rhododendron as abundant at two locations, one on bog and one on heath. Much of the southern site lies within a protected area. Cameras recorded deer and red squirrels nearby.
+Choose the southern site near Lochranza for restoration and keep the northern site under its current management. Three days of fieldwork and a review of conservation records informed the choice. Surveyors found open ground, wet areas, trees and shrubs on both sites. On the southern site, surveyors found young woody plants damaged by feeding animals. They also recorded an invasive rhododendron as abundant at two locations, one on bog and one on heath. Much of the southern site lies within a protected area. Cameras recorded deer and red squirrels nearby.
 
 Start by mapping the edges of those rhododendron patches and checking how native plants are growing beneath and around them. This will show where control would help most. Near the browsed plants, protect a small group of young native trees or shrubs and follow a similar unprotected group nearby. Extend protection if more young plants survive and grow. Keep pools and wet ground clear of the work, leave open feeding habitat for birds and keep paths usable.
 
@@ -33,7 +33,7 @@ Records followed the Global Biodiversity Information Facility Sampling Event tem
 | Method | Units and locations | Sampling effort | Principal records and limits |
 | --- | --- | --- | --- |
 | Vegetation | 75 numeric positions: 21 North, 54 South; 73 mapped. | Two North and three South transects described; some South event lengths/times recorded. Completed transect effort and independence of positions remain unverified. | 368 occurrence rows; ordinal DAFOR. Positions are not independent quadrats. |
-| Terrestrial invertebrates | 75 non-moth events: 36 North, 39 South. | Sweep-netting and woodland branch-beating protocols differ. | All events have result rows. South woodland: ten samples, including one explicit zero; identification levels are mixed. |
+| Terrestrial invertebrates | 75 daytime sampling events: 36 North, 39 South. | Sweep-netting and woodland branch-beating protocols differ. | All events have result rows. South woodland: ten samples, including one explicit zero; identification levels are mixed. |
 | Moth trapping | Two trap-nights, one per plot. | 13–14 September, 19:30–07:30; 12 h per trap. | Recorded catch: 104 North, 23 South. |
 | Bird point counts | 12 visits at six stations: three stations per plot. | Ten minutes per visit; repeat visits are retained. | Meadow pipit recorded on five visits across four stations, stonechat on one North visit. |
 | Bird acoustics | 32 processing events across both plots. | Scheduled periods are not verified recording hours. | Usable classification results: 27 of 32 events. NA periods are excluded from detection summaries. |
@@ -43,7 +43,7 @@ Records followed the Global Biodiversity Information Facility Sampling Event tem
 | Stream kick sampling | Two sites, one per plot; six within-site replicates per site. | 60 kicks per site. | North recorded quantity: four; South recorded zero. |
 | Bog Phase 1 vegetation | Seven South plant sites, separate from the nine pond-dip sites. | Site lists with ordinal abundance; no comparable area-based effort. | 38 plant occurrence rows describe vegetation at the sampled sites. |
 
-Notes. Camera-days measure deployment time. Acoustic effort is reported as processing events.
+Notes. Camera-days measure deployment time. Acoustic totals count processing events. Effective recording hours are unknown.
 
 ## Habitat, vegetation and spatial recording
 
@@ -89,9 +89,9 @@ Resident deer around Lochranza are described by Arran Deer Management Group (n.d
 
 Both slopes contained a mixture of open vegetation and woody features (Figure 1). North records included woodland, continuous bracken, acid grassland, heath and grassland–bog or grassland–heath mosaics. South included broadleaved woodland, scrub, bracken, acid and marshy grassland, wet dwarf-shrub heath, wet modified bog and mosaics. Some grassland source names and codes differed or were uncertain. The selected worksheets contained 69 North and 299 South occurrence rows, with unequal documentation rather than standardised measures of diversity or cover.
 
-North notes described variation beneath the vegetation canopy: soft rush in the understorey at one location and no understorey at another. A woodland record included beech and a common frog. A heath–acid-grassland–bog mosaic contained bare peat, muddy ground, dung, tracks, wool and young *Rhododendron*.
+North bracken had soft rush beneath it at TN02 and no understorey at TN08. A woodland record included beech and a common frog. A heath–acid-grassland–bog mosaic contained bare peat, muddy ground, dung, tracks, wool and young *Rhododendron*.
 
-South wet-ground records included small pools, inundated ground and a location where both *Molinia* and *Sphagnum* were abundant. Surveyors recorded *Rhododendron ponticum* as abundant on wet modified bog and on wet dwarf-shrub heath. Other records ranged from rare to frequent. The North field notes identified rhododendron to genus. On South, surveyors noted heavily browsed hawthorn at one position and heavy damage to smaller woody plants at another. At a third position, smaller plants showed greater damage. A nearby back garden may have influenced a separate, apparently ungrazed position. The bog survey added 38 plant records from seven South sites classified as wet modified bog.
+South wet-ground records included small pools, inundated ground and a location where both *Molinia* and *Sphagnum* were abundant. Surveyors recorded *Rhododendron ponticum* as abundant on wet modified bog and on wet dwarf-shrub heath. Other records ranged from rare to frequent. The North field notes identified rhododendron to genus. On South, surveyors recorded browsing on hawthorn at three positions (TN19, TN35 and TN38). Two further notes described damage to smaller plants (TN20 and TN34). A nearby back garden may have influenced a separate, apparently ungrazed position. The bog survey added 38 plant records from seven South sites classified as wet modified bog.
 
 ![Figure 1](figures/habitat_evidence.png)
 
@@ -103,7 +103,7 @@ The complete target-note index contains 48 entries, identified by note ID and ve
 
 ## Terrestrial and aquatic invertebrate records
 
-Ticks accounted for 72% of the North bracken catch (105 of 145) and 76% of the South catch (65 of 85). The remaining catch comprised 40 individuals on North and 20 on South (Figure 2). Woodland results were also available on both slopes: three North events produced a strictly linked quantity of 32, while ten South events produced 24, with nine positive events and one explicit zero. The terrestrial dataset defined 75 non-light-trap events, 36 North and 39 South, all with result rows.
+Ticks accounted for 72% of the North bracken catch (105 of 145) and 76% of the South catch (65 of 85). The remaining catch comprised 40 individuals on North and 20 on South (Figure 2). Three woodland samples yielded 32 invertebrates on North. Ten samples yielded 24 on South, with no catch in one sample.
 
 ![Figure 2](figures/bracken_catches.png)
 
@@ -111,7 +111,7 @@ Figure 2. Ticks and other invertebrates collected in bracken sweeps on North (15
 
 The 12-hour light-trap samples produced reported catches of 104 North and 23 South. Catches included non-moth labels such as Arachnida and *Athalia rosae*, so these totals represent all recorded trap contents.
 
-All nine pond-dip sites contained positive records. Labels included Anisoptera, Zygoptera, Diptera, Coleoptera, Dytiscidae and *Dytiscus marginalis*, spanning several taxonomic levels. The North stream sample had a recorded quantity of four, while the South stream sample contained an explicit zero marker.
+All nine pond-dip sites contained positive records. Labels included Anisoptera, Zygoptera, Diptera, Coleoptera, Dytiscidae and *Dytiscus marginalis*, spanning several taxonomic levels. The stream samples yielded four invertebrates on North and none on South.
 
 ## Mammal records and camera locations
 
@@ -125,7 +125,7 @@ Figure 3. Management observations and field access on the North and South plots.
 
 ## Birds and automatic acoustic records
 
-Wrens were recorded on five of six visits on North and three of six on South. Grey wagtails were recorded on three South visits and none on North (Figure 4). Meadow pipit (*Anthus pratensis*) was recorded during five point-count visits at four stations: four visits across North N1, N2 and N3, including both N3 visits, and one at South S2. Stonechat (*Saxicola rubicola*) was reported once at North N1 on 14 September, with source quantity two. Golden eagle (*Aquila chrysaetos*) was recorded from North N3 on the afternoon of 15 September, separately from a South vegetation note on 13 September. Curlew (*Numenius arquata*) was reported from North N1 on 14 September. Point-count locations mark the observers’ positions.
+Wrens were recorded on five of six visits on North and three of six on South. Grey wagtails were recorded on three South visits and none on North (Figure 4). Meadow pipit (*Anthus pratensis*) was recorded during five point-count visits at four stations: four visits across North N1, N2 and N3, including both N3 visits, and one at South S2. Two stonechats (*Saxicola rubicola*) were recorded together during one visit to North N1 on 14 September. Golden eagle (*Aquila chrysaetos*) was recorded from North N3 on the afternoon of 15 September, separately from a South vegetation note on 13 September. Curlew (*Numenius arquata*) was reported from North N1 on 14 September. Point-count locations mark the observers’ positions.
 
 ![Figure 4](figures/bird_point_counts.png)
 
@@ -143,7 +143,7 @@ Both plots contain open, wet and woody habitats. On South, browsing damage and i
 
 ### Woody regeneration: opportunity and establishment limits
 
-On South, surveyors found damage to hawthorn and smaller woody plants. Where repeated browsing keeps young plants below the surrounding scrub, protection could allow them to reach taller height classes over successive growing seasons.
+The three South hawthorn records identify places to check for young native trees and shrubs that could benefit from protection. Where repeated browsing keeps young plants below the surrounding scrub, protection could allow them to reach taller height classes over successive growing seasons.
 
 In the Cairngorms, woodland expanded over decades of coordinated management while deer remained present. Seed sources, tree palatability and vegetation conditions also influenced recovery (Gullett et al., 2023). At Lochranza, either deer or sheep could have caused the recorded damage. A local trial can test whether protecting young plants improves their survival and growth.
 
@@ -157,7 +157,7 @@ Meadow pipits were recorded on both slopes, and a stonechat was recorded on Nort
 
 At Glen Finglas, the most intensively grazed plots supported the lowest foliar arthropod biomass, with responses varying among groups and years (Dennis et al., 2008). Vegetation height can affect both prey abundance and birds’ access to prey. On Arran, ticks accounted for much of the larger North bracken catch (Figure 2). A study of feeding conditions would need to measure the prey birds can reach in the vegetation.
 
-In the same Glen Finglas experiment, vegetation responses to altered grazing differed among communities, and many differences emerged only after 12–15 years (Pakeman et al., 2019). Bird work comparing 2003–2004 with 2015–2016 found that meadow pipit density, bird richness and breeding-output measures did not give a single consistent ranking of treatments (Malm et al., 2020). In 2015–2016, bird richness was significantly higher without livestock grazing than under the mixed treatment; several breeding-output measures showed no significant treatment effect.
+In the same Glen Finglas experiment, vegetation responses to altered grazing differed among communities, and many differences emerged only after 12–15 years (Pakeman et al., 2019). In 2015–2016, plots without livestock supported more bird species than those under mixed grazing. Across treatments, the researchers found no significant difference in overall meadow pipit nest survival or fledgling output (Malm et al., 2020).
 
 For Arran, the grazing decision turns on which vegetation structure the landowner wants to retain. Canopy closure over grassland would remove open habitat for the life of the developing stand. The consequence for birds would depend on how they use that patch and what other open ground remains nearby.
 
@@ -165,9 +165,9 @@ On North, some bracken patches had an understorey while others lacked one. Dense
 
 On South, the *Rhododendron ponticum* records from bog and heath give invasive-shrub management a place alongside the browsing trial. The 2016 inspection of woodland above Lochranza identified invasive shrubs as a more pressing short-term threat there than browsing (Clements, 2016). The two abundant South records give a local starting point for checking whether native vegetation is sparse beneath dense shrubs or along an advancing edge. Where control is justified, follow the recovery of the native understorey. In western Scottish oak woods, understorey composition still reflected invasion history decades after rhododendron removal (Maclean et al., 2018).
 
-## Table 2. Alternatives and receptor tradeoffs
+## Table 2. Management options for North and South
 
-| Plot and alternative | Current advice | Potential benefit and cost | Start adjust or stop | Field evidence |
+| Plot and alternative | Current advice | Potential benefit and cost | When to act or adjust | Field evidence |
 | --- | --- | --- | --- | --- |
 | North Low intervention | Support retention and a reference. | Avoids immediate loss of North woodland and wet/open mosaics, a locally important benefit for retention. Persistent browsing or vegetation change could still compromise that objective over years. | Track composition, height structure, woody condition and ground damage. Adjust specific persistent loss; retain a reference. | Woodland with beech; wet mosaic with bare peat and herbivore signs. |
 | North Local woody support | Conditional small trial. | Native recruitment could improve woodland continuity over years. Expanding into open or wet habitat would cost habitat selected for retention. | Confirm a compatible in-plot regeneration opportunity and a concurrent reference. Stop expansion if establishment does not improve or existing resources/access suffer. | Woodland and open/wet mosaic records. Check for native seedlings and seed sources. |
@@ -198,7 +198,7 @@ If a proposed treatment would remove trees or close open ground, survey the affe
 
 Check the original recording before using an unexpected bird or bat label to change the timing or location of work (Kahl et al., 2021; Mac Aodha et al., 2022). If an intervention depends on whether a species uses a patch, repeat recordings across visits to account for imperfect detection (MacKenzie et al., 2002).
 
-To test how vegetation management affects invertebrates, repeat the same technique in the same habitat and seasonal window in treated and reference patches, recording weather and effort. This would allow changes in catches to be interpreted alongside changes in plant cover.
+North and South bracken sweeps took place on different days, and dense growth restricted South sampling to patch edges. To compare slopes, sample the same habitat on both slopes on the same dates and record weather and effort. To assess management, repeat those sweeps in treated and untreated patches as plant cover changes.
 
 ## (iii) Site selection and restoration recommendations
 
@@ -206,7 +206,7 @@ Select South for phased restoration and retain North under its current managemen
 
 On North, retain the woodland, wet and open mosaics, and the variation beneath bracken. On South, keep regeneration trials clear of pools and wet vegetation while retaining existing broadleaved trees and scrub. Monitor a low-intervention reference area on each slope and record changes in management there (Carver et al., 2021).
 
-Within South, choose a site near the browsed woody plants with suitable ground and native seedlings or a nearby seed source. Keep the work and its access route clear of the SSSI’s notified features. Compare protected plants with plants of similar species and size in a nearby unprotected patch on South, matched as closely as possible for ground conditions. Tag the plants and record their height, condition and recent shoot damage before installing protection. Repeat survival and height measurements after a full growing season, with damage assessments timed to the relevant browsing period (Armstrong et al., 2025).
+Within South, choose a site near the browsed woody plants with suitable ground and native seedlings or a nearby seed source. Check the trial site and access route for sensitive upland habitats and birch woodland before installing guards. Compare protected plants with plants of similar species and size in a nearby unprotected patch on South, matched as closely as possible for ground conditions. Tag the plants and record their height, condition and recent shoot damage before installing protection. Repeat survival and height measurements after a full growing season, with damage assessments timed to the relevant browsing period (Armstrong et al., 2025).
 
 Extend protection where marked plants survive better or grow into taller classes than those in the unprotected patch, shoot damage declines and adjoining open and wet habitat remains intact. If shoot damage falls but young plants still fail to establish, check seed supply, ground conditions and competition. If damage persists, check how animals are reaching the plants. Move or remove protection if it exposes bare ground, damages wet vegetation or blocks passage.
 
@@ -216,13 +216,13 @@ Keep North’s intersecting core routes and road usable. On South, check the app
 
 Use fixed photographs and repeat vegetation descriptions in the same season each year. Alongside the marked plants, follow native cover at treated shrub patches and check paths for new erosion or detours.
 
-Choose South and start by mapping the rhododendron on bog and heath and selecting matched protected and unprotected patches near the browsed woody plants. Retain North under its current management. On South, expand protection where young plants survive and grow better, and continue shrub control where native vegetation recovers. Keep the pools, open feeding ground and access routes intact as the work proceeds.
+Choose South for phased restoration and retain current management on North. Expand the South trial where young plants survive and grow better, and continue shrub control where native bog and heath vegetation recovers.
 
 # Supporting information
 
 Survey data, metadata, analysis code and mapping sources are available in the accompanying [GitHub repository](https://github.com/yunyizhang2202/arran-ecological-survey-2026) (https://github.com/yunyizhang2202/arran-ecological-survey-2026). The target-note index lists all 48 field notes and their source rows.
 
-**Use of AI tools.** ChatGPT supported literature searches, coding, data checks, and revision of the report text. It also provided guidance on using QGIS.
+**Use of AI tools.** ChatGPT assisted with literature searches, coding, data checks and QGIS, and helped develop and revise the English text, including the summary and recommendations.
 
 # References
 
