@@ -1,0 +1,8 @@
+claim,current_evidence,source
+Hawthorn browsing,"Five South positions, with smaller individuals particularly affected at two",data/tables/vegetation/Associated_Occurances_-_South.csv; mapping/phase1_working/tables/target_note_index.csv
+Rhododendron abundance,Two Abundant vegetation positions and five Dominant bog positions; both groups use DAFOR,data/tables/vegetation/Associated_Occurances_-_South.csv; data/tables/bog/Associated_Occurrences.csv; data/tables/bog/Sampling_Events.csv
+Bog and pond locations,"Six of seven bog vegetation points share pond sites, one shares the stream site. All five Dominant rhododendron observations share pond sites.",data/tables/bog/Sampling_Events.csv
+Vegetation coordinates,69 North and 299 South occurrence rows; 69 North and 286 South numeric-coordinate rows define 21 and 54 positions,data/tables/vegetation/Associated_Occurrences_-_North.csv; data/tables/vegetation/Associated_Occurances_-_South.csv
+Bird audio coverage,13/13 North and 14/19 South processing events have results,results/current/birds_bats/event_inventory.csv; metadata/bird_bat_NA_evidence_2026-11-26.json
+Target-note index,Groups field notes from 48 mapped positions,mapping/phase1_working/tables/target_note_index.csv
+Malm study,"Grazing affected breeding density and egg-stage nest survival, with no significant difference in overall nest survival or fledgling output",https://doi.org/10.1111/1365-2664.13647

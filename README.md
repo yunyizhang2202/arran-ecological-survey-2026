@@ -8,7 +8,7 @@ Data, descriptive analyses, QGIS projects and the ecological assessment of two c
 
 [Read the PDF](report/draft/full_report_2026-12-05_EN.pdf) · [Download the Word document](report/draft/full_report_2026-12-05_EN.docx) · [Report sources and checks](report/draft/README.md)
 
-The final English report has 16 A4 pages, 4,435 prose words including its 167-word executive summary, two maps, two biodiversity figures, two editable tables and 37 cited references. It recommends phased restoration on South, starting with assessment of invasive rhododendron on wet ground and a local trial to protect native regeneration, while North retains its existing management.
+The final English report has 15 A4 pages, 4,342 prose words including its 173-word executive summary, two maps, two biodiversity figures, two editable tables and 38 cited references. It recommends phased restoration on South, starting with assessment of invasive rhododendron on wet ground and a local trial to protect native regeneration, while North retains its existing management.
 
 The date in the report filenames identifies the original drafting series; the linked files contain the final English version completed on 8 December 2026.
 
@@ -22,10 +22,10 @@ The date in the report filenames identifies the original drafting series; the li
 | Two maps used in the report | [Habitat evidence](report/draft/figures/habitat_evidence.png) and [management/access](report/draft/figures/management_access.png) |
 | Biodiversity figures | [Bracken sweep catches](report/draft/figures/bracken_catches.png) and [birds recorded on point counts](report/draft/figures/bird_point_counts.png) |
 | Editable QGIS projects and map sources | [Habitat project](mapping/phase1_working/README.md) and [report map guide](mapping/report_candidates/README_ZH.md) |
-| All 48 field target notes and original source rows | [Target-note index](mapping/phase1_working/tables/target_note_index.csv) |
+| Target notes grouped at 48 mapped positions | [Target-note index](mapping/phase1_working/tables/target_note_index.csv) |
 | Plot areas and official SSSI/SPA intersections | [Reproducible spatial check](results/spatial_verification/README.md) |
 | References cited in the final report | [BibTeX](report/draft/full_report_references_2026-12-05.bib) and [reference audit](report/draft/reference_audit_2026-12-07.json) |
-| Trace observations and sources into the report | [81-entry source crosswalk](report/draft/full_report_source_crosswalk_2026-12-05.csv) |
+| Trace observations and sources into the report | [Current evidence updates](report/draft/final_evidence_updates_2026-12-08.csv) and [dated source crosswalk](report/draft/full_report_source_crosswalk_2026-12-05.csv) |
 | Earlier drafts and preparation material | [Version history](docs/REVIEWED_VERSIONS.md) |
 
 ## Data and source versions
@@ -37,7 +37,7 @@ Fieldwork took place in September 2026. The six complete workbooks in `data/raw/
 | Vegetation | 368 occurrence rows; 75 numeric source positions, 73 mapped |
 | Terrestrial invertebrates | 75 non-light-trap sampling events and two light-trap nights |
 | Birds and bats | 12 point-count visits, 32 bird-audio events and 21 bat-audio events |
-| Freshwater and bog | Nine pond-dip sites, two kick-sample sites and seven separate vegetation sites |
+| Freshwater and bog | Nine pond-dip sites, two kick-sample sites and seven vegetation points sharing six pond sites and one stream site |
 | Mammals | Nine camera-date events and 19 table-referenced photographs |
 
 The 12 updated bird point-count event names were checked on 7 December. Their NS/SS prefixes match the existing slope assignments. Current result tables retain the snapshot `eventID` for joins and add `current_eventID`; see the [ID crosswalk](metadata/bird_point_count_id_updates_2026-12-07.csv).

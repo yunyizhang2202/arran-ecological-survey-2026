@@ -4,7 +4,7 @@
 
 [English PDF](../report/draft/full_report_2026-12-05_EN.pdf) · [English Word](../report/draft/full_report_2026-12-05_EN.docx) · [Sources and checks](../report/draft/README.md)
 
-Finalised 8 December 2026: 16 A4 pages, 4,435 prose words including the 167-word executive summary, two maps, two biodiversity figures, two editable tables and 37 references.
+Finalised 8 December 2026: 15 A4 pages, 4,342 prose words including the 173-word executive summary, two maps, two biodiversity figures, two editable tables and 38 references.
 
 ## Data, results and supporting evidence
 
@@ -17,7 +17,7 @@ Finalised 8 December 2026: 16 A4 pages, 4,435 prose words including the 167-word
 | [Spatial verification](../results/spatial_verification/README.md) | Original plot areas and official SSSI/SPA intersections, sources and reproduction |
 | [Target-note index](../mapping/phase1_working/tables/target_note_index.csv) | All 48 field notes, original wording and source rows |
 | [Report source crosswalk](../report/draft/full_report_source_crosswalk_2026-12-05.csv) | 81 source locators for report statements and exhibits |
-| [Final references](../report/draft/full_report_references_2026-12-05.bib) | The 37 references actually cited |
+| [Final references](../report/draft/full_report_references_2026-12-05.bib) | The 38 references actually cited |
 | [Literature evidence library](../report/references/README.md) | Broader reading and historical evidence-to-recommendation work |
 | [scripts](../scripts/) | Source export, descriptive analysis, checks and report/map support |
 

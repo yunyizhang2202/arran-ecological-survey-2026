@@ -1,22 +1,22 @@
 {
-  "version": "Submission copy checked against assessment brief",
+  "version": "Final English report synchronised 8 December 2026",
   "date": "2026-12-08",
   "input_main": "8ebf3b898fc692b26257376fe0d5dc5a0607763d",
-  "scope": "Check report against marking criteria, original field observations, survey effort, citations and complete rendered PDF.",
+  "scope": "Final report text and presentation synchronised with author-approved Word. Field data and analysis inputs preserved.",
   "word_counts": {
-    "Executive summary": 167,
-    "Introduction": 307,
-    "Methods": 1221,
+    "Executive summary": 173,
+    "Introduction": 295,
+    "Methods": 1100,
     "Results": 1039,
-    "Discussion": 1701,
-    "Supporting information": 55
+    "Discussion": 1735,
+    "Supporting information": 53
   },
-  "prose_including_summary": 4435,
-  "prose_and_supporting_information": 4490,
-  "references": 37,
+  "prose_including_summary": 4342,
+  "prose_and_supporting_information": 4395,
+  "references": 38,
   "peer_reviewed_journal_articles": 15,
   "method_preprints": 1,
-  "other_sources": 21,
+  "other_sources": 22,
   "source_crosswalk_rows": 81,
   "summary_under_200": true,
   "under_8000": true,
@@ -44,127 +44,90 @@
   "AI_use_account": "Disclosure in supporting information describes searches, code, data checks, QGIS guidance and work on the English text.",
   "exhibit_pages": {
     "Table 1. Survey": 3,
-    "Figure 1": 7,
-    "Figure 2": 8,
-    "Figure 3": 9,
-    "Figure 4": 10,
-    "Table 2. Management": 12,
-    "Supporting information": 14,
-    "References": 15
+    "Figure 1": 6,
+    "Figure 2": 7,
+    "Figure 3": 8,
+    "Figure 4": 9,
+    "Table 2. Management": 11,
+    "Supporting information": 13,
+    "References": 14
   },
-  "page_count": 16,
+  "page_count": 15,
   "pages": [
     {
       "page": 1,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 3328,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 2,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 2644,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 3,
-      "width_pt": 841.8897705078125,
-      "height_pt": 595.303955078125,
-      "characters": 2434,
-      "outside_page_text": []
+      "width_pt": 841.89,
+      "height_pt": 595.3
     },
     {
       "page": 4,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 3737,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 5,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 3846,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 6,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 2709,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 7,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 1263,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 8,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 1590,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 9,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 1182,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 10,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 2187,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 11,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 3420,
-      "outside_page_text": []
+      "width_pt": 841.89,
+      "height_pt": 595.3
     },
     {
       "page": 12,
-      "width_pt": 841.8897705078125,
-      "height_pt": 595.303955078125,
-      "characters": 3174,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 13,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 3658,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 14,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 3831,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     },
     {
       "page": 15,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 4921,
-      "outside_page_text": []
-    },
-    {
-      "page": 16,
-      "width_pt": 595.303955078125,
-      "height_pt": 841.8897705078125,
-      "characters": 4873,
-      "outside_page_text": []
+      "width_pt": 595.3,
+      "height_pt": 841.89
     }
   ],
   "pdf_fonts": {
@@ -203,5 +166,9 @@
     "Identify three South hawthorn notes and the contrasting North bracken target notes.",
     "Clarify acoustic units, woodland and stream catches, and matched sampling for repeat bracken surveys.",
     "Clarify site checks, evidence for grazing outcomes, lay summary and concluding recommendation."
-  ]
+  ],
+  "artifact_sha256": {
+    "Arran_Report_Final_EN.docx": "e7d39c4abae68b5eda9e6df70892e18e5cd363d42bd2c93b31c8289bf535c5b1",
+    "Arran_Report_Final_EN.pdf": "ad5bfa32d702612a2a4365695895ccf3846a7aaf49725010b52e3f04d48ccec7"
+  }
 }

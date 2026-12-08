@@ -14,4 +14,4 @@ Start with the [final English report](draft/README.md): PDF, editable Word, cano
 
 Field records were collected by the survey teams. ChatGPT supported literature searches, coding, data checks, map preparation, QGIS guidance, and writing and revision of the report text. The final report includes its tool-use account.
 
-The recommendation is to select South for phased restoration beginning with a local regeneration trial, while North retains its existing management. The final report gives the evidence, tradeoffs and monitoring decisions.
+The recommendation is to select South for phased restoration combining targeted invasive-shrub control around wet habitat with a local regeneration trial, while North retains its existing management. The final report gives the evidence, tradeoffs and monitoring decisions.
