@@ -1,36 +1,23 @@
-# Final English report
+# Figure data and source records
 
-**Rewilding choices at Lochranza: an ecological assessment of two candidate sites**
-
-Final English version, 8 December 2026. The final report contains **4,342 prose words**, including the **173-word executive summary**; supporting information adds 53 words. It has **15 A4 pages, two maps, two biodiversity figures, two editable tables and 38 cited references**.
+The assessment document is submitted separately. This directory retains supporting figures, bibliographic records and source crosswalks; it does not contain the manuscript.
 
 | Material | File |
 | --- | --- |
-| Final reading copy | [PDF](full_report_2026-12-05_EN.pdf) |
-| Editable final report | [Word](full_report_2026-12-05_EN.docx) |
-| Canonical report text | [Markdown](full_report_2026-12-05_EN.md) |
-| Cited references | [BibTeX](full_report_references_2026-12-05.bib) |
-| Reference metadata check | [Audit](reference_audit_2026-12-07.json) |
-| Current evidence updates | [Verified field evidence](final_evidence_updates_2026-12-08.csv) |
-| Earlier source locators | [Dated source crosswalk](full_report_source_crosswalk_2026-12-05.csv) |
-| Content and layout checks | [QA](full_report_QA_2026-12-05.json) |
-| 7 December revision record | [Changes](final_english_revision_2026-12-07.md) |
-| Target-note index for 48 mapped positions | [CSV](../../mapping/phase1_working/tables/target_note_index.csv) |
+| Habitat evidence map | [SVG](figures/habitat_evidence.svg) |
+| Bracken sweep catches | [SVG](figures/bracken_catches.svg) |
+| Management/access map | [SVG](figures/management_access.svg) |
+| Bird visits with detections | [SVG](figures/bird_point_counts.svg) |
+| Bird figure data and scientific-name correspondence | [CSV](figures/point_count_figure_data.csv) |
+| Cited references, including field identification guides | [BibTeX](full_report_references_2026-12-05.bib) |
+| Verified field-evidence updates | [CSV](final_evidence_updates_2026-12-08.csv) |
+| Dated source locators | [Source crosswalk](full_report_source_crosswalk_2026-12-05.csv) |
+| Earlier Methods/Results source locators | [Crosswalk](methods_results_source_crosswalk_2026-12-05.csv) |
+| Target notes at 48 mapped positions | [Index](../../mapping/phase1_working/tables/target_note_index.csv) |
+| Identification guides and apps used by the teams | [Resources](../../metadata/identification_resources_2026-12-09.csv) |
 
-The initial 5-December date is retained in filenames for continuity. These links open the final English version, not an earlier draft. The Chinese v0.7 copy remains a historical review document.
+The original filenames are retained so source references continue to resolve. Crosswalks preserve their dated wording; later corrections appear in the evidence-update table. Both light traps ran for 12 hours, 19:30–07:30, as confirmed by a participant on 7 December.
 
-## Presentation and evidence
+The shared-workbook point-count names were checked on 7 December: all twelve NS/SS prefixes match the established slope assignments. Current results retain original join keys and add the [updated identifiers](../../metadata/bird_point_count_id_updates_2026-12-07.csv). Counts are unchanged.
 
-The executive summary uses plain language. Figures and tables appear beside the relevant narrative, with portrait A4 text and landscape A4 tables. Table 1 is on page 3. Figures 1–4 are on pages 6–9, Table 2 on page 11 and supporting information on page 13. References begin on page 14.
-
-The shared-workbook point-count IDs were checked individually on 7 December: all twelve NS/SS prefixes match the established slope assignments. Current results retain original join keys and add the [current identifiers](../../metadata/bird_point_count_id_updates_2026-12-07.csv). Counts and site assignments are unchanged.
-
-The dated source crosswalk and reference audit retain their earlier wording and checks. The final report and current evidence updates contain the later corrections.
-
-## Earlier versions
-
-The [draft history](HISTORY.md) preserves previous preparation and review notes. Counts and page numbers in those notes apply to their dated versions. Historical files can be recovered through the commit links in the [version guide](../../docs/REVIEWED_VERSIONS.md).
-
-The two-chapter Methods/Results files and dated handoffs in this directory are preparation materials. Use the final files listed above for the complete report.
-
-The report builds on the [author’s supplied Word](author_final_acceptance_2026-12-07.md). The two survey figures use [bracken sweep totals](../../results/current/insect/bracken_summary.csv) and [point-count visits by taxon](figures/point_count_figure_data.csv), including the original and standardised scientific names.
+Four SVG figures were exported from the final Word artwork on 9 December. They preserve vector labels and lines. Older PNG previews remain available; use SVG for clear enlargement.

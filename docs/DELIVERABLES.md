@@ -1,45 +1,36 @@
-# Deliverables
+# Data, code and mapping deliverables
 
-## Final report
+The assessment document is submitted separately. This repository supplies its data, metadata, analysis code, maps and source records.
 
-[English PDF](../report/draft/full_report_2026-12-05_EN.pdf) · [English Word](../report/draft/full_report_2026-12-05_EN.docx) · [Sources and checks](../report/draft/README.md)
-
-Finalised 8 December 2026: 15 A4 pages, 4,342 prose words including the 173-word executive summary, two maps, two biodiversity figures, two editable tables and 38 references.
-
-## Data, results and supporting evidence
-
-| Directory or output | Contents |
+| Material | Entry point |
 | --- | --- |
-| [data/raw](../data/raw/) | Six preserved complete survey workbooks, dated 24 November |
-| [data/raw_snapshots](../data/raw_snapshots/) | Separately dated, bounded online insect and bird/bat value extracts |
-| [metadata](../metadata/) | Source manifest, field dictionary, corrections and bird event-ID crosswalk |
-| [Current results](../results/current/README.md) | Descriptive vegetation, invertebrate, bird/bat, freshwater and mammal outputs |
-| [Spatial verification](../results/spatial_verification/README.md) | Original plot areas and official SSSI/SPA intersections, sources and reproduction |
-| [Target-note index](../mapping/phase1_working/tables/target_note_index.csv) | All 48 field notes, original wording and source rows |
-| [Report source crosswalk](../report/draft/full_report_source_crosswalk_2026-12-05.csv) | 81 source locators for report statements and exhibits |
-| [Final references](../report/draft/full_report_references_2026-12-05.bib) | The 38 references actually cited |
-| [Literature evidence library](../report/references/README.md) | Broader reading and historical evidence-to-recommendation work |
-| [scripts](../scripts/) | Source export, descriptive analysis, checks and report/map support |
+| Six preserved complete survey workbooks | [data/raw](../data/raw/) |
+| Bounded online insect and bird/bat extracts | [data/raw_snapshots](../data/raw_snapshots/) |
+| Field dictionary, corrections and provenance | [metadata](../metadata/) |
+| Current descriptive outputs | [Results](../results/current/README.md) |
+| Annotated scripts | [scripts](../scripts/) |
+| Official designation overlap checks | [Spatial verification](../results/spatial_verification/README.md) |
+| Field target notes and source rows | [Target-note index](../mapping/phase1_working/tables/target_note_index.csv) |
+| Figure data, cited references and source crosswalks | [Supporting evidence](../report/draft/README.md) |
+| Broader literature evidence | [Reference library](../report/references/README.md) |
+| Field identification resources | [Resources CSV](../metadata/identification_resources_2026-12-09.csv) |
 
-## Maps
+## Figures and maps
 
 | Output | Files |
 | --- | --- |
-| Figure 1: paired habitat evidence | [Report map](../report/draft/figures/habitat_evidence.png) |
-| Figure 3: management and access | [Report map](../report/draft/figures/management_access.png) |
-| Editable habitat project | [QGIS](../mapping/phase1_working/Arran_Phase1_Working.qgz) / [guide](../mapping/phase1_working/README.md) |
-| Editable report-map project | [QGIS](../mapping/report_candidates/Arran_Report_Candidates.qgz) / [guide](../mapping/report_candidates/README_ZH.md) |
-| Survey locations across nine methods | [Atlas PDF](../mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf) |
-| Detailed management/access evidence | [Atlas PDF](../mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf) |
-| Vegetation Group source-map evidence | [Guide](../mapping/vegetation_field_evidence/README.md) |
+| Habitat evidence | [SVG](../report/draft/figures/habitat_evidence.svg) |
+| Bracken sweep catches | [SVG](../report/draft/figures/bracken_catches.svg) |
+| Management and field access | [SVG](../report/draft/figures/management_access.svg) |
+| Bird visits with detections | [SVG](../report/draft/figures/bird_point_counts.svg) and [data](../report/draft/figures/point_count_figure_data.csv) |
+| Editable habitat project | [QGIS](../mapping/phase1_working/Arran_Phase1_Working.qgz) and [guide](../mapping/phase1_working/README.md) |
+| Editable map project | [QGIS](../mapping/report_candidates/Arran_Report_Candidates.qgz) and [guide](../mapping/report_candidates/README_ZH.md) |
+| Survey locations | [Atlas](../mapping/management_and_coverage/exports/Arran_Survey_Locations.pdf) |
+| Detailed management/access evidence | [Atlas](../mapping/management_and_coverage/exports/Arran_Management_and_Access.pdf) |
+| Vegetation Group source maps | [Guide](../mapping/vegetation_field_evidence/README.md) |
 
-The report includes the two maps, the bracken catch figure and the bird point-count figure. Buffer trials, broader atlases and earlier previews remain available as supporting material.
+SVG figures match the maps and charts in the submitted assessment. PNG previews and broader atlases are also retained. The SVG map lines and labels remain sharp on enlargement; satellite background detail is determined by the original Sentinel pixels.
 
-## History and reproduction
+## Reproduction and history
 
-- [Version guide](REVIEWED_VERSIONS.md): final and historical report versions.
-- [Draft history](../report/draft/HISTORY.md): preserved preparation notes.
-- [Verification index](../results/verification/README.md): dated source-to-output checks.
-- [Repository README](../README.md): commands for rebuilding descriptive outputs and restoring map assets.
-
-Earlier plans, review PDFs and Chinese workpages remain available for traceability. They are not an additional current manuscript. The original workbooks, scientific results and final report text were not changed by the public-facing navigation cleanup.
+See the [repository README](../README.md) for analysis commands, the [verification index](../results/verification/README.md) for source checks and the [workflow history](REVIEWED_VERSIONS.md) for dated snapshots.
